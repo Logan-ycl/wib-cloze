@@ -1,589 +1,542 @@
 {
   "schema_version": 3,
   "edition": {
-    "date": "2026-11-27",
-    "title": "The World in Brief · Contextual Cloze · 27 November 2026",
-    "summary_zh": "按订阅邮件七则短讯顺序原创改写，共21空，聚焦新闻立场、条件关系、政治财经及地道表达。",
+    "date": "2026-11-30",
+    "title": "The World in Brief · Contextual Cloze · 30 November 2026",
+    "summary_zh": "按订阅邮件七则头条顺序独立改写，21空，重点练习立场、因果、政策范围和新闻搭配。",
     "source_url": "https://www.economist.com/the-world-in-brief",
     "source_label": "The Economist · 订阅邮件学习版",
     "source_mode": "gmail",
     "is_demo": false,
-    "generated_at": "2026-11-27T22:47:00Z"
+    "generated_at": "2026-12-01T05:04:06.111Z"
   },
   "items": [
     {
-      "id": "2026-11-27-ukraine-exception",
-      "date": "2026-11-27",
+      "id": "2026-11-30-spain-turnout",
+      "date": "2026-11-30",
       "type": "word",
-      "expression": "exception",
-      "meaning_zh": "对……表示异议",
-      "example": "Zelensky took exception to Trump's description of Putin as a friend, openly questioning the language used about Russia's leader.",
-      "analysis_zh": "take exception to 是固定搭配，表示对某个说法或行为感到不满并提出异议；to 是介词，后接名词或动名词。exception 单独常指例外，但在此搭配中表示反感，openly questioning 给出了明确的态度线索。",
-      "cloze": "Zelensky took ______ to Trump's description of Putin as a friend, openly questioning the language used about Russia's leader.",
-      "answer": "exception",
+      "expression": "turnout",
+      "meaning_zh": "投票率",
+      "example": "Voter turnout exceeded 79%, meaning that nearly four in five eligible voters took part.",
+      "analysis_zh": "voter turnout 是选举报道对参与程度的固定说法，通常用百分比衡量；它不是某党所得票数的占比。后半句的 eligible voters 确定分母是合资格选民，而非已经投票的人。",
+      "cloze": "Voter ______ exceeded 79%, meaning that nearly four in five eligible voters took part.",
+      "answer": "turnout",
       "accepted": [],
-      "hint_zh": "对……表示异议",
-      "why_zh": "公开质疑措辞表明 take exception to 所表达的反对态度。",
+      "hint_zh": "投票率",
+      "why_zh": "近五分之四的合资格选民参与，说明在讲参与率。",
       "imitation": {
-        "background_zh": "审查合同措辞",
-        "sentence_en": "The supplier took exception to the clause on unlimited liability.",
-        "translation_zh": "供应商对无限责任条款提出异议。"
+        "background_zh": "委员会表决",
+        "sentence_en": "High voter turnout made the ballot harder to predict.",
+        "translation_zh": "高投票率使表决结果更难预测。"
       },
       "context": {
-        "en": "Zelensky took exception to Trump's description of Putin as a friend, openly questioning the language used about Russia's leader.",
-        "zh": "泽连斯基对特朗普称普京为朋友的说法表示异议，公开质疑这种描述俄罗斯领导人的措辞。"
+        "en": "Voter turnout exceeded 79%, meaning that nearly four in five eligible voters took part.",
+        "zh": "投票率超过79%，也就是近五分之四的合资格选民参与投票。"
       }
     },
     {
-      "id": "2026-11-27-ukraine-likened",
-      "date": "2026-11-27",
+      "id": "2026-11-30-spain-conceded",
+      "date": "2026-11-30",
       "type": "word",
-      "expression": "likened",
-      "meaning_zh": "将……比作",
-      "example": "He likened the description to calling Hitler a friend during the second world war.",
-      "analysis_zh": "liken A to B 表示把A比作B，用类比突出共同特征，通常含评价意味。这里用过去式转述泽连斯基的历史类比；compare A to B 也可以表达类比，而 compare A with B 更常用于逐项比较差异。",
-      "cloze": "He ______ the description to calling Hitler a friend during the second world war.",
-      "answer": "likened",
-      "accepted": [
-        "compared"
-      ],
-      "hint_zh": "将……比作",
-      "why_zh": "后面的 to 与历史类比构成 liken A to B 的典型结构。",
-      "imitation": {
-        "background_zh": "解释项目延期",
-        "sentence_en": "She likened the repeated delays to a chain reaction.",
-        "translation_zh": "她将反复延期比作连锁反应。"
-      },
-      "context": {
-        "en": "He likened the description to calling Hitler a friend during the second world war.",
-        "zh": "他将这一描述比作在第二次世界大战期间称希特勒为朋友。"
-      }
-    },
-    {
-      "id": "2026-11-27-ukraine-cessation",
-      "date": "2026-11-27",
-      "type": "word",
-      "expression": "cessation",
-      "meaning_zh": "停止",
-      "example": "Trump, meanwhile, said he had pressed Putin for a cessation of military aggression in Europe as a way to end the war.",
-      "analysis_zh": "cessation of aggression 指停止侵略活动，属于正式外交和法律用语，常见搭配还有 cessation of hostilities。a cessation of 后接被停止的行为；这里是特朗普所称的要求，未说明该要求已经实现。halt 同样可指停止，语体略普通。",
-      "cloze": "Trump, meanwhile, said he had pressed Putin for a ______ of military aggression in Europe as a way to end the war.",
-      "answer": "cessation",
-      "accepted": [
-        "end",
-        "halt"
-      ],
-      "hint_zh": "停止",
-      "why_zh": "as a way to end the war 表明这里指停止军事行动，且 press for 只表示提出要求。",
-      "imitation": {
-        "background_zh": "生产线停工协调",
-        "sentence_en": "The team negotiated a temporary cessation of construction work.",
-        "translation_zh": "团队协商暂时停止施工。"
-      },
-      "context": {
-        "en": "Trump, meanwhile, said he had pressed Putin for a cessation of military aggression in Europe as a way to end the war.",
-        "zh": "与此同时，特朗普说他已敦促普京停止在欧洲的军事侵略，以结束战争。"
-      }
-    },
-    {
-      "id": "2026-11-27-ecb-weight",
-      "date": "2026-11-27",
-      "type": "word",
-      "expression": "weight",
-      "meaning_zh": "支持、声援",
-      "example": "The Netherlands dropped its campaign for Klaas Knot and threw its weight behind the Spanish economist Pablo Hernández de Cos.",
-      "analysis_zh": "throw one's weight behind 是政治和商业报道常用的习语，指动用自身影响力支持某人或方案。weight 在此指影响力，不指物理重量；behind 标记支持对象，前半句放弃另一候选人的竞选活动体现立场转变。",
-      "cloze": "The Netherlands dropped its campaign for Klaas Knot and threw its ______ behind the Spanish economist Pablo Hernández de Cos.",
-      "answer": "weight",
-      "accepted": [
-        "support"
-      ],
-      "hint_zh": "支持、声援",
-      "why_zh": "throw its weight behind 体现由支持原候选人转向为新候选人背书。",
-      "imitation": {
-        "background_zh": "内部方案评审",
-        "sentence_en": "The steering committee threw its weight behind the revised launch plan.",
-        "translation_zh": "指导委员会全力支持修订后的上市计划。"
-      },
-      "context": {
-        "en": "The Netherlands dropped its campaign for Klaas Knot and threw its weight behind the Spanish economist Pablo Hernández de Cos.",
-        "zh": "荷兰放弃为克拉斯·诺特争取职位，转而支持西班牙经济学家巴勃罗·埃尔南德斯·德科斯。"
-      }
-    },
-    {
-      "id": "2026-11-27-ecb-cut",
-      "date": "2026-11-27",
-      "type": "word",
-      "expression": "cut",
-      "meaning_zh": "面临艰巨任务",
-      "example": "The European Council chose him to lead the ECB from February, and he will have his work cut out for him.",
-      "analysis_zh": "have one's work cut out for one 是完整习语，表示任务困难且需要大量努力，cut 为过去分词，不应按字面理解为工作已经被裁剪或分配。下句通胀及公共债务两项压力解释为什么新任行长面临挑战。",
-      "cloze": "The European Council chose him to lead the ECB from February, and he will have his work ______ out for him.",
-      "answer": "cut",
+      "expression": "conceded",
+      "meaning_zh": "承认败选",
+      "example": "Although the People's Party finished first without a majority, Pedro Sánchez conceded defeat on Sunday.",
+      "analysis_zh": "concede defeat 指当事人公开承认自己输了，不等于承认过错，也不表示胜方已经组阁。although 对照的是胜方未过半和败方已认输这两件可以同时成立的事。",
+      "cloze": "Although the People's Party finished first without a majority, Pedro Sánchez ______ defeat on Sunday.",
+      "answer": "conceded",
       "accepted": [],
-      "hint_zh": "面临艰巨任务",
-      "why_zh": "his work 与 out for him 组成固定表达，后文进一步说明困难。",
+      "hint_zh": "承认败选",
+      "why_zh": "defeat 作宾语，主语是落败的一方。",
       "imitation": {
-        "background_zh": "接手延期项目",
-        "sentence_en": "With three overdue milestones, the new manager has her work cut out for her.",
-        "translation_zh": "有三个里程碑已经延期，新经理面临艰巨任务。"
+        "background_zh": "项目竞标",
+        "sentence_en": "The rival bidder conceded defeat once the final scores were published.",
+        "translation_zh": "最终评分公布后，竞争对手承认落败。"
       },
       "context": {
-        "en": "The European Council chose him to lead the ECB from February, and he will have his work cut out for him.",
-        "zh": "欧洲理事会选定他从二月起领导欧洲央行，他将面临艰巨任务。"
+        "en": "Although the People's Party finished first without a majority, Pedro Sánchez conceded defeat on Sunday.",
+        "zh": "尽管人民党位居第一但并未过半，佩德罗·桑切斯仍在周日承认败选。"
       }
     },
     {
-      "id": "2026-11-27-ecb-servicing",
-      "date": "2026-11-27",
+      "id": "2026-11-30-spain-resigned",
+      "date": "2026-11-30",
       "type": "word",
-      "expression": "servicing",
-      "meaning_zh": "偿付债务本息",
-      "example": "An energy shock is raising inflation, while several countries face growing burdens from servicing their public debt.",
-      "analysis_zh": "service debt 是金融专业搭配，表示按债务合同支付利息及到期本金；from 后使用动名词 servicing。与 repay 相比，service 更强调持续履行偿债义务，并不意味着一次性还清全部债务。此处描述债务带来的压力。",
-      "cloze": "An energy shock is raising inflation, while several countries face growing burdens from ______ their public debt.",
-      "answer": "servicing",
-      "accepted": [
-        "repaying"
-      ],
-      "hint_zh": "偿付债务本息",
-      "why_zh": "public debt 与 growing burdens 指向持续的债务偿付负担。",
-      "imitation": {
-        "background_zh": "评估融资压力",
-        "sentence_en": "The company spends a growing share of its cash flow on servicing debt.",
-        "translation_zh": "公司将越来越多的现金流用于偿付债务。"
-      },
-      "context": {
-        "en": "An energy shock is raising inflation, while several countries face growing burdens from servicing their public debt.",
-        "zh": "能源冲击正在推高通胀，同时多个国家面临日益沉重的公共债务偿付负担。"
-      }
-    },
-    {
-      "id": "2026-11-27-spacex-apiece",
-      "date": "2026-11-27",
-      "type": "word",
-      "expression": "apiece",
-      "meaning_zh": "各自、每人各一份",
-      "example": "Musk described a two-share gift for each American child, with himself and SpaceX contributing one share apiece.",
-      "analysis_zh": "apiece 放在数量短语之后，表示每个参与者分别拥有、支付或贡献相同数量。one share apiece 明确两方各一股，而非两方合计一股；each 在这个位置也成立。该词尤其适用于价格、配额或均分数量的报道。",
-      "cloze": "Musk described a two-share gift for each American child, with himself and SpaceX contributing one share ______.",
-      "answer": "apiece",
-      "accepted": [
-        "each"
-      ],
-      "hint_zh": "各自、每人各一份",
-      "why_zh": "两名出资方与总共两股共同限定为每方各一股。",
-      "imitation": {
-        "background_zh": "分配测试样品",
-        "sentence_en": "The two laboratories received five test kits apiece.",
-        "translation_zh": "两家实验室各收到五套测试试剂盒。"
-      },
-      "context": {
-        "en": "Musk described a two-share gift for each American child, with himself and SpaceX contributing one share apiece.",
-        "zh": "马斯克描述了一项为每名美国儿童赠送两股股票的计划，他本人和SpaceX各提供一股。"
-      }
-    },
-    {
-      "id": "2026-11-27-spacex-contingent",
-      "date": "2026-11-27",
-      "type": "word",
-      "expression": "contingent",
-      "meaning_zh": "取决于、有条件的",
-      "example": "SpaceX made the gift contingent on having an active Trump investment account, so the offer is subject to an explicit condition.",
-      "analysis_zh": "make something contingent on something 是合同和政策中常见的结构，表示某项权利或承诺只有满足先决条件才成立。on 后可接名词或动名词；相比 dependent，contingent 更突出尚待满足的条件。后半句 explicit condition 是直接线索。",
-      "cloze": "SpaceX made the gift ______ on having an active Trump investment account, so the offer is subject to an explicit condition.",
-      "answer": "contingent",
-      "accepted": [
-        "dependent",
-        "conditional"
-      ],
-      "hint_zh": "取决于、有条件的",
-      "why_zh": "on having 与明确的先决条件要求使用表示条件依赖的形容词。",
-      "imitation": {
-        "background_zh": "设备付款谈判",
-        "sentence_en": "Final payment is contingent on successful site acceptance testing.",
-        "translation_zh": "最终付款以现场验收测试成功为条件。"
-      },
-      "context": {
-        "en": "SpaceX made the gift contingent on having an active Trump investment account, so the offer is subject to an explicit condition.",
-        "zh": "SpaceX将赠股与持有活跃的特朗普投资账户挂钩，因此该计划有明确的限制条件。"
-      }
-    },
-    {
-      "id": "2026-11-27-spacex-qualify",
-      "date": "2026-11-27",
-      "type": "word",
-      "expression": "qualify",
-      "meaning_zh": "符合领取资格",
-      "example": "The administration estimates that roughly 70m accounts exist, but whether the 60m created automatically qualify for the gift remains unclear.",
-      "analysis_zh": "qualify for a benefit 指满足获得某项权益的资格条件；此处 whether 引导名词性从句，复数主语 accounts 后用 qualify。它与 qualify as（被认定为某类对象）不同，也不等同于已经领取权益。remains unclear 保留了报道中的不确定性。",
-      "cloze": "The administration estimates that roughly 70m accounts exist, but whether the 60m created automatically ______ for the gift remains unclear.",
-      "answer": "qualify",
+      "expression": "resigned",
+      "meaning_zh": "辞去某一职务",
+      "example": "The following day he resigned as Socialist Party leader, while the winning party still needed Vox's votes to reach a majority.",
+      "analysis_zh": "resign as 后接所辞职务，resign from 后通常接机构、委员会或职位。这里限定的是党魁，不宜进一步推断他同时卸下首相职务；while 也提示两条进展并行。",
+      "cloze": "The following day he ______ as Socialist Party leader, while the winning party still needed Vox's votes to reach a majority.",
+      "answer": "resigned",
       "accepted": [],
-      "hint_zh": "符合领取资格",
-      "why_zh": "for the gift 与此前的活跃账户限制共同指向是否满足资格条件。",
+      "hint_zh": "辞去某一职务",
+      "why_zh": "as 后明确指出他辞掉的具体职位。",
       "imitation": {
-        "background_zh": "申请费用补贴",
-        "sentence_en": "Only projects that meet the regional criteria qualify for the grant.",
-        "translation_zh": "只有符合区域条件的项目才有资格获得补助。"
+        "background_zh": "委员会换届",
+        "sentence_en": "She resigned as chair but stayed on the committee.",
+        "translation_zh": "她辞去了主席职务，但仍留在委员会。"
       },
       "context": {
-        "en": "The administration estimates that roughly 70m accounts exist, but whether the 60m created automatically qualify for the gift remains unclear.",
-        "zh": "政府估计约有7000万个账户，但自动创建的6000万个账户是否符合赠股资格仍不明确。"
+        "en": "The following day he resigned as Socialist Party leader, while the winning party still needed Vox's votes to reach a majority.",
+        "zh": "次日他辞去社会党党魁职务，而获胜政党仍需要Vox的票才能过半。"
       }
     },
     {
-      "id": "2026-11-27-argentina-monetising",
-      "date": "2026-11-27",
+      "id": "2026-11-30-israel-played",
+      "date": "2026-11-30",
       "type": "word",
-      "expression": "monetising",
-      "meaning_zh": "将财政赤字货币化",
-      "example": "Argentina's lawmakers approved a ban on monetising government deficits, meaning the central bank could no longer create money to fund state expenditure.",
-      "analysis_zh": "monetise a deficit 是宏观经济学术语，指通过央行创造货币等方式为财政赤字融资。on 后使用动名词，英式拼写为 monetising，美式为 monetizing；这里并非互联网行业所说的流量变现。后面的 create money to fund state expenditure 明确具体含义。",
-      "cloze": "Argentina's lawmakers approved a ban on ______ government deficits, meaning the central bank could no longer create money to fund state expenditure.",
-      "answer": "monetising",
-      "accepted": [
-        "monetizing"
-      ],
-      "hint_zh": "将财政赤字货币化",
-      "why_zh": "后半句直接解释通过创造货币为财政支出融资的机制。",
-      "imitation": {
-        "background_zh": "讨论宏观政策",
-        "sentence_en": "Economists warned against monetising persistent budget deficits.",
-        "translation_zh": "经济学家警告不要持续将预算赤字货币化。"
-      },
-      "context": {
-        "en": "Argentina's lawmakers approved a ban on monetising government deficits, meaning the central bank could no longer create money to fund state expenditure.",
-        "zh": "阿根廷立法者批准禁止财政赤字货币化，即央行不能再通过创造货币为政府支出融资。"
-      }
-    },
-    {
-      "id": "2026-11-27-argentina-dispense",
-      "date": "2026-11-27",
-      "type": "word",
-      "expression": "dispense",
-      "meaning_zh": "免除、取消",
-      "example": "The Senate also advanced a separate measure that would dispense with next year's primary elections, effectively doing away with that stage of the electoral process.",
-      "analysis_zh": "dispense with 是固定短语，表示在没有某物的情况下继续，或取消某个程序、要求。would 后用动词原形，with 不可省略；dispense 单独作及物动词可以表示分发药物，意义完全不同。doing away with 给出了这里的程序取消义。",
-      "cloze": "The Senate also advanced a separate measure that would ______ with next year's primary elections, effectively doing away with that stage of the electoral process.",
-      "answer": "dispense",
-      "accepted": [
-        "do"
-      ],
-      "hint_zh": "免除、取消",
-      "why_zh": "with 与后半句 doing away with 对应取消某项程序的表达。",
-      "imitation": {
-        "background_zh": "简化审批流程",
-        "sentence_en": "For routine orders, we could dispense with a second manual approval.",
-        "translation_zh": "对于常规订单，我们可以取消第二次人工审批。"
-      },
-      "context": {
-        "en": "The Senate also advanced a separate measure that would dispense with next year's primary elections, effectively doing away with that stage of the electoral process.",
-        "zh": "参议院还推进另一项措施，拟取消明年的初选，相当于省去这一选举环节。"
-      }
-    },
-    {
-      "id": "2026-11-27-argentina-tilt",
-      "date": "2026-11-27",
-      "type": "word",
-      "expression": "tilt",
-      "meaning_zh": "使竞争偏向一方",
-      "example": "Opponents say President Javier Milei is trying to tilt the electoral playing field in his favour, rather than merely simplifying the process.",
-      "analysis_zh": "tilt the playing field in someone's favour 是从体育场地引申出的政治商业表达，指改变竞争条件以使一方占优。tilt 后直接接宾语，in favour of 或 in one's favour 表明受益方；这里明确是反对者的指控，尚未作为已证实的动机陈述。",
-      "cloze": "Opponents say President Javier Milei is trying to ______ the electoral playing field in his favour, rather than merely simplifying the process.",
-      "answer": "tilt",
-      "accepted": [
-        "skew",
-        "rig"
-      ],
-      "hint_zh": "使竞争偏向一方",
-      "why_zh": "playing field 与 in his favour 共同说明争议涉及竞争公平性。",
-      "imitation": {
-        "background_zh": "招标条件评审",
-        "sentence_en": "The bidder argued that the new criteria would tilt the playing field in favour of larger firms.",
-        "translation_zh": "投标方认为新标准会让竞争向大型企业倾斜。"
-      },
-      "context": {
-        "en": "Opponents say President Javier Milei is trying to tilt the electoral playing field in his favour, rather than merely simplifying the process.",
-        "zh": "反对者认为总统哈维尔·米莱试图让选举竞争向自己倾斜，而非仅仅简化流程。"
-      }
-    },
-    {
-      "id": "2026-11-27-nz-shy",
-      "date": "2026-11-27",
-      "type": "word",
-      "expression": "shy",
-      "meaning_zh": "差一点达到",
-      "example": "New Zealand's governing conservative coalition finished one seat shy of a parliamentary majority.",
-      "analysis_zh": "shy of 是常见的数量比较短语，表示低于某个明确的目标或门槛，one seat 指差额。shy 在此与害羞无关；short of 可直接替换，但 above 或 over 会颠倒新闻事实。该搭配也用于销售指标、预算和投票结果。",
-      "cloze": "New Zealand's governing conservative coalition finished one seat ______ of a parliamentary majority.",
-      "answer": "shy",
-      "accepted": [
-        "short"
-      ],
-      "hint_zh": "差一点达到",
-      "why_zh": "one seat 和 of a majority 指向尚差一个席位的数量关系。",
-      "imitation": {
-        "background_zh": "检查季度交付目标",
-        "sentence_en": "We finished the quarter 200 units shy of our delivery target.",
-        "translation_zh": "季度结束时，我们距离交付目标还差200件。"
-      },
-      "context": {
-        "en": "New Zealand's governing conservative coalition finished one seat shy of a parliamentary majority.",
-        "zh": "新西兰执政的保守派联盟距离议会多数席位还差一个席位。"
-      }
-    },
-    {
-      "id": "2026-11-27-nz-incumbent",
-      "date": "2026-11-27",
-      "type": "word",
-      "expression": "incumbent",
-      "meaning_zh": "现任的",
-      "example": "Christopher Luxon, the incumbent prime minister seeking to remain in office, has faced economic stagnation and persistent inflation during his time in power.",
-      "analysis_zh": "incumbent 作形容词修饰职位，表示目前担任该职务的人；作名词时 the incumbent 可直接指现任者。seeking to remain in office 说明此人已经在任，并非首次竞选者。current 较通用，sitting 在政治语境也可直接修饰现任公职人员。",
-      "cloze": "Christopher Luxon, the ______ prime minister seeking to remain in office, has faced economic stagnation and persistent inflation during his time in power.",
-      "answer": "incumbent",
-      "accepted": [
-        "current",
-        "sitting"
-      ],
-      "hint_zh": "现任的",
-      "why_zh": "remain in office 和 during his time in power 明确表示当前已任职。",
-      "imitation": {
-        "background_zh": "行业竞争分析",
-        "sentence_en": "The incumbent supplier must compete with two new entrants.",
-        "translation_zh": "现有供应商必须与两家新进入者竞争。"
-      },
-      "context": {
-        "en": "Christopher Luxon, the incumbent prime minister seeking to remain in office, has faced economic stagnation and persistent inflation during his time in power.",
-        "zh": "正在争取继续执政的现任总理克里斯托弗·卢克森，在任期间面临经济停滞和持续通胀。"
-      }
-    },
-    {
-      "id": "2026-11-27-nz-kingmaker",
-      "date": "2026-11-27",
-      "type": "word",
-      "expression": "kingmaker",
-      "meaning_zh": "关键造王者、决定胜负的一方",
-      "example": "The centrist Opportunity Party could become a kingmaker, since its backing may determine whether Luxon can form a government or has to seek another election.",
-      "analysis_zh": "kingmaker 是政治报道中的比喻名词，指自身未必掌握最高职位、却可以决定谁取得权力的个人或组织。a kingmaker 为可数名词单数，后面的 backing may determine 明确其决定性作用；could 保留潜在角色的限定。",
-      "cloze": "The centrist Opportunity Party could become a ______, since its backing may determine whether Luxon can form a government or has to seek another election.",
-      "answer": "kingmaker",
+      "expression": "played",
+      "meaning_zh": "淡化、降低外界预期",
+      "example": "After a two-hour meeting with Binyamin Netanyahu, Gadi Eisenkot played down the prospect of sharing power, signalling that no deal was close.",
+      "analysis_zh": "play down 是可分的短语动词，指把某件事形容得没有外界认为的那么严重、重要或可能发生。这里降低的是对达成协议的预期，不等于正式否定提议；down 是关键搭配。",
+      "cloze": "After a two-hour meeting with Binyamin Netanyahu, Gadi Eisenkot ______ down the prospect of sharing power, signalling that no deal was close.",
+      "answer": "played",
       "accepted": [],
-      "hint_zh": "关键造王者、决定胜负的一方",
-      "why_zh": "后文说明该党支持可能决定组阁成败，对应 kingmaker 的政治含义。",
+      "hint_zh": "淡化、降低外界预期",
+      "why_zh": "down 与降低达成协议的预期相互印证。",
       "imitation": {
-        "background_zh": "模拟商务谈判",
-        "sentence_en": "A small distributor became a kingmaker in the negotiations because it controlled access to the region.",
-        "translation_zh": "一家小型经销商因掌握进入该区域的渠道，成为谈判中的关键力量。"
+        "background_zh": "交期风险沟通",
+        "sentence_en": "The supplier played down the risk of a further delay.",
+        "translation_zh": "供应商淡化了再次延误的风险。"
       },
       "context": {
-        "en": "The centrist Opportunity Party could become a kingmaker, since its backing may determine whether Luxon can form a government or has to seek another election.",
-        "zh": "中间派机会党可能成为决定政权归属的关键力量，因为它的支持可能决定卢克森能否组建政府或需要再次选举。"
+        "en": "After a two-hour meeting with Binyamin Netanyahu, Gadi Eisenkot played down the prospect of sharing power, signalling that no deal was close.",
+        "zh": "与本雅明·内塔尼亚胡会谈两小时后，加迪·艾森科特淡化了分享权力的可能性，表示协议远未达成。"
       }
     },
     {
-      "id": "2026-11-27-tobacco-mulling",
-      "date": "2026-11-27",
+      "id": "2026-11-30-israel-alternate",
+      "date": "2026-11-30",
       "type": "word",
-      "expression": "mulling",
-      "meaning_zh": "仔细考虑",
-      "example": "Bloomberg reported that Japan Tobacco was mulling a joint cash offer with Altria for Imperial Brands, with no completed transaction announced.",
-      "analysis_zh": "mull an offer 或 mull over an offer 都表示仔细权衡某项提议，常用于尚处讨论阶段的并购报道。was 后用现在分词构成过去进行时；与 make an offer 不同，mull 不代表已经正式报价。报道来源及 no completed transaction 限定了进展。",
-      "cloze": "Bloomberg reported that Japan Tobacco was ______ a joint cash offer with Altria for Imperial Brands, with no completed transaction announced.",
-      "answer": "mulling",
-      "accepted": [
-        "considering",
-        "contemplating",
-        "weighing",
-        "pondering"
-      ],
-      "hint_zh": "仔细考虑",
-      "why_zh": "尚无已完成交易的公告，结合 reported 与 was 表明仍在考虑阶段。",
+      "expression": "alternate",
+      "meaning_zh": "交替、轮流",
+      "example": "Netanyahu had proposed that the two men alternate in the job of prime minister, each taking a turn.",
+      "analysis_zh": "alternate 作动词表示轮换，跟 in the job 说明轮换的是同一个职位；each taking a turn 排除了同时任职的理解。proposed that 此处可接动词原形，报道的是建议而非执行。",
+      "cloze": "Netanyahu had proposed that the two men ______ in the job of prime minister, each taking a turn.",
+      "answer": "alternate",
+      "accepted": [],
+      "hint_zh": "交替、轮流",
+      "why_zh": "each taking a turn 直接给出轮流的含义。",
       "imitation": {
-        "background_zh": "物流方案选择",
-        "sentence_en": "We are mulling an alternative shipping route before committing to a carrier.",
-        "translation_zh": "我们正在考虑备选运输路线，然后再确定承运商。"
+        "background_zh": "轮值主持",
+        "sentence_en": "Our two offices alternate in hosting the monthly review.",
+        "translation_zh": "我们的两个办公室轮流主持月度评审。"
       },
       "context": {
-        "en": "Bloomberg reported that Japan Tobacco was mulling a joint cash offer with Altria for Imperial Brands, with no completed transaction announced.",
-        "zh": "彭博社报道，日本烟草正考虑与奥驰亚联合现金收购帝国品牌，目前尚无已完成交易的消息。"
+        "en": "Netanyahu had proposed that the two men alternate in the job of prime minister, each taking a turn.",
+        "zh": "内塔尼亚胡提议两人轮流担任总理，每人担任一段时间。"
       }
     },
     {
-      "id": "2026-11-27-tobacco-prospective",
-      "date": "2026-11-27",
+      "id": "2026-11-30-israel-committed",
+      "date": "2026-11-30",
       "type": "word",
-      "expression": "prospective",
-      "meaning_zh": "潜在的、拟议中的",
-      "example": "The prospective target is a smaller London-listed rival that was worth about $30bn before Altria acknowledged it was considering an offer.",
-      "analysis_zh": "prospective 作形容词放在名词前，表示预期可能成为某种对象的人或事物，如 prospective buyer 或 prospective target。这里强调帝国品牌仍是潜在标的；与 respective（各自的）不同，也不表示已经签约。potential 可直接替换。",
-      "cloze": "The ______ target is a smaller London-listed rival that was worth about $30bn before Altria acknowledged it was considering an offer.",
-      "answer": "prospective",
-      "accepted": [
-        "potential",
-        "possible",
-        "proposed"
-      ],
-      "hint_zh": "潜在的、拟议中的",
-      "why_zh": "此前仅确认考虑报价，因此收购对象仍具有潜在性质。",
+      "expression": "committed",
+      "meaning_zh": "仍坚持支持或维持原有关系",
+      "example": "Eisenkot was reported to remain committed to his existing allies, although a majority might still depend on Arab parties.",
+      "analysis_zh": "remain committed to 指在情况变化或出现其他选择时仍坚持某项承诺或关系。to 是介词，后接名词或动名词。although 引出尚需其他政党支持这一限制，并不表示他已抛弃原来的伙伴。",
+      "cloze": "Eisenkot was reported to remain ______ to his existing allies, although a majority might still depend on Arab parties.",
+      "answer": "committed",
+      "accepted": [],
+      "hint_zh": "仍坚持原有承诺",
+      "why_zh": "remain 与 existing allies 指向维持原有政治立场，而不是开始结盟。",
       "imitation": {
-        "background_zh": "海外合作伙伴筛选",
-        "sentence_en": "We visited the prospective manufacturing partner before starting due diligence.",
-        "translation_zh": "我们在启动尽职调查前拜访了潜在生产合作伙伴。"
+        "background_zh": "调整排期时重申原承诺",
+        "sentence_en": "Despite the delay, we remain committed to the agreed quality checks.",
+        "translation_zh": "尽管进度延后，我们仍会坚持已约定的质量检查。"
       },
       "context": {
-        "en": "The prospective target is a smaller London-listed rival that was worth about $30bn before Altria acknowledged it was considering an offer.",
-        "zh": "潜在收购标的是一家规模较小的伦敦上市竞争对手，在奥驰亚确认正考虑报价前价值约300亿美元。"
+        "en": "Eisenkot was reported to remain committed to his existing allies, although a majority might still depend on Arab parties.",
+        "zh": "据报道，艾森科特仍坚持与现有盟友合作，尽管要争取多数席位可能还要依靠阿拉伯政党。"
       }
     },
     {
-      "id": "2026-11-27-tobacco-rank",
-      "date": "2026-11-27",
+      "id": "2026-11-30-korea-renewing",
+      "date": "2026-11-30",
       "type": "word",
-      "expression": "rank",
-      "meaning_zh": "位列、跻身",
-      "example": "If completed, the purchase would rank among the biggest acquisitions of British companies in the past decade.",
-      "analysis_zh": "rank among the biggest 指按规模等标准归入最靠前的一组，不需要给出精确名次。would 后接动词原形，among 后接复数群体；if completed 使判断依赖交易完成，避免把假设中的并购写成既成事实。count among 也可表示列入其中。",
-      "cloze": "If completed, the purchase would ______ among the biggest acquisitions of British companies in the past decade.",
-      "answer": "rank",
-      "accepted": [
-        "count",
-        "feature"
-      ],
-      "hint_zh": "位列、跻身",
-      "why_zh": "among the biggest 与 if completed 共同限定假设性排名。",
+      "expression": "renewing",
+      "meaning_zh": "恢复或重新加强",
+      "example": "After years in which Russia received more of his attention, Kim Jong Un has been renewing ties with Beijing.",
+      "analysis_zh": "renew ties 表示重新加强已有联系，不是第一次建立关系。has been 加动词的现在分词强调过程仍在延续，前置的 Russia received more of his attention 则解释此前重心不同。",
+      "cloze": "After years in which Russia received more of his attention, Kim Jong Un has been ______ ties with Beijing.",
+      "answer": "renewing",
+      "accepted": [],
+      "hint_zh": "恢复或重新加强",
+      "why_zh": "已有往来与先前重心变化共同指向重新巩固关系。",
       "imitation": {
-        "background_zh": "比较生产项目规模",
-        "sentence_en": "The expansion would rank among the largest investments in the division.",
-        "translation_zh": "这项扩建将跻身该事业部规模最大的投资之列。"
+        "background_zh": "恢复供应商联系",
+        "sentence_en": "We have been renewing ties with our former distributor.",
+        "translation_zh": "我们正在重新加强与原经销商的联系。"
       },
       "context": {
-        "en": "If completed, the purchase would rank among the biggest acquisitions of British companies in the past decade.",
-        "zh": "如果完成，这笔收购将跻身过去十年英国企业规模最大的收购交易之列。"
+        "en": "After years in which Russia received more of his attention, Kim Jong Un has been renewing ties with Beijing.",
+        "zh": "在多年间把更多精力放在俄罗斯之后，金正恩一直在加强与北京原有的联系。"
       }
     },
     {
-      "id": "2026-11-27-marathon-sportsmanship",
-      "date": "2026-11-27",
+      "id": "2026-11-30-korea-opened",
+      "date": "2026-11-30",
       "type": "word",
-      "expression": "sportsmanship",
-      "meaning_zh": "体育精神",
-      "example": "Two Boston marathon runners received an international fair-play award in recognition of their sportsmanship towards a struggling fellow competitor.",
-      "analysis_zh": "sportsmanship 是不可数名词，表示运动中尊重对手、遵守公平原则及展现风度，不指运动技能。in recognition of 表示为表彰某种贡献或品质；fair-play award 与帮助对手的行为给出具体线索，区别于单纯的竞技成绩。",
-      "cloze": "Two Boston marathon runners received an international fair-play award in recognition of their ______ towards a struggling fellow competitor.",
-      "answer": "sportsmanship",
-      "accepted": [
-        "fairness"
-      ],
-      "hint_zh": "体育精神",
-      "why_zh": "公平竞赛奖和帮助竞争者共同说明奖项表彰的是体育精神。",
+      "expression": "opened",
+      "meaning_zh": "开放通行、启用",
+      "example": "His previous trip to China was in October, shortly after a cross-border bridge opened to traffic.",
+      "analysis_zh": "a bridge opens to traffic 指桥梁开放车辆通行，主语可以直接是桥，无需写成被动式。shortly after 只交代时间先后，不足以判断大桥通车是这次访问的原因。",
+      "cloze": "His previous trip to China was in October, shortly after a cross-border bridge ______ to traffic.",
+      "answer": "opened",
+      "accepted": [],
+      "hint_zh": "开放通行、启用",
+      "why_zh": "to traffic 界定了大桥发生的变化。",
       "imitation": {
-        "background_zh": "篮球比赛",
-        "sentence_en": "The players showed sportsmanship by helping an injured opponent off the court.",
-        "translation_zh": "球员们扶受伤的对手离场，展现了体育精神。"
+        "background_zh": "交通节点",
+        "sentence_en": "The access road opened to traffic a week before the site inspection.",
+        "translation_zh": "进场道路在现场检查前一周开放通车。"
       },
       "context": {
-        "en": "Two Boston marathon runners received an international fair-play award in recognition of their sportsmanship towards a struggling fellow competitor.",
-        "zh": "两名波士顿马拉松跑者因对一名陷入困难的竞争者展现出的体育精神而获得国际公平竞赛奖。"
+        "en": "His previous trip to China was in October, shortly after a cross-border bridge opened to traffic.",
+        "zh": "他上一次访华是在10月，当时一座跨境大桥刚开放通行不久。"
       }
     },
     {
-      "id": "2026-11-27-marathon-propped",
-      "date": "2026-11-27",
+      "id": "2026-11-30-korea-evidently",
+      "date": "2026-11-30",
       "type": "word",
-      "expression": "propped",
-      "meaning_zh": "撑住、扶住",
-      "example": "Aaron Beggs and Robson De Oliveira propped up Ajay Haridasse with their shoulders when he could barely stay on his feet, helping him finish the race.",
-      "analysis_zh": "prop up 表示给无法自行保持直立的人或物提供物理支撑，也可比喻维持濒临困难的机构。这里 propped 为过去式，双写 p 后加 ed；with their shoulders 和 barely stay on his feet 明确是身体支撑，不能理解为一般鼓励。",
-      "cloze": "Aaron Beggs and Robson De Oliveira ______ up Ajay Haridasse with their shoulders when he could barely stay on his feet, helping him finish the race.",
-      "answer": "propped",
-      "accepted": [
-        "held",
-        "supported"
-      ],
-      "hint_zh": "撑住、扶住",
-      "why_zh": "肩膀提供支撑、对方无法站稳，构成 prop up 的直接物理语境。",
+      "expression": "evidently",
+      "meaning_zh": "显然、看来",
+      "example": "China and North Korea now say their leaders will meet there soon; with Donald Trump also expressing interest in a meeting, Kim is evidently in demand.",
+      "analysis_zh": "evidently 标记根据已给出的事实作出的推断，语气并非毫无根据的猜想。这里依据是北京和华盛顿都表现出会晤意愿；in demand 是概括性表达，并不保证每场会晤都会举行。",
+      "cloze": "China and North Korea now say their leaders will meet there soon; with Donald Trump also expressing interest in a meeting, Kim is ______ in demand.",
+      "answer": "evidently",
+      "accepted": [],
+      "hint_zh": "显然、看来",
+      "why_zh": "with 引出的事实是作者作出推断的线索。",
       "imitation": {
-        "background_zh": "户外摄影",
-        "sentence_en": "We propped up the reflector with a spare tripod.",
-        "translation_zh": "我们用备用三脚架撑住反光板。"
+        "background_zh": "总结联合评审",
+        "sentence_en": "With three teams asking to join, the pilot is evidently attracting interest.",
+        "translation_zh": "三个团队都提出想加入试点，可见该试点引起了关注。"
       },
       "context": {
-        "en": "Aaron Beggs and Robson De Oliveira propped up Ajay Haridasse with their shoulders when he could barely stay on his feet, helping him finish the race.",
-        "zh": "阿贾伊·哈里达塞几乎无法站稳时，亚伦·贝格斯和罗布森·德奥利韦拉用肩膀扶住他，帮助他完成比赛。"
+        "en": "China and North Korea now say their leaders will meet there soon; with Donald Trump also expressing interest in a meeting, Kim is evidently in demand.",
+        "zh": "中朝现在表示两国领导人很快将在中国会面；特朗普也表达了会晤兴趣，可见金正恩颇受关注。"
       }
     },
     {
-      "id": "2026-11-27-marathon-unaided",
-      "date": "2026-11-27",
+      "id": "2026-11-30-swiss-ease",
+      "date": "2026-11-30",
       "type": "word",
-      "expression": "unaided",
-      "meaning_zh": "独力地、在无人协助下",
-      "example": "De Oliveira later collapsed and said he would not have been strong enough to help Haridasse unaided, without the other runner's assistance.",
-      "analysis_zh": "unaided 可以作副词或形容词，强调没有外部帮助或辅助设备。此处修饰 help，后面的 without the other runner's assistance 直接解释含义。alone 有时只强调独处，unaided 更关注完成任务所需的支持；would not have been 表示假设条件下的能力限制。",
-      "cloze": "De Oliveira later collapsed and said he would not have been strong enough to help Haridasse ______, without the other runner's assistance.",
-      "answer": "unaided",
-      "accepted": [
-        "alone",
-        "independently",
-        "unassisted"
-      ],
-      "hint_zh": "独力地、在无人协助下",
-      "why_zh": "without assistance 与两人共同扶持的事实明确限定独力完成的含义。",
+      "expression": "ease",
+      "meaning_zh": "放宽而非取消",
+      "example": "By 54.3% to 45.7%, Swiss voters backed a proposal to ease restrictions on sales of military equipment to certain Western partners.",
+      "analysis_zh": "ease restrictions 表示降低限制强度，并不等于 lift all restrictions。to certain Western partners 把适用对象限制在部分国家，因此不能把这次调整概括为对所有目的地开放。",
+      "cloze": "By 54.3% to 45.7%, Swiss voters backed a proposal to ______ restrictions on sales of military equipment to certain Western partners.",
+      "answer": "ease",
+      "accepted": [],
+      "hint_zh": "放宽而非取消",
+      "why_zh": "certain 把适用范围缩小，不能理解为取消全部限制。",
       "imitation": {
-        "background_zh": "独立完成设备搬运",
-        "sentence_en": "The technician could not lift the equipment unaided.",
-        "translation_zh": "技术员无法在无人协助的情况下抬起设备。"
+        "background_zh": "调整临时办法",
+        "sentence_en": "The regulator agreed to ease restrictions on trial imports.",
+        "translation_zh": "监管机构同意放宽试验性进口限制。"
       },
       "context": {
-        "en": "De Oliveira later collapsed and said he would not have been strong enough to help Haridasse unaided, without the other runner's assistance.",
-        "zh": "德奥利韦拉后来倒下，并表示如果没有另一名跑者的帮助，他没有足够的力气独自帮助哈里达塞。"
+        "en": "By 54.3% to 45.7%, Swiss voters backed a proposal to ease restrictions on sales of military equipment to certain Western partners.",
+        "zh": "瑞士选民以54.3%对45.7%的票数支持放宽向部分西方伙伴销售军用物资的限制。"
+      }
+    },
+    {
+      "id": "2026-11-30-swiss-plummeted",
+      "date": "2026-11-30",
+      "type": "word",
+      "expression": "plummeted",
+      "meaning_zh": "急剧下跌",
+      "example": "Parliament had previously backed the change after arms exports plummeted, dropping steeply rather than just dipping for a month.",
+      "analysis_zh": "plummet 表示程度很大的下跌，比 dip 更强调幅度，常用于销量、价格与出口。arms exports 自己作主语即可；后半句的幅度对照 是释义线索，不应据此补写任何未经报道的跌幅数字。",
+      "cloze": "Parliament had previously backed the change after arms exports ______, dropping steeply rather than just dipping for a month.",
+      "answer": "plummeted",
+      "accepted": [],
+      "hint_zh": "急剧下跌",
+      "why_zh": "steeply 与 just dipping 的对照限定下跌程度。",
+      "imitation": {
+        "background_zh": "观察月度销量",
+        "sentence_en": "Sales plummeted after a temporary purchasing ban.",
+        "translation_zh": "临时采购禁令生效后，销量急剧下跌。"
+      },
+      "context": {
+        "en": "Parliament had previously backed the change after arms exports plummeted, dropping steeply rather than just dipping for a month.",
+        "zh": "军品出口大幅下滑后，议会此前已支持改革；这不是一个月的小幅回落。"
+      }
+    },
+    {
+      "id": "2026-11-30-swiss-forcing",
+      "date": "2026-11-30",
+      "type": "word",
+      "expression": "forcing",
+      "meaning_zh": "使……不得不发生",
+      "example": "Left-wing groups challenged the reform, forcing a nationwide referendum; the measure voters approved did not include Ukraine.",
+      "analysis_zh": "逗号后的 forcing 是现在分词短语，补充前一动作引起的结果，而不是另一个有主语的并列句。force a vote 在新闻里常描述程序被触发，不是说有人被强迫投特定选项。",
+      "cloze": "Left-wing groups challenged the reform, ______ a nationwide referendum; the measure voters approved did not include Ukraine.",
+      "answer": "forcing",
+      "accepted": [],
+      "hint_zh": "使……不得不发生",
+      "why_zh": "挑战修法在前、公投在后，空处连接原因与结果。",
+      "imitation": {
+        "background_zh": "要求正式裁决",
+        "sentence_en": "The objection went on record, forcing a second vote.",
+        "translation_zh": "异议被正式记录，导致必须再投一次票。"
+      },
+      "context": {
+        "en": "Left-wing groups challenged the reform, forcing a nationwide referendum; the measure voters approved did not include Ukraine.",
+        "zh": "左翼团体挑战改革，促成全国公投；选民通过的措施不包括乌克兰。"
+      }
+    },
+    {
+      "id": "2026-11-30-amazon-unveiled",
+      "date": "2026-11-30",
+      "type": "word",
+      "expression": "unveiled",
+      "meaning_zh": "正式亮相、公布",
+      "example": "Amazon Web Services unveiled a new set of office tools aimed at customers already using products from Microsoft or Google.",
+      "analysis_zh": "unveil a product 指第一次对外公开展示，不保证产品当天全面开售。aimed at 交代想争取的用户对象；后文说一项工具在测试，也提醒不能把发布消息等同于全面可用。",
+      "cloze": "Amazon Web Services ______ a new set of office tools aimed at customers already using products from Microsoft or Google.",
+      "answer": "unveiled",
+      "accepted": [],
+      "hint_zh": "正式亮相、公布",
+      "why_zh": "测试还在进行，说明此处是把新工具公开亮相。",
+      "imitation": {
+        "background_zh": "展示试产方案",
+        "sentence_en": "The team unveiled the prototype before opening the pilot to customers.",
+        "translation_zh": "团队先公开展示了原型，再开放客户试用。"
+      },
+      "context": {
+        "en": "Amazon Web Services unveiled a new set of office tools aimed at customers already using products from Microsoft or Google.",
+        "zh": "亚马逊云科技公布了一套面向微软或谷歌产品现有用户的新办公工具。"
+      }
+    },
+    {
+      "id": "2026-11-30-amazon-leasing",
+      "date": "2026-11-30",
+      "type": "word",
+      "expression": "leasing",
+      "meaning_zh": "出租容量或使用权",
+      "example": "The business makes most of its revenue by leasing computing and storage capacity to customers, but it is now testing a word processor.",
+      "analysis_zh": "lease 可指租入或出租，判断方向要看宾语和介词；lease capacity to customers 是把容量出租给客户。by 后接动词的现在分词交代收入渠道，转折后才引入办公软件。",
+      "cloze": "The business makes most of its revenue by ______ computing and storage capacity to customers, but it is now testing a word processor.",
+      "answer": "leasing",
+      "accepted": [],
+      "hint_zh": "出租容量或使用权",
+      "why_zh": "to customers 明确 AWS 是出租方。",
+      "imitation": {
+        "background_zh": "租用外部仓储",
+        "sentence_en": "The operator earns money by leasing warehouse space to importers.",
+        "translation_zh": "运营商通过向进口商出租仓库空间赚钱。"
+      },
+      "context": {
+        "en": "The business makes most of its revenue by leasing computing and storage capacity to customers, but it is now testing a word processor.",
+        "zh": "这家业务的大部分收入来自向客户出租计算和存储容量，不过它现在正在测试文字处理工具。"
+      }
+    },
+    {
+      "id": "2026-11-30-amazon-attract",
+      "date": "2026-11-30",
+      "type": "word",
+      "expression": "attract",
+      "meaning_zh": "吸引用户、争取采用",
+      "example": "Spreadsheet and presentation tools are planned too, although a previous attempt did not attract many users.",
+      "analysis_zh": "attract users 指让用户产生兴趣并开始使用，不是 retain users 所指的留住现有用户。did not 后必须接原形；although 把产品扩张计划和此前采用人数少形成对照。",
+      "cloze": "Spreadsheet and presentation tools are planned too, although a previous attempt did not ______ many users.",
+      "answer": "attract",
+      "accepted": [],
+      "hint_zh": "吸引用户、争取采用",
+      "why_zh": "关键是此前用户没被吸引来，不是已有用户流失。",
+      "imitation": {
+        "background_zh": "评估内部工具",
+        "sentence_en": "A better search function could attract more users to the tracker.",
+        "translation_zh": "更好用的搜索功能可能吸引更多人使用该跟踪工具。"
+      },
+      "context": {
+        "en": "Spreadsheet and presentation tools are planned too, although a previous attempt did not attract many users.",
+        "zh": "该公司也计划推出电子表格和演示工具，尽管上一次尝试并没有吸引多少用户。"
+      }
+    },
+    {
+      "id": "2026-11-30-oil-postponed",
+      "date": "2026-11-30",
+      "type": "word",
+      "expression": "postponed",
+      "meaning_zh": "延后作决定",
+      "example": "OPEC and its partners postponed their decision on 2027 production quotas while they waited for an assessment of members' capacity.",
+      "analysis_zh": "postpone a decision 是把决定移到以后，并非取消程序，也不意味着旧配额马上失效。while they waited 说明延后的原因；capacity 是生产能力，不能直接等同于实际产量。",
+      "cloze": "OPEC and its partners ______ their decision on 2027 production quotas while they waited for an assessment of members' capacity.",
+      "answer": "postponed",
+      "accepted": [],
+      "hint_zh": "延后作决定",
+      "why_zh": "评估尚未结束，决定往后延而非取消。",
+      "imitation": {
+        "background_zh": "推迟审核决定",
+        "sentence_en": "The committee postponed the decision pending the inspection report.",
+        "translation_zh": "委员会推迟决定，等待检查报告。"
+      },
+      "context": {
+        "en": "OPEC and its partners postponed their decision on 2027 production quotas while they waited for an assessment of members' capacity.",
+        "zh": "欧佩克及伙伴推迟了对2027年产量配额的决定，以等待成员国产能评估。"
+      }
+    },
+    {
+      "id": "2026-11-30-oil-flouted",
+      "date": "2026-11-30",
+      "type": "word",
+      "expression": "flouted",
+      "meaning_zh": "公然无视规则",
+      "example": "Some members had already flouted their quotas by disregarding the agreed limits, making a new ceiling harder to negotiate.",
+      "analysis_zh": "flout a rule 或 flout a quota 带有明知而不顾的意味，比中性的 fail to meet 更强。注意不要和 flaunt（炫耀）混淆；by disregarding the agreed limits 描述的是不守约。",
+      "cloze": "Some members had already ______ their quotas by disregarding the agreed limits, making a new ceiling harder to negotiate.",
+      "answer": "flouted",
+      "accepted": [],
+      "hint_zh": "公然无视规则",
+      "why_zh": "商定上限未被遵守，且语气强于无意没达标。",
+      "imitation": {
+        "background_zh": "执行交接流程",
+        "sentence_en": "Two contractors flouted the agreed inspection rules.",
+        "translation_zh": "两家承包商公然违反了商定的检查规则。"
+      },
+      "context": {
+        "en": "Some members had already flouted their quotas by disregarding the agreed limits, making a new ceiling harder to negotiate.",
+        "zh": "部分成员此前已无视商定的约束，违反了自己的配额，这令新上限更难谈定。"
+      }
+    },
+    {
+      "id": "2026-11-30-oil-wrested",
+      "date": "2026-11-30",
+      "type": "word",
+      "expression": "wrested",
+      "meaning_zh": "夺取、争得控制权",
+      "example": "The Iran war disrupted exports, while China wrested more control of the market, weakening the producers' grip.",
+      "analysis_zh": "wrest control 表示费力地从原有掌控者手中取得控制权，强调力量对比改变。这里 more 和 weakening the producers' grip 只表明影响力转移，不应理解成产油国完全失去影响力。",
+      "cloze": "The Iran war disrupted exports, while China ______ more control of the market, weakening the producers' grip.",
+      "answer": "wrested",
+      "accepted": [],
+      "hint_zh": "夺取、争得控制权",
+      "why_zh": "产油方控制力减弱，与中国争得更多控制力相互对应。",
+      "imitation": {
+        "background_zh": "渠道话语权变化",
+        "sentence_en": "The distributor wrested control of pricing from its former partner.",
+        "translation_zh": "经销商从原合作方手中夺得了定价权。"
+      },
+      "context": {
+        "en": "The Iran war disrupted exports, while China wrested more control of the market, weakening the producers' grip.",
+        "zh": "伊朗战争扰乱出口；与此同时，中国取得了更多市场控制力，产油国的掌控力有所减弱。"
+      }
+    },
+    {
+      "id": "2026-11-30-space-mission",
+      "date": "2026-11-30",
+      "type": "word",
+      "expression": "mission",
+      "meaning_zh": "有明确目标的任务",
+      "example": "Muhammad Zeeshan Ali returned from a Chinese space mission that took him to the Tiangong station.",
+      "analysis_zh": "space mission 指一项有目标与时间安排的航天任务；station 则是目的地，不是任务本身。that took him to 修饰前面的任务，说明这趟任务去哪里，不是给空间站改名称。",
+      "cloze": "Muhammad Zeeshan Ali returned from a Chinese space ______ that took him to the Tiangong station.",
+      "answer": "mission",
+      "accepted": [],
+      "hint_zh": "有明确目标的任务",
+      "why_zh": "that took him to 指向把人送往目的地的一整项任务。",
+      "imitation": {
+        "background_zh": "安排海外技术支援",
+        "sentence_en": "The engineer joined a short technical mission to the partner site.",
+        "translation_zh": "工程师参加了一次前往合作方场地的短期技术支援任务。"
+      },
+      "context": {
+        "en": "Muhammad Zeeshan Ali returned from a Chinese space mission that took him to the Tiangong station.",
+        "zh": "穆罕默德·齐尚·阿里结束一趟前往天宫空间站的中国航天任务后返回。"
+      }
+    },
+    {
+      "id": "2026-11-30-space-orbit",
+      "date": "2026-11-30",
+      "type": "word",
+      "expression": "orbit",
+      "meaning_zh": "进入轨道；此处为名词",
+      "example": "He was the first Pakistani to reach orbit around Earth and the first foreign national to visit the station.",
+      "analysis_zh": "reach orbit 在航天报道里强调已进入可绕行天体的轨道，不只是离开地面或飞到高处。around Earth 说明围绕的对象；并列的两个 first 分别限定国籍与访问空间站。",
+      "cloze": "He was the first Pakistani to reach ______ around Earth and the first foreign national to visit the station.",
+      "answer": "orbit",
+      "accepted": [],
+      "hint_zh": "进入轨道；此处为名词",
+      "why_zh": "around Earth 是判定轨道而非笼统太空的线索。",
+      "imitation": {
+        "background_zh": "解读发射新闻",
+        "sentence_en": "The satellite reached orbit before deploying its solar panels.",
+        "translation_zh": "卫星先进入轨道，随后展开太阳能板。"
+      },
+      "context": {
+        "en": "He was the first Pakistani to reach orbit around Earth and the first foreign national to visit the station.",
+        "zh": "他是首位进入地球轨道的巴基斯坦人，也是首位访问该空间站的外国公民。"
+      }
+    },
+    {
+      "id": "2026-11-30-space-involved",
+      "date": "2026-11-30",
+      "type": "word",
+      "expression": "involved",
+      "meaning_zh": "加入并实际参与",
+      "example": "China hopes other countries will get involved with Tiangong, taking part rather than simply following its progress from the ground.",
+      "analysis_zh": "get involved with 表示投身于某项活动并发挥作用，不只是 be aware of 所指的关注或知晓。taking part 是释义线索；hopes 则说明这是愿望，不是有关国家已同意参加的确认。",
+      "cloze": "China hopes other countries will get ______ with Tiangong, taking part rather than simply following its progress from the ground.",
+      "answer": "involved",
+      "accepted": [],
+      "hint_zh": "加入并实际参与",
+      "why_zh": "taking part 与 simply following 的对照限定了实际参与。",
+      "imitation": {
+        "background_zh": "邀请质量团队加入",
+        "sentence_en": "We asked the quality team to get involved with the next pilot run.",
+        "translation_zh": "我们请质量团队参与下一轮试产。"
+      },
+      "context": {
+        "en": "China hopes other countries will get involved with Tiangong, taking part rather than simply following its progress from the ground.",
+        "zh": "中国希望其他国家参与天宫空间站，而不只是从地面关注其进展。"
       }
     }
   ],
   "passages": [
     {
-      "id": "2026-11-27-ukraine",
-      "date": "2026-11-27",
-      "title": "Kyiv responds to Washington",
-      "body": "Zelensky took {{2026-11-27-ukraine-exception}} to Trump's description of Putin as a friend, openly questioning the language used about Russia's leader. He {{2026-11-27-ukraine-likened}} the description to calling Hitler a friend during the second world war. Trump, meanwhile, said he had pressed Putin for a {{2026-11-27-ukraine-cessation}} of military aggression in Europe as a way to end the war."
+      "id": "2026-11-30-spain",
+      "date": "2026-11-30",
+      "title": "A new arithmetic in Madrid",
+      "body": "Voter {{2026-11-30-spain-turnout}} exceeded 79%, meaning that nearly four in five eligible voters took part. Although the People's Party finished first without a majority, Pedro Sánchez {{2026-11-30-spain-conceded}} defeat on Sunday. The following day he {{2026-11-30-spain-resigned}} as Socialist Party leader, while the winning party still needed Vox's votes to reach a majority."
     },
     {
-      "id": "2026-11-27-ecb",
-      "date": "2026-11-27",
-      "title": "Europe chooses its next monetary chief",
-      "body": "The Netherlands dropped its campaign for Klaas Knot and threw its {{2026-11-27-ecb-weight}} behind the Spanish economist Pablo Hernández de Cos. The European Council chose him to lead the ECB from February, and he will have his work {{2026-11-27-ecb-cut}} out for him. An energy shock is raising inflation, while several countries face growing burdens from {{2026-11-27-ecb-servicing}} their public debt."
+      "id": "2026-11-30-israel",
+      "date": "2026-11-30",
+      "title": "Two hours at the negotiating table",
+      "body": "After a two-hour meeting with Binyamin Netanyahu, Gadi Eisenkot {{2026-11-30-israel-played}} down the prospect of sharing power, signalling that no deal was close. Netanyahu had proposed that the two men {{2026-11-30-israel-alternate}} in the job of prime minister, each taking a turn. Eisenkot was reported to remain {{2026-11-30-israel-committed}} to his existing allies, although a majority might still depend on Arab parties."
     },
     {
-      "id": "2026-11-27-spacex",
-      "date": "2026-11-27",
-      "title": "A share giveaway for American children",
-      "body": "Musk described a two-share gift for each American child, with himself and SpaceX contributing one share {{2026-11-27-spacex-apiece}}. SpaceX made the gift {{2026-11-27-spacex-contingent}} on having an active Trump investment account, so the offer is subject to an explicit condition. The administration estimates that roughly 70m accounts exist, but whether the 60m created automatically {{2026-11-27-spacex-qualify}} for the gift remains unclear."
+      "id": "2026-11-30-korea",
+      "date": "2026-11-30",
+      "title": "A visit on the diplomatic calendar",
+      "body": "After years in which Russia received more of his attention, Kim Jong Un has been {{2026-11-30-korea-renewing}} ties with Beijing. His previous trip to China was in October, shortly after a cross-border bridge {{2026-11-30-korea-opened}} to traffic. China and North Korea now say their leaders will meet there soon; with Donald Trump also expressing interest in a meeting, Kim is {{2026-11-30-korea-evidently}} in demand."
     },
     {
-      "id": "2026-11-27-argentina",
-      "date": "2026-11-27",
-      "title": "Buenos Aires changes monetary rules",
-      "body": "Argentina's lawmakers approved a ban on {{2026-11-27-argentina-monetising}} government deficits, meaning the central bank could no longer create money to fund state expenditure. The Senate also advanced a separate measure that would {{2026-11-27-argentina-dispense}} with next year's primary elections, effectively doing away with that stage of the electoral process. Opponents say President Javier Milei is trying to {{2026-11-27-argentina-tilt}} the electoral playing field in his favour, rather than merely simplifying the process."
+      "id": "2026-11-30-swiss",
+      "date": "2026-11-30",
+      "title": "A close ballot in Switzerland",
+      "body": "By 54.3% to 45.7%, Swiss voters backed a proposal to {{2026-11-30-swiss-ease}} restrictions on sales of military equipment to certain Western partners. Parliament had previously backed the change after arms exports {{2026-11-30-swiss-plummeted}}, dropping steeply rather than just dipping for a month. Left-wing groups challenged the reform, {{2026-11-30-swiss-forcing}} a nationwide referendum; the measure voters approved did not include Ukraine."
     },
     {
-      "id": "2026-11-27-nz",
-      "date": "2026-11-27",
-      "title": "A narrow result in Wellington",
-      "body": "New Zealand's governing conservative coalition finished one seat {{2026-11-27-nz-shy}} of a parliamentary majority. Christopher Luxon, the {{2026-11-27-nz-incumbent}} prime minister seeking to remain in office, has faced economic stagnation and persistent inflation during his time in power. The centrist Opportunity Party could become a {{2026-11-27-nz-kingmaker}}, since its backing may determine whether Luxon can form a government or has to seek another election."
+      "id": "2026-11-30-amazon",
+      "date": "2026-11-30",
+      "title": "Amazon looks beyond infrastructure",
+      "body": "Amazon Web Services {{2026-11-30-amazon-unveiled}} a new set of office tools aimed at customers already using products from Microsoft or Google. The business makes most of its revenue by {{2026-11-30-amazon-leasing}} computing and storage capacity to customers, but it is now testing a word processor. Spreadsheet and presentation tools are planned too, although a previous attempt did not {{2026-11-30-amazon-attract}} many users."
     },
     {
-      "id": "2026-11-27-tobacco",
-      "date": "2026-11-27",
-      "title": "Cigarette groups explore a British deal",
-      "body": "Bloomberg reported that Japan Tobacco was {{2026-11-27-tobacco-mulling}} a joint cash offer with Altria for Imperial Brands, with no completed transaction announced. The {{2026-11-27-tobacco-prospective}} target is a smaller London-listed rival that was worth about $30bn before Altria acknowledged it was considering an offer. If completed, the purchase would {{2026-11-27-tobacco-rank}} among the biggest acquisitions of British companies in the past decade."
+      "id": "2026-11-30-oil",
+      "date": "2026-11-30",
+      "title": "Oil ministers leave a decision open",
+      "body": "OPEC and its partners {{2026-11-30-oil-postponed}} their decision on 2027 production quotas while they waited for an assessment of members' capacity. Some members had already {{2026-11-30-oil-flouted}} their quotas by disregarding the agreed limits, making a new ceiling harder to negotiate. The Iran war disrupted exports, while China {{2026-11-30-oil-wrested}} more control of the market, weakening the producers' grip."
     },
     {
-      "id": "2026-11-27-marathon",
-      "date": "2026-11-27",
-      "title": "An award for two Boston runners",
-      "body": "Two Boston marathon runners received an international fair-play award in recognition of their {{2026-11-27-marathon-sportsmanship}} towards a struggling fellow competitor. Aaron Beggs and Robson De Oliveira {{2026-11-27-marathon-propped}} up Ajay Haridasse with their shoulders when he could barely stay on his feet, helping him finish the race. De Oliveira later collapsed and said he would not have been strong enough to help Haridasse {{2026-11-27-marathon-unaided}}, without the other runner's assistance."
+      "id": "2026-11-30-space",
+      "date": "2026-11-30",
+      "title": "A traveller returns from Tiangong",
+      "body": "Muhammad Zeeshan Ali returned from a Chinese space {{2026-11-30-space-mission}} that took him to the Tiangong station. He was the first Pakistani to reach {{2026-11-30-space-orbit}} around Earth and the first foreign national to visit the station. China hopes other countries will get {{2026-11-30-space-involved}} with Tiangong, taking part rather than simply following its progress from the ground."
     }
   ]
 }
