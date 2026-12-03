@@ -1,588 +1,571 @@
 {
   "schema_version": 3,
   "edition": {
-    "date": "2026-12-01",
-    "title": "The World in Brief · Contextual Cloze · 1 December 2026",
-    "summary_zh": "七则独立改写的英文新闻共21空，练习制度性要求、外交语气、司法动词、谈判条件与高管交接。",
+    "date": "2026-12-02",
+    "title": "The World in Brief · Contextual Cloze · 2 December 2026",
+    "summary_zh": "七则独立改写、21 个语境空，练习企业经营、听证措辞、审批改革、外交选择、管辖权与天体观测。",
     "source_url": "https://www.economist.com/the-world-in-brief",
     "source_label": "The Economist · 订阅邮件学习版",
     "source_mode": "gmail",
     "is_demo": false,
-    "generated_at": "2026-12-02T05:05:41.873Z"
+    "generated_at": "2026-12-03T05:05:34.394Z"
   },
   "items": [
     {
-      "id": "2026-12-01-ai-mandate",
-      "date": "2026-12-01",
+      "id": "2026-12-02-omaha-ailing",
+      "date": "2026-12-02",
       "type": "word",
-      "expression": "mandate",
-      "meaning_zh": "以法规明文要求",
-      "example": "Amodei asked lawmakers to mandate a pause by law before new models could help build the next generation.",
-      "analysis_zh": "mandate a pause 表示以制度或法律明文规定必须暂停，by law 把权力来源限定为法律。require 也准确，强调有此要求而不限定其来源。recommend 仅表示建议，不符合立法者被要求把它写进规则的语境。",
-      "cloze": "Amodei asked lawmakers to ______ a pause by law before new models could help build the next generation.",
-      "answer": "mandate",
+      "expression": "ailing",
+      "meaning_zh": "经营不佳的",
+      "example": "Berkshire was an ailing textile business when Warren Buffett took control, with its original operations in poor financial health.",
+      "analysis_zh": "这里的 ailing 不是指人身体生病，而是用健康隐喻描写企业的经营困境。句尾的 poor financial health 是照应线索。struggling 同样自然；ailing 更强调持续处于不良状态，不等于企业已破产。",
+      "cloze": "Berkshire was an ______ textile business when Warren Buffett took control, with its original operations in poor financial health.",
+      "answer": "ailing",
       "accepted": [
-        "require"
+        "struggling"
       ],
-      "hint_zh": "以法规明文要求",
-      "why_zh": "by law 点明动作是以法律强制规定。",
+      "hint_zh": "经营不佳的",
+      "why_zh": "同一句两处健康和财务线索支持比喻义。",
       "imitation": {
-        "background_zh": "供应商合同",
-        "sentence_en": "The new policy will mandate a second inspection for high-risk shipments.",
-        "translation_zh": "新政策将规定高风险货件必须再检查一次。"
+        "background_zh": "工厂复盘",
+        "sentence_en": "The group turned its ailing packaging business around by cutting waste.",
+        "translation_zh": "集团通过减少浪费扭转了包装业务的困境。"
       },
       "context": {
-        "en": "Amodei asked lawmakers to mandate a pause by law before new models could help build the next generation.",
-        "zh": "阿莫代伊呼吁立法者用法律规定一段等待期，新模型过后才能协助开发下一代。"
+        "en": "Berkshire was an ailing textile business when Warren Buffett took control, with its original operations in poor financial health.",
+        "zh": "巴菲特取得控制权时，伯克希尔的纺织业务经营不佳，原有业务的财务状况不健康。"
       }
     },
     {
-      "id": "2026-12-01-ai-successors",
-      "date": "2026-12-01",
+      "id": "2026-12-02-omaha-conglomerate",
+      "date": "2026-12-02",
       "type": "word",
-      "expression": "successors",
-      "meaning_zh": "继任者；后继型号",
-      "example": "The proposal would affect the use of trained systems to build their successors, the models that would come after them.",
-      "analysis_zh": "their 承接已训练的系统，逗号后的同位语明确指后续型号。successor 可指接任某职务的人，也可指产品的下一代；predecessor 则指此前的人或物，代际方向相反。replacements 也可，但强调替代关系。",
-      "cloze": "The proposal would affect the use of trained systems to build their ______, the models that would come after them.",
-      "answer": "successors",
-      "accepted": [
-        "replacements"
-      ],
-      "hint_zh": "继任者；后继型号",
-      "why_zh": "同位语给出了前代和后代的顺序。",
-      "imitation": {
-        "background_zh": "系统切换",
-        "sentence_en": "We will retire both tools after their successors pass acceptance testing.",
-        "translation_zh": "两款工具的后继系统通过验收后，我们会停用旧工具。"
-      },
-      "context": {
-        "en": "The proposal would affect the use of trained systems to build their successors, the models that would come after them.",
-        "zh": "该提案将影响如何使用训练完成的系统来开发后继模型。"
-      }
-    },
-    {
-      "id": "2026-12-01-ai-guardrails",
-      "date": "2026-12-01",
-      "type": "word",
-      "expression": "guardrails",
-      "meaning_zh": "约束性防护措施",
-      "example": "Anthropic postponed work on its next model while strengthening guardrails designed to limit how the technology could be used.",
-      "analysis_zh": "guardrails 字面是护栏，借指限制自动化应用和人员操作的规则。designed to limit 表明其功能是设边界，不是在项目中计量进度。safeguards 也自然，含义更宽，还包括监测、备份等不一定设边界的措施。",
-      "cloze": "Anthropic postponed work on its next model while strengthening ______ designed to limit how the technology could be used.",
-      "answer": "guardrails",
-      "accepted": [
-        "safeguards"
-      ],
-      "hint_zh": "约束性防护措施",
-      "why_zh": "目的结构指出这里需要能防止越界的限制。",
-      "imitation": {
-        "background_zh": "预算控制",
-        "sentence_en": "We added guardrails so purchase orders cannot exceed the approved budget.",
-        "translation_zh": "我们设置了限制，使采购订单不能超过获批预算。"
-      },
-      "context": {
-        "en": "Anthropic postponed work on its next model while strengthening guardrails designed to limit how the technology could be used.",
-        "zh": "Anthropic推迟下一代模型开发，同时加强限制技术使用方式的防护措施。"
-      }
-    },
-    {
-      "id": "2026-12-01-visit-itinerary",
-      "date": "2026-12-01",
-      "type": "word",
-      "expression": "itinerary",
-      "meaning_zh": "行程安排",
-      "example": "Kim Jong Un began a three-day state visit to China, but little was known about his itinerary beyond talks with Xi Jinping.",
-      "analysis_zh": "itinerary 专指一趟旅程的各站及活动安排。three-day state visit 提供旅行场景，beyond talks 指会谈只是其中一项。agenda 常指开会的议题，而 schedule 也可用于活动时间表，覆盖范围比 itinerary 更宽。",
-      "cloze": "Kim Jong Un began a three-day state visit to China, but little was known about his ______ beyond talks with Xi Jinping.",
-      "answer": "itinerary",
-      "accepted": [
-        "schedule"
-      ],
-      "hint_zh": "行程安排",
-      "why_zh": "三天访问中除会谈外还有其他站点和活动。",
-      "imitation": {
-        "background_zh": "客户来访",
-        "sentence_en": "Please leave an hour in the itinerary for a production-line tour.",
-        "translation_zh": "请在来访行程中留一小时参观产线。"
-      },
-      "context": {
-        "en": "Kim Jong Un began a three-day state visit to China, but little was known about his itinerary beyond talks with Xi Jinping.",
-        "zh": "金正恩开始对中国进行三天国事访问，公开信息除与习近平会谈外很少。"
-      }
-    },
-    {
-      "id": "2026-12-01-visit-bolster",
-      "date": "2026-12-01",
-      "type": "word",
-      "expression": "bolster",
-      "meaning_zh": "加强；巩固",
-      "example": "The formal visit was expected to bolster ties that had already begun to improve.",
-      "analysis_zh": "bolster ties 强调为既有关系增添支撑。already begun to improve 说明关系并非从零建立，也没有断绝后再恢复。expected to 把效果放在预期层面；strengthen 在这里也自然，restore 则暗示关系曾经失去。",
-      "cloze": "The formal visit was expected to ______ ties that had already begun to improve.",
-      "answer": "bolster",
-      "accepted": [
-        "strengthen",
-        "reinforce"
-      ],
-      "hint_zh": "加强；巩固",
-      "why_zh": "已经改善的关系可以继续巩固，而不必重新建立。",
-      "imitation": {
-        "background_zh": "跨部门协作",
-        "sentence_en": "A joint inventory review could bolster trust between the two offices.",
-        "translation_zh": "联合盘点可以增进两个办事处之间的信任。"
-      },
-      "context": {
-        "en": "The formal visit was expected to bolster ties that had already begun to improve.",
-        "zh": "外界预计，正式访问将进一步巩固已经开始改善的双边关系。"
-      }
-    },
-    {
-      "id": "2026-12-01-visit-facilitate",
-      "date": "2026-12-01",
-      "type": "word",
-      "expression": "facilitate",
-      "meaning_zh": "便利；使更容易",
-      "example": "A newly opened bridge could facilitate cross-border trade by making it easier to move goods.",
-      "analysis_zh": "facilitate trade 侧重降低障碍，使贸易更便利。by making it easier 给出实际机制，同时 could 保留不确定性。boost 更强调贸易量提升；这种增长仍需要实际数据来证明，不能从交通条件改善直接断定。",
-      "cloze": "A newly opened bridge could ______ cross-border trade by making it easier to move goods.",
-      "answer": "facilitate",
-      "accepted": [
-        "ease"
-      ],
-      "hint_zh": "便利；使更容易",
-      "why_zh": "by making it easier 给出便利化而不是已增长的证据。",
-      "imitation": {
-        "background_zh": "注册资料",
-        "sentence_en": "A shared file index will facilitate the review of the registration package.",
-        "translation_zh": "统一的文件索引会让注册资料审核更顺畅。"
-      },
-      "context": {
-        "en": "A newly opened bridge could facilitate cross-border trade by making it easier to move goods.",
-        "zh": "一座新启用的桥梁可通过便利货物过境促进跨境贸易。"
-      }
-    },
-    {
-      "id": "2026-12-01-court-stayed",
-      "date": "2026-12-01",
-      "type": "word",
-      "expression": "stayed",
-      "meaning_zh": "司法暂缓执行",
-      "example": "A federal judge stayed the execution, putting it on hold while a legal challenge could be considered.",
-      "analysis_zh": "stay 在此是法律上的及物动词，指暂停执行或诉讼程序。putting it on hold 明示这属于暂时措施，并不推翻定罪；它也不同于日常不及物用法 stay at home。suspended 是准确但更通用的同义表达。",
-      "cloze": "A federal judge ______ the execution, putting it on hold while a legal challenge could be considered.",
-      "answer": "stayed",
-      "accepted": [
-        "suspended",
-        "halted"
-      ],
-      "hint_zh": "司法暂缓执行",
-      "why_zh": "后半句直接解释动作是暂时搁置。",
-      "imitation": {
-        "background_zh": "国际新闻",
-        "sentence_en": "The court stayed enforcement pending the appeal.",
-        "translation_zh": "法院裁定在上诉待决期间暂停执行。"
-      },
-      "context": {
-        "en": "A federal judge stayed the execution, putting it on hold while a legal challenge could be considered.",
-        "zh": "一名联邦法官暂缓执行死刑，留出审理法律异议的时间。"
-      }
-    },
-    {
-      "id": "2026-12-01-court-convicted",
-      "date": "2026-12-01",
-      "type": "word",
-      "expression": "convicted",
-      "meaning_zh": "被判有罪",
-      "example": "The former army psychiatrist had previously been convicted of murder by a military court.",
-      "analysis_zh": "be convicted of 接罪名，指法院已有有罪裁定。be charged with 只表示被控，不代表定罪；be sentenced to 通常接刑罚而非罪名。这里是已经涉及刑罚执行的案件，前置介词 of 提供额外句法线索。",
-      "cloze": "The former army psychiatrist had previously been ______ of murder by a military court.",
-      "answer": "convicted",
+      "expression": "conglomerate",
+      "meaning_zh": "跨多个行业的企业集团",
+      "example": "Under his leadership it became a conglomerate, with businesses across insurance, rail transport and other unrelated industries.",
+      "analysis_zh": "conglomerate 指由不同产业的业务共同构成的大型企业集团。句子列出保险、铁路运输等没有直接关联的领域，说明它不只是扩大原纺织业务。corporation 只指公司组织形式，不能表达业务多元化这一关键信息。",
+      "cloze": "Under his leadership it became a ______, with businesses across insurance, rail transport and other unrelated industries.",
+      "answer": "conglomerate",
       "accepted": [],
-      "hint_zh": "被判有罪",
-      "why_zh": "of murder 和军事法庭共同限定了定罪这个动作。",
+      "hint_zh": "跨多个行业的企业集团",
+      "why_zh": "不同行业的枚举要求区分集团和普通公司。",
       "imitation": {
-        "background_zh": "阅读法律新闻",
-        "sentence_en": "The executive was convicted of fraud after a lengthy trial.",
-        "translation_zh": "经过长期审判，该高管被判欺诈罪成立。"
+        "background_zh": "行业研究",
+        "sentence_en": "The conglomerate owns businesses in both logistics and healthcare.",
+        "translation_zh": "这家企业集团在物流和医疗领域都拥有业务。"
       },
       "context": {
-        "en": "The former army psychiatrist had previously been convicted of murder by a military court.",
-        "zh": "这名前陆军精神科医生此前已被军事法庭裁定犯有谋杀罪。"
+        "en": "Under his leadership it became a conglomerate, with businesses across insurance, rail transport and other unrelated industries.",
+        "zh": "在他的领导下，公司成为一家横跨保险、铁路运输和其他不同领域的企业集团。"
       }
     },
     {
-      "id": "2026-12-01-court-intervened",
-      "date": "2026-12-01",
+      "id": "2026-12-02-omaha-philanthropy",
+      "date": "2026-12-02",
       "type": "word",
-      "expression": "intervened",
-      "meaning_zh": "介入；干预",
-      "example": "He argued that senior officials had unlawfully intervened in the military justice process; this was his claim, not a ruling on its merits.",
-      "analysis_zh": "intervene in 表示第三方介入正在进行的流程，语气可中性也可负面。这里是 unlawfully 赋予负面含义；interfere in 本身更带有不当干预意味。argued 还表明下文归于当事人，不是已被证实的事实。",
-      "cloze": "He argued that senior officials had unlawfully ______ in the military justice process; this was his claim, not a ruling on its merits.",
-      "answer": "intervened",
-      "accepted": [
-        "interfered"
-      ],
-      "hint_zh": "介入；干预",
-      "why_zh": "程序和 unlawfully 在一起指向被指不当的介入。",
-      "imitation": {
-        "background_zh": "供应商争议",
-        "sentence_en": "Our project lead intervened when the teams could not agree on responsibility.",
-        "translation_zh": "双方无法就责任分工达成一致时，项目负责人介入了。"
-      },
-      "context": {
-        "en": "He argued that senior officials had unlawfully intervened in the military justice process; this was his claim, not a ruling on its merits.",
-        "zh": "他主张高级官员非法介入军事司法程序；这是他的主张，并非法院的实体裁决。"
-      }
-    },
-    {
-      "id": "2026-12-01-advisory-heightened",
-      "date": "2026-12-01",
-      "type": "word",
-      "expression": "heightened",
-      "meaning_zh": "加剧的；升高的",
-      "example": "A US advisory warned of heightened regulatory risks for American firms operating in China after several new rules were issued.",
-      "analysis_zh": "heightened 在这里是修饰 risks 的形容词，表示风险比之前上升，而非风险首次出现。elevated 也自然；potential 只强调可能性，不能表达相对于过去的变化。这里的风险判断应明确归属于发警告的部门。",
-      "cloze": "A US advisory warned of ______ regulatory risks for American firms operating in China after several new rules were issued.",
-      "answer": "heightened",
-      "accepted": [
-        "elevated",
-        "increased"
-      ],
-      "hint_zh": "加剧的；升高的",
-      "why_zh": "新规出台后风险相对于旧环境更高。",
-      "imitation": {
-        "background_zh": "采购交付",
-        "sentence_en": "The latest delay has heightened concerns about meeting the promised delivery date.",
-        "translation_zh": "最近一次延期加剧了我们对能否按期交货的担忧。"
-      },
-      "context": {
-        "en": "A US advisory warned of heightened regulatory risks for American firms operating in China after several new rules were issued.",
-        "zh": "美国一份商业提示称，数项新规出台后，美国企业在华面临更高的监管风险。"
-      }
-    },
-    {
-      "id": "2026-12-01-advisory-decrees",
-      "date": "2026-12-01",
-      "type": "word",
-      "expression": "decrees",
-      "meaning_zh": "行政法令",
-      "example": "The US departments pointed specifically to formal decrees issued by China’s State Council, rather than comments made in interviews.",
-      "analysis_zh": "decrees 指权力机关正式发布的命令或法令。issued by 和发文机构共同限定了文本性质，区别于单纯表达意见的 remarks。regulations 在此语境也可成立，但更侧重规范文件的约束内容，不特指法令这一形式。",
-      "cloze": "The US departments pointed specifically to formal ______ issued by China’s State Council, rather than comments made in interviews.",
-      "answer": "decrees",
-      "accepted": [
-        "regulations",
-        "orders"
-      ],
-      "hint_zh": "行政法令",
-      "why_zh": "正式发布和采访评论形成对比，提示制度性文件。",
-      "imitation": {
-        "background_zh": "进口合规",
-        "sentence_en": "The legal team reviewed the new decrees before changing the import procedure.",
-        "translation_zh": "法务团队先审阅新法令，再调整进口流程。"
-      },
-      "context": {
-        "en": "The US departments pointed specifically to formal decrees issued by China’s State Council, rather than comments made in interviews.",
-        "zh": "美国有关部门特别指向中国国务院发布的正式法令，而非采访中的评论。"
-      }
-    },
-    {
-      "id": "2026-12-01-advisory-deterioration",
-      "date": "2026-12-01",
-      "type": "word",
-      "expression": "deterioration",
-      "meaning_zh": "恶化；变差",
-      "example": "The advisory described a deterioration in the investment climate, moving away from what it saw as more favourable conditions.",
-      "analysis_zh": "a deterioration in 是描述环境、质量或经营状况下滑的常用结构。more favourable conditions 指此前的条件更好，排除 improvement。decline 也能表达下滑，但更宽泛；deterioration 尤其适用于描述原有状态的劣化。",
-      "cloze": "The advisory described a ______ in the investment climate, moving away from what it saw as more favourable conditions.",
-      "answer": "deterioration",
-      "accepted": [
-        "decline",
-        "worsening"
-      ],
-      "hint_zh": "恶化；变差",
-      "why_zh": "过去条件更有利，说明变化方向是恶化。",
-      "imitation": {
-        "background_zh": "质量复盘",
-        "sentence_en": "A deterioration in packaging quality triggered a corrective-action review.",
-        "translation_zh": "包装质量恶化触发了纠正措施评审。"
-      },
-      "context": {
-        "en": "The advisory described a deterioration in the investment climate, moving away from what it saw as more favourable conditions.",
-        "zh": "这份提示称投资环境恶化，偏离了它认为此前更有利的状态。"
-      }
-    },
-    {
-      "id": "2026-12-01-spain-precondition",
-      "date": "2026-12-01",
-      "type": "word",
-      "expression": "precondition",
-      "meaning_zh": "先决条件",
-      "example": "Vox reiterated its demand for much wider deportations before coalition talks, making immigration a possible precondition for its support.",
-      "analysis_zh": "precondition for support 表示某件事必须先解决，随后才可能得到支持。possible 说明这还是谈判阶段，不能写成已经达成的条件。prerequisite 与之接近，consequence 则说事后结果，方向与 before talks 相反。",
-      "cloze": "Vox reiterated its demand for much wider deportations before coalition talks, making immigration a possible ______ for its support.",
-      "answer": "precondition",
-      "accepted": [
-        "condition",
-        "prerequisite"
-      ],
-      "hint_zh": "先决条件",
-      "why_zh": "谈判尚未开始，所说的是可能的前置条件。",
-      "imitation": {
-        "background_zh": "贸易报价",
-        "sentence_en": "Written acceptance of EXW is a precondition for issuing the quote.",
-        "translation_zh": "书面接受EXW是发出报价的先决条件。"
-      },
-      "context": {
-        "en": "Vox reiterated its demand for much wider deportations before coalition talks, making immigration a possible precondition for its support.",
-        "zh": "组阁谈判前，Vox重申要求大幅扩大遣返范围，使移民议题可能成为它提供支持的先决条件。"
-      }
-    },
-    {
-      "id": "2026-12-01-spain-fell",
-      "date": "2026-12-01",
-      "type": "word",
-      "expression": "fell",
-      "meaning_zh": "未达到",
-      "example": "The People’s Party won the most seats but fell short of the number it needed to govern on its own.",
-      "analysis_zh": "fall short of 指实际结果没有达到设定门槛，在过去发生用 fell。but 接出两个可以同时成立的事实：席位最多，不代表过半。run short of 一般指现有资源变得不足，语义上不同于投票结果距离门槛还有差额。",
-      "cloze": "The People’s Party won the most seats but ______ short of the number it needed to govern on its own.",
-      "answer": "fell",
+      "expression": "philanthropy",
+      "meaning_zh": "慈善事业",
+      "example": "Buffett, who has died at 96, was also known for large-scale philanthropy through charitable giving.",
+      "analysis_zh": "philanthropy 指以资金或资源促进公共福祉的慈善事业，在这里用作不可数名词。large-scale 表明这是长期的大规模慈善，而不只是一次捐款；句尾 charitable giving 描述具体方式。donation 则通常指一笔捐赠。",
+      "cloze": "Buffett, who has died at 96, was also known for large-scale ______ through charitable giving.",
+      "answer": "philanthropy",
       "accepted": [],
-      "hint_zh": "未达到",
-      "why_zh": "short of the number 指向结果没有达到数值门槛。",
+      "hint_zh": "慈善事业",
+      "why_zh": "用捐赠事实识别不可数的慈善概念。",
       "imitation": {
-        "background_zh": "生产计划",
-        "sentence_en": "The pilot run fell short of the release target by twelve kits.",
-        "translation_zh": "试产比放行目标少了十二盒。"
+        "background_zh": "社区阅读",
+        "sentence_en": "The foundation supports public libraries through local philanthropy.",
+        "translation_zh": "这家基金会通过地方慈善活动支持公共图书馆。"
       },
       "context": {
-        "en": "The People’s Party won the most seats but fell short of the number it needed to govern on its own.",
-        "zh": "人民党赢得最多席位，但未达到独立执政所需的席位数。"
+        "en": "Buffett, who has died at 96, was also known for large-scale philanthropy through charitable giving.",
+        "zh": "巴菲特享年96岁。他也以捐款支持大规模慈善事业而知名。"
       }
     },
     {
-      "id": "2026-12-01-spain-stricter",
-      "date": "2026-12-01",
+      "id": "2026-12-02-hearing-testimony",
+      "date": "2026-12-02",
       "type": "word",
-      "expression": "stricter",
-      "meaning_zh": "更严格的",
-      "example": "Both parties backed stricter immigration controls, but they differed on the scale and methods of enforcement.",
-      "analysis_zh": "stricter controls 用比较级表达相对于现行政策加强限制。but 后的分歧是措施的幅度和手段，不否定共同的收紧方向。tighter 及 tougher 都是自然的搭配；broader 只强调覆盖范围变广，不能表达严格度变化。",
-      "cloze": "Both parties backed ______ immigration controls, but they differed on the scale and methods of enforcement.",
-      "answer": "stricter",
-      "accepted": [
-        "tighter",
-        "tougher"
-      ],
-      "hint_zh": "更严格的",
-      "why_zh": "but 前说双方收紧的共识，后说具体怎么收紧的分歧。",
-      "imitation": {
-        "background_zh": "产线审核",
-        "sentence_en": "The plant introduced stricter controls on label changes after the audit.",
-        "translation_zh": "审核后，工厂收紧了标签变更管控。"
-      },
-      "context": {
-        "en": "Both parties backed stricter immigration controls, but they differed on the scale and methods of enforcement.",
-        "zh": "两党都支持更严的移民管制，但在执法力度和方式上有分歧。"
-      }
-    },
-    {
-      "id": "2026-12-01-gaza-peacekeepers",
-      "date": "2026-12-01",
-      "type": "word",
-      "expression": "peacekeepers",
-      "meaning_zh": "维和人员",
-      "example": "Israel agreed to allow foreign peacekeepers into Gaza as part of an international mission intended to support the ceasefire.",
-      "analysis_zh": "peacekeepers 指驻地承担维持和平任务的人员，并不必然表示联合国派遣。international mission 和 ceasefire 提供身份线索。mediators 通常居中斡旋谈判，aid workers 负责救助，不能精确指这种任务中的人员。",
-      "cloze": "Israel agreed to allow foreign ______ into Gaza as part of an international mission intended to support the ceasefire.",
-      "answer": "peacekeepers",
+      "expression": "testimony",
+      "meaning_zh": "听证证词",
+      "example": "Jensen Huang gave testimony to a congressional committee, appearing as a witness to answer lawmakers' questions.",
+      "analysis_zh": "give testimony 是听证和法庭语境中的固定表达，指证人提供陈述或证词。witness 和 lawmakers' questions 共同限定了场景。speech 侧重单向演讲，不能准确表达证人出席并接受提问时的正式陈述。",
+      "cloze": "Jensen Huang gave ______ to a congressional committee, appearing as a witness to answer lawmakers' questions.",
+      "answer": "testimony",
       "accepted": [],
-      "hint_zh": "维和人员",
-      "why_zh": "驻地任务目的是支援停火，锁定角色是维和人员。",
+      "hint_zh": "听证证词",
+      "why_zh": "证人身份提示正式作证，而非一般发言。",
       "imitation": {
-        "background_zh": "国际新闻写作",
-        "sentence_en": "The agreement specified where international peacekeepers could operate.",
-        "translation_zh": "协议明确了国际维和人员可以在哪些地区开展行动。"
+        "background_zh": "法律新闻",
+        "sentence_en": "The committee heard testimony from two former regulators.",
+        "translation_zh": "委员会听取了两名前监管人员的证词。"
       },
       "context": {
-        "en": "Israel agreed to allow foreign peacekeepers into Gaza as part of an international mission intended to support the ceasefire.",
-        "zh": "以色列同意允许外国维和人员进入加沙，作为支援停火的国际任务的一部分。"
+        "en": "Jensen Huang gave testimony to a congressional committee, appearing as a witness to answer lawmakers' questions.",
+        "zh": "黄仁勋以证人身份向国会委员会作证，回答议员的问题。"
       }
     },
     {
-      "id": "2026-12-01-gaza-deploy",
-      "date": "2026-12-01",
+      "id": "2026-12-02-hearing-underwhelmed",
+      "date": "2026-12-02",
       "type": "word",
-      "expression": "deploy",
-      "meaning_zh": "部署；进驻",
-      "example": "Several countries offered to provide personnel, and the initial force could deploy as early as January.",
-      "analysis_zh": "deploy 指把人或资源调到可以执行任务的地方，force 作主语时指部队自行进行部署。could 和 as early as 都表示可能性和最早时间，并非确认已经进驻。arrive 只交代抵达，不能完整体现开始执行任务。",
-      "cloze": "Several countries offered to provide personnel, and the initial force could ______ as early as January.",
-      "answer": "deploy",
+      "expression": "underwhelmed",
+      "meaning_zh": "觉得表现不及预期的",
+      "example": "The account of the hearing portrayed some lawmakers as underwhelmed: his answers fell short of what they wanted to hear.",
+      "analysis_zh": "underwhelmed 表示原本有所期待，实际表现却未能给人留下深刻印象。冒号后同时给出了期待和实际感受，有助于选出这一形容词。overwhelmed 的字形相似，却表示影响或压力太强，与句中的评价方向相反。",
+      "cloze": "The account of the hearing portrayed some lawmakers as ______: his answers fell short of what they wanted to hear.",
+      "answer": "underwhelmed",
       "accepted": [
-        "arrive"
+        "unimpressed"
       ],
-      "hint_zh": "部署；进驻",
-      "why_zh": "人员已有人提出提供，下一阶段才是部署。",
+      "hint_zh": "觉得表现不及预期的",
+      "why_zh": "对照预期与结果来判断评价是偏弱而非压倒性。",
       "imitation": {
-        "background_zh": "项目上线",
-        "sentence_en": "We can deploy the update once the receiving team has tested the workflow.",
-        "translation_zh": "接收团队完成流程测试后，我们就可以部署更新。"
+        "background_zh": "演讲反馈",
+        "sentence_en": "The panel was underwhelmed by a proposal that gave no concrete examples.",
+        "translation_zh": "这个方案没有给出具体例子，评审组听后觉得不及预期。"
       },
       "context": {
-        "en": "Several countries offered to provide personnel, and the initial force could deploy as early as January.",
-        "zh": "数国提出提供人员，首批部队最早可能在一月部署。"
+        "en": "The account of the hearing portrayed some lawmakers as underwhelmed: his answers fell short of what they wanted to hear.",
+        "zh": "关于听证会的报道说，一些议员听了他的回答后觉得不及预期。"
       }
     },
     {
-      "id": "2026-12-01-gaza-brokered",
-      "date": "2026-12-01",
+      "id": "2026-12-02-hearing-pose",
+      "date": "2026-12-02",
       "type": "word",
-      "expression": "brokered",
-      "meaning_zh": "居中促成；斡旋达成",
-      "example": "The United States had brokered the ceasefire by helping the parties reach an agreement, but violence did not fully stop.",
-      "analysis_zh": "broker the ceasefire 表示第三方居中推动有关各方达成安排。by helping the parties 明确这里是促成而不是单方面宣告；signed 会让人误以为美国就是直接签约方。but 区分了有停火协定和实际完全停止冲突。",
-      "cloze": "The United States had ______ the ceasefire by helping the parties reach an agreement, but violence did not fully stop.",
-      "answer": "brokered",
+      "expression": "pose",
+      "meaning_zh": "带来，构成",
+      "example": "The committee chair argued that company decisions could pose risks to national security, rather than treating the matter as purely commercial.",
+      "analysis_zh": "pose risks 是正式分析里常见的动宾搭配，指某事物可能带来风险；这里说的是公司决策可能成为风险的来源。present 也能作动词用。assess risks 是评估已经识别的风险，不是指出某个行动可能产生风险。",
+      "cloze": "The committee chair argued that company decisions could ______ risks to national security, rather than treating the matter as purely commercial.",
+      "answer": "pose",
       "accepted": [
-        "mediated",
-        "facilitated"
+        "present"
       ],
-      "hint_zh": "居中促成；斡旋达成",
-      "why_zh": "by helping the parties 明确是斡旋动作。",
+      "hint_zh": "带来，构成",
+      "why_zh": "could 配合风险宾语，练习描述风险如何产生。",
       "imitation": {
-        "background_zh": "协调运费",
-        "sentence_en": "The regional lead brokered a compromise on who would pay the extra freight.",
-        "translation_zh": "区域负责人居中协调，就谁承担额外运费达成了折中。"
+        "background_zh": "通关核对",
+        "sentence_en": "The mismatch between the labels and the packing list could pose a problem at customs.",
+        "translation_zh": "标签和装箱单不一致，可能会导致清关问题。"
       },
       "context": {
-        "en": "The United States had brokered the ceasefire by helping the parties reach an agreement, but violence did not fully stop.",
-        "zh": "美国帮助各方达成停火协议，但暴力没有完全停止。"
+        "en": "The committee chair argued that company decisions could pose risks to national security, rather than treating the matter as purely commercial.",
+        "zh": "委员会主席认为，公司决策可能给国家安全带来风险，不能把这件事仅仅当成商业问题。"
       }
     },
     {
-      "id": "2026-12-01-luxury-replace",
-      "date": "2026-12-01",
+      "id": "2026-12-02-bill-streamline",
+      "date": "2026-12-02",
       "type": "word",
-      "expression": "replace",
-      "meaning_zh": "接替；替换",
-      "example": "LVMH named Damien Bertrand to replace Pietro Beccari as chief executive of Louis Vuitton.",
-      "analysis_zh": "replace someone as 后面接原任职者和具体职务，在高管交接新闻中很直接。succeed 更强调正式继任，本句同样自然。与 dismiss 不同，replace 只指一项职务由另一人接手，不说明前任遭开除或退出集团。",
-      "cloze": "LVMH named Damien Bertrand to ______ Pietro Beccari as chief executive of Louis Vuitton.",
-      "answer": "replace",
+      "expression": "streamline",
+      "meaning_zh": "精简，使流程更顺畅",
+      "example": "Congress passed a bill that would streamline environmental reviews by cutting procedural steps rather than scrapping the reviews altogether.",
+      "analysis_zh": "streamline 在这里表示去掉不必要的环节，让审批在保留核心步骤的前提下更顺畅。by cutting procedural steps 说明具体办法，rather than 又排除了彻底取消。simplify 也合适，但只强调降低复杂度。",
+      "cloze": "Congress passed a bill that would ______ environmental reviews by cutting procedural steps rather than scrapping the reviews altogether.",
+      "answer": "streamline",
       "accepted": [
-        "succeed"
+        "simplify"
       ],
-      "hint_zh": "接替；替换",
-      "why_zh": "人名作宾语，as 后接发生变更的具体职位。",
+      "hint_zh": "精简，使流程更顺畅",
+      "why_zh": "用 rather than 辨别流程精简和全面取消。",
       "imitation": {
-        "background_zh": "岗位交接",
-        "sentence_en": "She will replace the current project lead after the March handover.",
-        "translation_zh": "succeed"
+        "background_zh": "供应商发货",
+        "sentence_en": "We streamlined the approval process so the supplier could ship on time.",
+        "translation_zh": "我们简化了审批流程，让供应商能按时发货。"
       },
       "context": {
-        "en": "LVMH named Damien Bertrand to replace Pietro Beccari as chief executive of Louis Vuitton.",
-        "zh": "LVMH任命达米安·贝特朗接替彼得罗·贝卡里担任路易威登首席执行官。"
+        "en": "Congress passed a bill that would streamline environmental reviews by cutting procedural steps rather than scrapping the reviews altogether.",
+        "zh": "国会通过了一项法案，拟削减部分程序来精简环境审查，而不是彻底取消审查。"
       }
     },
     {
-      "id": "2026-12-01-luxury-retain",
-      "date": "2026-12-01",
+      "id": "2026-12-02-bill-federal",
+      "date": "2026-12-02",
       "type": "word",
-      "expression": "retain",
-      "meaning_zh": "保留；继续担任",
-      "example": "Beccari would retain the chairmanship while devoting most of his attention to the wider fashion group.",
-      "analysis_zh": "retain 在这里表示继续保有现任职位，the chairmanship 是所保留的职务。while 表明兼任与重心转移可以同时发生。resume 则意味着职位曾经中断而后恢复，这里没有这个前提；keep 是更通俗的替换。",
-      "cloze": "Beccari would ______ the chairmanship while devoting most of his attention to the wider fashion group.",
-      "answer": "retain",
-      "accepted": [
-        "keep"
-      ],
-      "hint_zh": "保留；继续担任",
-      "why_zh": "重心转移并不导致董事长职务一并交出。",
+      "expression": "federal",
+      "meaning_zh": "联邦政府层面的",
+      "example": "The changes concern federal reviews carried out by national agencies, not reviews administered by individual states.",
+      "analysis_zh": "federal 在美国语境下专指联邦政府层级。句中 national agencies 与 individual states 形成明确对比，有助于辨别审查权限在哪一级。public 只表示公共或政府性质，不能区分联邦与州的具体分工。",
+      "cloze": "The changes concern ______ reviews carried out by national agencies, not reviews administered by individual states.",
+      "answer": "federal",
+      "accepted": [],
+      "hint_zh": "联邦政府层面的",
+      "why_zh": "由机构与州的对比辨别政策适用层级。",
       "imitation": {
-        "background_zh": "项目组织",
-        "sentence_en": "The project manager will retain approval authority during the transition.",
-        "translation_zh": "过渡期间，项目经理将保留审批权限。"
+        "background_zh": "政策阅读",
+        "sentence_en": "Federal rules set a minimum standard, but states can impose stricter requirements.",
+        "translation_zh": "联邦规定设定最低标准，但各州可以提出更严格的要求。"
       },
       "context": {
-        "en": "Beccari would retain the chairmanship while devoting most of his attention to the wider fashion group.",
-        "zh": "贝卡里将保留董事长职务，同时把主要精力投入更广泛的时装集团业务。"
+        "en": "The changes concern federal reviews carried out by national agencies, not reviews administered by individual states.",
+        "zh": "这些修改针对联邦机构实施的联邦审查，而不是各州管理的审查。"
       }
     },
     {
-      "id": "2026-12-01-luxury-subdued",
-      "date": "2026-12-01",
+      "id": "2026-12-02-bill-infrastructure",
+      "date": "2026-12-02",
       "type": "word",
-      "expression": "subdued",
-      "meaning_zh": "低迷的；不旺的",
-      "example": "The handover came amid subdued demand in China, where luxury spending was weaker than the group had hoped.",
-      "analysis_zh": "subdued demand 是经济报道中的常见组合，指需求力度偏弱、没有展现出活力，不表示市场完全冻结。后面的 weaker than hoped 提供比较基准。soft 和 muted 都合适，collapsed 则语气过强并且改变了结构。",
-      "cloze": "The handover came amid ______ demand in China, where luxury spending was weaker than the group had hoped.",
-      "answer": "subdued",
-      "accepted": [
-        "weak",
-        "soft",
-        "muted"
-      ],
-      "hint_zh": "低迷的；不旺的",
-      "why_zh": "实际消费不及预期，为需求偏弱提供明确线索。",
+      "expression": "infrastructure",
+      "meaning_zh": "基础设施",
+      "example": "The bill covers physical infrastructure such as energy installations and pipelines, and Congress sent it to the president for signature.",
+      "analysis_zh": "infrastructure 是集合概念，指支撑经济和公共服务运转的设施体系。能源设施和管道是例子，不是同一类设备的型号。前面的 physical 排除了制度或数字基础设施的引申义。equipment 通常更侧重具体器材。",
+      "cloze": "The bill covers physical ______ such as energy installations and pipelines, and Congress sent it to the president for signature.",
+      "answer": "infrastructure",
+      "accepted": [],
+      "hint_zh": "基础设施",
+      "why_zh": "用能源设施和管道把握集合名词，区分设备与设施体系。",
       "imitation": {
-        "background_zh": "供应链预测",
-        "sentence_en": "Subdued demand led us to cut the next replenishment batch.",
-        "translation_zh": "需求低迷促使我们削减下一批补货量。"
+        "background_zh": "产线筹备",
+        "sentence_en": "The site has enough space, but its utility infrastructure needs upgrading.",
+        "translation_zh": "厂区空间够用，不过公用工程设施还需要升级。"
       },
       "context": {
-        "en": "The handover came amid subdued demand in China, where luxury spending was weaker than the group had hoped.",
-        "zh": "交接发生在中国需求低迷之际，当地奢侈品消费弱于集团预期。"
+        "en": "The bill covers physical infrastructure such as energy installations and pipelines, and Congress sent it to the president for signature.",
+        "zh": "法案涉及能源设施和管道等实体基础设施，国会已把它提交总统签署。"
+      }
+    },
+    {
+      "id": "2026-12-02-sudan-relinquishing",
+      "date": "2026-12-02",
+      "type": "word",
+      "expression": "relinquishing",
+      "meaning_zh": "主动放弃",
+      "example": "The UAE announced that it was ending its participation in a diplomatic group, thereby relinquishing its seat at the four-country table.",
+      "analysis_zh": "relinquish a seat 指放弃已经拥有的席位或权利。announced it was ending its participation 提示这是主动决定，而非被其他成员赶走。forfeit 更常强调违规或某个行为造成失去席位的后果，不强调把放弃作为决策本身。",
+      "cloze": "The UAE announced that it was ending its participation in a diplomatic group, thereby ______ its seat at the four-country table.",
+      "answer": "relinquishing",
+      "accepted": [],
+      "hint_zh": "主动放弃",
+      "why_zh": "用 thereby 连接退出决定及失去的外交席位。",
+      "imitation": {
+        "background_zh": "项目分工",
+        "sentence_en": "The original team is relinquishing control of the schedule to the local project office.",
+        "translation_zh": "原团队将把进度计划的管理权交给当地项目办公室。"
+      },
+      "context": {
+        "en": "The UAE announced that it was ending its participation in a diplomatic group, thereby relinquishing its seat at the four-country table.",
+        "zh": "阿联酋宣布不再参与这一外交小组，从而放弃在四国机制中的席位。"
+      }
+    },
+    {
+      "id": "2026-12-02-sudan-forum",
+      "date": "2026-12-02",
+      "type": "word",
+      "expression": "forum",
+      "meaning_zh": "供讨论的正式场合或机制",
+      "example": "The group had provided a forum for the UAE, Egypt, Saudi Arabia and the United States to discuss how to end the war in Sudan.",
+      "analysis_zh": "provide a forum for someone to do something 指提供讨论或交流意见的机制，不必有实际会议室。四国共同讨论同一个议题，是选择这一抽象义的线索。venue 也可用作活动场合，但更容易让人想到具体会场。",
+      "cloze": "The group had provided a ______ for the UAE, Egypt, Saudi Arabia and the United States to discuss how to end the war in Sudan.",
+      "answer": "forum",
+      "accepted": [
+        "venue"
+      ],
+      "hint_zh": "供讨论的正式场合或机制",
+      "why_zh": "用讨论目的辨别 forum 的抽象含义。",
+      "imitation": {
+        "background_zh": "业务复盘",
+        "sentence_en": "The monthly review gives regional teams a forum to raise delivery concerns.",
+        "translation_zh": "月度复盘给各区域团队提供了反馈交付问题的平台。"
+      },
+      "context": {
+        "en": "The group had provided a forum for the UAE, Egypt, Saudi Arabia and the United States to discuss how to end the war in Sudan.",
+        "zh": "这一小组为阿联酋、埃及、沙特阿拉伯和美国讨论如何结束苏丹战争提供了一个平台。"
+      }
+    },
+    {
+      "id": "2026-12-02-sudan-rebutted",
+      "date": "2026-12-02",
+      "type": "word",
+      "expression": "rebutted",
+      "meaning_zh": "公开反驳",
+      "example": "The UAE cited disagreement over its peace plan and separately rebutted allegations that it supported one of the warring parties.",
+      "analysis_zh": "rebut allegations 指回应并反驳对方提出的指控。separately 把退出的公开理由与对指控的回应拆开阅读。rejected 和 disputed 也成立；prove false 则需要证据，但不能把当事方的回应当作独立核实的结论。",
+      "cloze": "The UAE cited disagreement over its peace plan and separately ______ allegations that it supported one of the warring parties.",
+      "answer": "rebutted",
+      "accepted": [
+        "rejected",
+        "disputed"
+      ],
+      "hint_zh": "公开反驳",
+      "why_zh": "锻炼区分退出理由与回应指控这两件事。",
+      "imitation": {
+        "background_zh": "质量调查",
+        "sentence_en": "The supplier rebutted the claim that its packaging had caused the leak.",
+        "translation_zh": "供应商反驳了其包装导致泄漏的说法。"
+      },
+      "context": {
+        "en": "The UAE cited disagreement over its peace plan and separately rebutted allegations that it supported one of the warring parties.",
+        "zh": "阿联酋称各方对其和平方案有分歧，并另行反驳了自己支持其中一个交战方的指控。"
+      }
+    },
+    {
+      "id": "2026-12-02-ford-viable",
+      "date": "2026-12-02",
+      "type": "word",
+      "expression": "viable",
+      "meaning_zh": "在经济上行得通的",
+      "example": "Ford said it would end car production in Germany in mid-2028 because it saw no economically viable way of continuing.",
+      "analysis_zh": "economically viable 强调方案在成本和收益的约束下能长期成立，不只是设备或工艺能不能运行。no ... way of continuing 表明公司在判断未来能否继续。feasible 同样可以，但强调的是可实行性；sustainable 更侧重能否长久维持。",
+      "cloze": "Ford said it would end car production in Germany in mid-2028 because it saw no economically ______ way of continuing.",
+      "answer": "viable",
+      "accepted": [
+        "sustainable",
+        "feasible"
+      ],
+      "hint_zh": "在经济上行得通的",
+      "why_zh": "用 economically 限定可行性判断的标准。",
+      "imitation": {
+        "background_zh": "项目评审",
+        "sentence_en": "A second source gives us a viable backup if the first supplier misses the cutoff.",
+        "translation_zh": "如果第一家供应商错过截单时间，第二家可以作为可行的备选。"
+      },
+      "context": {
+        "en": "Ford said it would end car production in Germany in mid-2028 because it saw no economically viable way of continuing.",
+        "zh": "福特表示，德国汽车生产将于2028年年中结束，因为公司看不到在经济上可行的继续生产方案。"
+      }
+    },
+    {
+      "id": "2026-12-02-ford-profitably",
+      "date": "2026-12-02",
+      "type": "word",
+      "expression": "profitably",
+      "meaning_zh": "有利润地，盈利地",
+      "example": "The company pointed to labour and energy costs as reasons it could not produce cars profitably, with enough revenue left over after covering expenses.",
+      "analysis_zh": "profitably 是副词，修饰 produce cars，表示销售所得覆盖各项成本后有盈余。句尾特意用 revenue 和 expenses 给出收支线索。efficiently 侧重投入产出的效率；工厂即使运转高效，也可能因成本结构或售价而亏损。",
+      "cloze": "The company pointed to labour and energy costs as reasons it could not produce cars ______, with enough revenue left over after covering expenses.",
+      "answer": "profitably",
+      "accepted": [],
+      "hint_zh": "有利润地，盈利地",
+      "why_zh": "用营收扣成本后的结果辨别盈利和效率。",
+      "imitation": {
+        "background_zh": "经营测算",
+        "sentence_en": "We need to know whether the plant can operate profitably at half capacity.",
+        "translation_zh": "我们需要知道工厂只开一半产能时还能不能盈利。"
+      },
+      "context": {
+        "en": "The company pointed to labour and energy costs as reasons it could not produce cars profitably, with enough revenue left over after covering expenses.",
+        "zh": "福特指出，由于劳动力和能源成本，公司无法在覆盖支出后仍有盈余的情况下生产汽车。"
+      }
+    },
+    {
+      "id": "2026-12-02-ford-affordable",
+      "date": "2026-12-02",
+      "type": "word",
+      "expression": "affordable",
+      "meaning_zh": "价格负担得起的",
+      "example": "At the same time, Chinese competitors have been offering affordable electric cars and hybrids priced within reach of more buyers.",
+      "analysis_zh": "affordable 是从买方预算出发评价价格，within reach of more buyers 明确给出线索。inexpensive 也可描述相对低价，不过不直接说明消费者收入或支出能力。cheap 容易附带质感差的联想，原句没有评判质量。",
+      "cloze": "At the same time, Chinese competitors have been offering ______ electric cars and hybrids priced within reach of more buyers.",
+      "answer": "affordable",
+      "accepted": [
+        "inexpensive"
+      ],
+      "hint_zh": "价格负担得起的",
+      "why_zh": "用购买能力而不是单看标价来判断词义。",
+      "imitation": {
+        "background_zh": "日常采购",
+        "sentence_en": "The new repair service makes screen replacement more affordable.",
+        "translation_zh": "新的维修服务让换屏的费用更容易负担。"
+      },
+      "context": {
+        "en": "At the same time, Chinese competitors have been offering affordable electric cars and hybrids priced within reach of more buyers.",
+        "zh": "与此同时，中国竞争对手推出了定价让更多买家负担得起的电动车和混动车。"
+      }
+    },
+    {
+      "id": "2026-12-02-beirut-refer",
+      "date": "2026-12-02",
+      "type": "word",
+      "expression": "refer",
+      "meaning_zh": "把案件提交给另一机构",
+      "example": "Protesters in Beirut objected to the government's decision to refer a case involving Hizbullah to a national-security court.",
+      "analysis_zh": "refer a case to a court 指把案件交给另一个机构审理或决定，to 后面的法院是动作的接收方。refer to a case 则是提及案件，词序不同，意思也完全不同。transfer 和 send 都可以传递移交这一基本意思。",
+      "cloze": "Protesters in Beirut objected to the government's decision to ______ a case involving Hizbullah to a national-security court.",
+      "answer": "refer",
+      "accepted": [
+        "transfer",
+        "send"
+      ],
+      "hint_zh": "把案件提交给另一机构",
+      "why_zh": "根据 to 后的接收机构辨认案件移交句式。",
+      "imitation": {
+        "background_zh": "售后处理",
+        "sentence_en": "If we cannot resolve the dispute, we will refer it to the contract team.",
+        "translation_zh": "如果争议解决不了，我们会转交给合同管理团队处理。"
+      },
+      "context": {
+        "en": "Protesters in Beirut objected to the government's decision to refer a case involving Hizbullah to a national-security court.",
+        "zh": "贝鲁特的抗议者反对政府把一宗涉及真主党的案件提交国家安全法院。"
+      }
+    },
+    {
+      "id": "2026-12-02-beirut-jurisdiction",
+      "date": "2026-12-02",
+      "type": "word",
+      "expression": "jurisdiction",
+      "meaning_zh": "管辖权",
+      "example": "The referral put the focus on the court's jurisdiction, meaning its legal authority to hear cases of this kind.",
+      "analysis_zh": "jurisdiction 在法院场景中指审理某类案件的法定权限。逗号后的同位语把 legal authority 与 hear cases 连在一起。authority 是更宽泛的权力概念，却没有 jurisdiction 那样直接指出法院可以审理什么案件。",
+      "cloze": "The referral put the focus on the court's ______, meaning its legal authority to hear cases of this kind.",
+      "answer": "jurisdiction",
+      "accepted": [],
+      "hint_zh": "管辖权",
+      "why_zh": "用逗号后的解释判断这里指哪一类法律权力。",
+      "imitation": {
+        "background_zh": "合同争议",
+        "sentence_en": "The contract specifies which courts have jurisdiction over payment disputes.",
+        "translation_zh": "合同约定了哪些法院对付款争议拥有管辖权。"
+      },
+      "context": {
+        "en": "The referral put the focus on the court's jurisdiction, meaning its legal authority to hear cases of this kind.",
+        "zh": "案件移交后，焦点转向了该法院的管辖权，也就是它是否依法有权审理这类案件。"
+      }
+    },
+    {
+      "id": "2026-12-02-beirut-escalation",
+      "date": "2026-12-02",
+      "type": "word",
+      "expression": "escalation",
+      "meaning_zh": "逐步升级，力度加大",
+      "example": "The government's move marked an escalation of its effort to confront the group, taking it a step further than before.",
+      "analysis_zh": "escalation 强调从既有水平往上走了一步，通常用于力度、紧张程度或冲突的升级。a step further 是判断方向的线索。intensification 更侧重强度增加，不一定像 escalation 那样提示新的阶段或层级。",
+      "cloze": "The government's move marked an ______ of its effort to confront the group, taking it a step further than before.",
+      "answer": "escalation",
+      "accepted": [
+        "intensification"
+      ],
+      "hint_zh": "逐步升级，力度加大",
+      "why_zh": "用下一步行动衡量行为力度的上升。",
+      "imitation": {
+        "background_zh": "项目治理",
+        "sentence_en": "An escalation of the dispute would bring senior managers into the discussion.",
+        "translation_zh": "如果争议升级，高层管理人员就会介入讨论。"
+      },
+      "context": {
+        "en": "The government's move marked an escalation of its effort to confront the group, taking it a step further than before.",
+        "zh": "这项向法院提交案件的决定，标志着政府针对该组织的行动比之前又推进了一步。"
+      }
+    },
+    {
+      "id": "2026-12-02-gaia-celestial",
+      "date": "2026-12-02",
+      "type": "word",
+      "expression": "celestial",
+      "meaning_zh": "天体的，天空中的",
+      "example": "The European Space Agency released new Gaia observations of celestial objects in and beyond the Milky Way, including stars and worlds outside our own solar system.",
+      "analysis_zh": "celestial objects 指星体等自然天体，句中的 Milky Way、stars 和 solar system 都限定了这一含义。astronomical 也可以修饰 objects，表示属于天文学观测对象；它在日常语境中还可以形容数字极大，这里没有那个意思。",
+      "cloze": "The European Space Agency released new Gaia observations of ______ objects in and beyond the Milky Way, including stars and worlds outside our own solar system.",
+      "answer": "celestial",
+      "accepted": [
+        "astronomical"
+      ],
+      "hint_zh": "天体的，天空中的",
+      "why_zh": "用星体举例认出修饰天体的形容词。",
+      "imitation": {
+        "background_zh": "观星活动",
+        "sentence_en": "The guide explained how to identify bright celestial objects without a telescope.",
+        "translation_zh": "向导讲解了怎么不用望远镜就辨认明亮的天体。"
+      },
+      "context": {
+        "en": "The European Space Agency released new Gaia observations of celestial objects in and beyond the Milky Way, including stars and worlds outside our own solar system.",
+        "zh": "欧洲航天局公布了盖亚对银河系内外天体的新观测，其中包括恒星以及太阳系以外的行星。"
+      }
+    },
+    {
+      "id": "2026-12-02-gaia-dormant",
+      "date": "2026-12-02",
+      "type": "word",
+      "expression": "dormant",
+      "meaning_zh": "休眠的，暂不活跃的",
+      "example": "The release identified 23 dormant black holes, meaning they were not actively feeding on material around them.",
+      "analysis_zh": "dormant 表示仍然存在但暂时没有表现出活跃状态，not actively feeding 是这里的具体判断标准。inactive 可以直接表达不活跃。extinct 意味着已经消失或不复存在，不适用于仍能被观测推断出来的黑洞。",
+      "cloze": "The release identified 23 ______ black holes, meaning they were not actively feeding on material around them.",
+      "answer": "dormant",
+      "accepted": [
+        "inactive"
+      ],
+      "hint_zh": "休眠的，暂不活跃的",
+      "why_zh": "用后置解释区分暂时不活跃与已经消失。",
+      "imitation": {
+        "background_zh": "账户维护",
+        "sentence_en": "The bank asked me to confirm my identity before reactivating a dormant account.",
+        "translation_zh": "银行要求我先确认身份，然后才能重新启用这个长期不用的账户。"
+      },
+      "context": {
+        "en": "The release identified 23 dormant black holes, meaning they were not actively feeding on material around them.",
+        "zh": "公布的数据找出了23个休眠黑洞，也就是没有在大量吸积周围物质的黑洞。"
+      }
+    },
+    {
+      "id": "2026-12-02-gaia-charted",
+      "date": "2026-12-02",
+      "type": "word",
+      "expression": "charted",
+      "meaning_zh": "把位置绘制在图上",
+      "example": "The mission charted the positions of large numbers of stars, recording where they sit rather than just counting them.",
+      "analysis_zh": "chart 用作动词指测绘并记录位置，where they sit 是关键线索；这里不是只数出有多少颗星。mapped 完全可以替换。track 往往强调持续追踪变化或移动，原句只需要表达收集和标注位置这一动作。",
+      "cloze": "The mission ______ the positions of large numbers of stars, recording where they sit rather than just counting them.",
+      "answer": "charted",
+      "accepted": [
+        "mapped"
+      ],
+      "hint_zh": "把位置绘制在图上",
+      "why_zh": "用位置与数量的对比推断观测如何记录结果。",
+      "imitation": {
+        "background_zh": "仓库规划",
+        "sentence_en": "We charted the locations of the slow-moving items before redesigning the layout.",
+        "translation_zh": "我们先标出了周转慢的物料放在哪里，才重新设计仓库布局。"
+      },
+      "context": {
+        "en": "The mission charted the positions of large numbers of stars, recording where they sit rather than just counting them.",
+        "zh": "这项任务绘制了大量恒星的位置，不只统计数量，还记录了它们在哪里。"
       }
     }
   ],
   "passages": [
     {
-      "id": "2026-12-01-ai",
-      "date": "2026-12-01",
-      "title": "A pause between generations",
-      "body": "Amodei asked lawmakers to {{2026-12-01-ai-mandate}} a pause by law before new models could help build the next generation. The proposal would affect the use of trained systems to build their {{2026-12-01-ai-successors}}, the models that would come after them. Anthropic postponed work on its next model while strengthening {{2026-12-01-ai-guardrails}} designed to limit how the technology could be used."
+      "id": "2026-12-02-omaha",
+      "date": "2026-12-02",
+      "title": "From a textile mill to Berkshire",
+      "body": "Berkshire was an {{2026-12-02-omaha-ailing}} textile business when Warren Buffett took control, with its original operations in poor financial health. Under his leadership it became a {{2026-12-02-omaha-conglomerate}}, with businesses across insurance, rail transport and other unrelated industries. Buffett, who has died at 96, was also known for large-scale {{2026-12-02-omaha-philanthropy}} through charitable giving."
     },
     {
-      "id": "2026-12-01-visit",
-      "date": "2026-12-01",
-      "title": "Three days on the diplomatic calendar",
-      "body": "Kim Jong Un began a three-day state visit to China, but little was known about his {{2026-12-01-visit-itinerary}} beyond talks with Xi Jinping. The formal visit was expected to {{2026-12-01-visit-bolster}} ties that had already begun to improve. A newly opened bridge could {{2026-12-01-visit-facilitate}} cross-border trade by making it easier to move goods."
+      "id": "2026-12-02-hearing",
+      "date": "2026-12-02",
+      "title": "Nvidia’s scrutiny in Congress",
+      "body": "Jensen Huang gave {{2026-12-02-hearing-testimony}} to a congressional committee, appearing as a witness to answer lawmakers' questions. The account of the hearing portrayed some lawmakers as {{2026-12-02-hearing-underwhelmed}}: his answers fell short of what they wanted to hear. The committee chair argued that company decisions could {{2026-12-02-hearing-pose}} risks to national security, rather than treating the matter as purely commercial."
     },
     {
-      "id": "2026-12-01-court",
-      "date": "2026-12-01",
-      "title": "A legal challenge in federal court",
-      "body": "A federal judge {{2026-12-01-court-stayed}} the execution, putting it on hold while a legal challenge could be considered. The former army psychiatrist had previously been {{2026-12-01-court-convicted}} of murder by a military court. He argued that senior officials had unlawfully {{2026-12-01-court-intervened}} in the military justice process; this was his claim, not a ruling on its merits."
+      "id": "2026-12-02-bill",
+      "date": "2026-12-02",
+      "title": "The building bill heads to the White House",
+      "body": "Congress passed a bill that would {{2026-12-02-bill-streamline}} environmental reviews by cutting procedural steps rather than scrapping the reviews altogether. The changes concern {{2026-12-02-bill-federal}} reviews carried out by national agencies, not reviews administered by individual states. The bill covers physical {{2026-12-02-bill-infrastructure}} such as energy installations and pipelines, and Congress sent it to the president for signature."
     },
     {
-      "id": "2026-12-01-advisory",
-      "date": "2026-12-01",
-      "title": "Washington addresses US companies",
-      "body": "A US advisory warned of {{2026-12-01-advisory-heightened}} regulatory risks for American firms operating in China after several new rules were issued. The US departments pointed specifically to formal {{2026-12-01-advisory-decrees}} issued by China’s State Council, rather than comments made in interviews. The advisory described a {{2026-12-01-advisory-deterioration}} in the investment climate, moving away from what it saw as more favourable conditions."
+      "id": "2026-12-02-sudan",
+      "date": "2026-12-02",
+      "title": "Sudan peace talks lose a participant",
+      "body": "The UAE announced that it was ending its participation in a diplomatic group, thereby {{2026-12-02-sudan-relinquishing}} its seat at the four-country table. The group had provided a {{2026-12-02-sudan-forum}} for the UAE, Egypt, Saudi Arabia and the United States to discuss how to end the war in Sudan. The UAE cited disagreement over its peace plan and separately {{2026-12-02-sudan-rebutted}} allegations that it supported one of the warring parties."
     },
     {
-      "id": "2026-12-01-spain",
-      "date": "2026-12-01",
-      "title": "A hard bargain in Madrid",
-      "body": "Vox reiterated its demand for much wider deportations before coalition talks, making immigration a possible {{2026-12-01-spain-precondition}} for its support. The People’s Party won the most seats but {{2026-12-01-spain-fell}} short of the number it needed to govern on its own. Both parties backed {{2026-12-01-spain-stricter}} immigration controls, but they differed on the scale and methods of enforcement."
+      "id": "2026-12-02-ford",
+      "date": "2026-12-02",
+      "title": "Ford’s plans for its German plants",
+      "body": "Ford said it would end car production in Germany in mid-2028 because it saw no economically {{2026-12-02-ford-viable}} way of continuing. The company pointed to labour and energy costs as reasons it could not produce cars {{2026-12-02-ford-profitably}}, with enough revenue left over after covering expenses. At the same time, Chinese competitors have been offering {{2026-12-02-ford-affordable}} electric cars and hybrids priced within reach of more buyers."
     },
     {
-      "id": "2026-12-01-gaza",
-      "date": "2026-12-01",
-      "title": "A proposed international mission",
-      "body": "Israel agreed to allow foreign {{2026-12-01-gaza-peacekeepers}} into Gaza as part of an international mission intended to support the ceasefire. Several countries offered to provide personnel, and the initial force could {{2026-12-01-gaza-deploy}} as early as January. The United States had {{2026-12-01-gaza-brokered}} the ceasefire by helping the parties reach an agreement, but violence did not fully stop."
+      "id": "2026-12-02-beirut",
+      "date": "2026-12-02",
+      "title": "A court case draws protests in Beirut",
+      "body": "Protesters in Beirut objected to the government's decision to {{2026-12-02-beirut-refer}} a case involving Hizbullah to a national-security court. The referral put the focus on the court's {{2026-12-02-beirut-jurisdiction}}, meaning its legal authority to hear cases of this kind. The government's move marked an {{2026-12-02-beirut-escalation}} of its effort to confront the group, taking it a step further than before."
     },
     {
-      "id": "2026-12-01-luxury",
-      "date": "2026-12-01",
-      "title": "Changing hands at a fashion house",
-      "body": "LVMH named Damien Bertrand to {{2026-12-01-luxury-replace}} Pietro Beccari as chief executive of Louis Vuitton. Beccari would {{2026-12-01-luxury-retain}} the chairmanship while devoting most of his attention to the wider fashion group. The handover came amid {{2026-12-01-luxury-subdued}} demand in China, where luxury spending was weaker than the group had hoped."
+      "id": "2026-12-02-gaia",
+      "date": "2026-12-02",
+      "title": "Reading the sky with Gaia",
+      "body": "The European Space Agency released new Gaia observations of {{2026-12-02-gaia-celestial}} objects in and beyond the Milky Way, including stars and worlds outside our own solar system. The release identified 23 {{2026-12-02-gaia-dormant}} black holes, meaning they were not actively feeding on material around them. The mission {{2026-12-02-gaia-charted}} the positions of large numbers of stars, recording where they sit rather than just counting them."
     }
   ]
 }
