@@ -2,6 +2,530 @@
   "schema_version": 3,
   "items": [
     {
+      "id": "2026-12-03-crypto-joint",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "joint",
+      "meaning_zh": "联合发布的",
+      "example": "Eight technology companies issued a joint statement, putting their names to a single message rather than publishing separate announcements.",
+      "analysis_zh": "joint statement 是新闻中表示多个组织以共同名义发布声明的固定搭配。single message 和 rather than publishing separate announcements 对照了两种发布方式。collective 也能表达集体立场，但 joint 更常突显不同主体联名。",
+      "cloze": "Eight technology companies issued a ______ statement, putting their names to a single message rather than publishing separate announcements.",
+      "answer": "joint",
+      "accepted": [
+        "collective"
+      ],
+      "hint_zh": "联合发布的",
+      "why_zh": "凭共同署名区分联名声明和各自发声。",
+      "imitation": {
+        "background_zh": "交付沟通",
+        "sentence_en": "The two teams issued a joint update on the revised delivery schedule.",
+        "translation_zh": "两个团队联合发布了交付时间表的更新。"
+      },
+      "context": {
+        "en": "Eight technology companies issued a joint statement, putting their names to a single message rather than publishing separate announcements.",
+        "zh": "八家科技公司发表了一份联名声明，共同署名发布同一条消息，没有各自发公告。"
+      }
+    },
+    {
+      "id": "2026-12-03-crypto-migrate",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "migrate",
+      "meaning_zh": "迁移到新标准",
+      "example": "The signatories urged organisations to migrate to newer cryptographic standards, moving their systems away from older ones.",
+      "analysis_zh": "migrate to 用于技术迁移，强调既有系统从一个标准或环境转向另一个。moving their systems 是明示线索，transition 和 switch 都可用。upgrade 强调使事物变得更先进，常以系统本身作宾语，不像此处的 migrate to 一样着眼迁移目标。",
+      "cloze": "The signatories urged organisations to ______ to newer cryptographic standards, moving their systems away from older ones.",
+      "answer": "migrate",
+      "accepted": [
+        "transition",
+        "switch"
+      ],
+      "hint_zh": "迁移到新标准",
+      "why_zh": "以旧系统向新标准移动为线索，选定介词搭配。",
+      "imitation": {
+        "background_zh": "工具切换",
+        "sentence_en": "We will migrate to the new planning system after the current month closes.",
+        "translation_zh": "本月结账后，我们会迁移到新的计划系统。"
+      },
+      "context": {
+        "en": "The signatories urged organisations to migrate to newer cryptographic standards, moving their systems away from older ones.",
+        "zh": "签署方呼吁各机构迁移到较新的加密标准，让系统逐步脱离旧标准。"
+      }
+    },
+    {
+      "id": "2026-12-03-crypto-sensitive",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "sensitive",
+      "meaning_zh": "需要保护的，敏感的",
+      "example": "The US security agency warned that the issue could affect protections for sensitive information, including records that are not meant to be public.",
+      "analysis_zh": "sensitive 描述一旦泄露或使用不当就可能造成影响的信息。句尾以不应公开的记录作例子，说明语境是数据保护；confidential 也适合，但更着重保密要求。private 通常更侧重个人生活或对访问者的限制。",
+      "cloze": "The US security agency warned that the issue could affect protections for ______ information, including records that are not meant to be public.",
+      "answer": "sensitive",
+      "accepted": [
+        "confidential"
+      ],
+      "hint_zh": "需要保护的，敏感的",
+      "why_zh": "根据不宜公开的例子辨别数据类型。",
+      "imitation": {
+        "background_zh": "资料权限",
+        "sentence_en": "Please remove sensitive information before sharing the summary with other teams.",
+        "translation_zh": "把摘要分享给其他团队前，请删除其中的敏感信息。"
+      },
+      "context": {
+        "en": "The US security agency warned that the issue could affect protections for sensitive information, including records that are not meant to be public.",
+        "zh": "美国安全机构警告，问题可能影响对敏感信息的保护，其中包括不应公开的记录。"
+      }
+    },
+    {
+      "id": "2026-12-03-nvidia-appearance",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "appearance",
+      "meaning_zh": "出席，公开露面",
+      "example": "Jensen Huang made a surprise appearance at Nvidia's technology event, taking the stage before an audience that had not expected him.",
+      "analysis_zh": "make an appearance at 指某人出现在一个场合，重点是到场而不是发言内容。taking the stage 具体解释了发生的动作，surprise 则交代新闻价值。announcement 是公开消息，不能仅凭本人到场就替换。",
+      "cloze": "Jensen Huang made a surprise ______ at Nvidia's technology event, taking the stage before an audience that had not expected him.",
+      "answer": "appearance",
+      "accepted": [],
+      "hint_zh": "出席，公开露面",
+      "why_zh": "用本人出现在活动现场识别固定搭配。",
+      "imitation": {
+        "background_zh": "行业会议",
+        "sentence_en": "Our distributor made a brief appearance at the event before catching a flight.",
+        "translation_zh": "经销商在活动上短暂露面，随后就去赶飞机了。"
+      },
+      "context": {
+        "en": "Jensen Huang made a surprise appearance at Nvidia's technology event, taking the stage before an audience that had not expected him.",
+        "zh": "黄仁勋出人意料地亲自出现在英伟达的科技活动上。"
+      }
+    },
+    {
+      "id": "2026-12-03-nvidia-forthright",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "forthright",
+      "meaning_zh": "直率，直截了当",
+      "example": "Some lawmakers described Nvidia lawyer Tim Teter as forthright, saying he answered directly rather than avoiding their questions.",
+      "analysis_zh": "forthright 强调回答坦率、不绕弯，直接回应别人提出的问题。句尾 rather than avoiding 把这种态度与回避作对比。frank 和 candid 都能表达坦诚；assertive 则侧重自信地表达立场，不保证回答正面或诚实。",
+      "cloze": "Some lawmakers described Nvidia lawyer Tim Teter as ______, saying he answered directly rather than avoiding their questions.",
+      "answer": "forthright",
+      "accepted": [
+        "frank",
+        "candid"
+      ],
+      "hint_zh": "直率，直截了当",
+      "why_zh": "用避免问题的反面提示判断回答方式。",
+      "imitation": {
+        "background_zh": "供应商沟通",
+        "sentence_en": "The supplier was forthright about the risk of missing the shipment date.",
+        "translation_zh": "供应商坦率说明了可能赶不上发货日期的风险。"
+      },
+      "context": {
+        "en": "Some lawmakers described Nvidia lawyer Tim Teter as forthright, saying he answered directly rather than avoiding their questions.",
+        "zh": "一些议员说，英伟达律师蒂姆·泰特回答得很直接，没有回避他们的问题。"
+      }
+    },
+    {
+      "id": "2026-12-03-nvidia-diverged",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "diverged",
+      "meaning_zh": "出现分歧，变得不一致",
+      "example": "Those lawmakers said parts of Teter's account diverged from Huang's earlier version, with the two executives giving different answers on some points.",
+      "analysis_zh": "diverge from 表示两个原本可以比较的说法在某处出现不同。后半句明确两人在部分问题上给出不同答案，但不证明某一方说谎。differed 只表不同；deviated 会更突出某一方偏离了参照版本。",
+      "cloze": "Those lawmakers said parts of Teter's account ______ from Huang's earlier version, with the two executives giving different answers on some points.",
+      "answer": "diverged",
+      "accepted": [
+        "differed",
+        "deviated"
+      ],
+      "hint_zh": "出现分歧，变得不一致",
+      "why_zh": "用两份回答不同识别新闻中表示分歧的动词。",
+      "imitation": {
+        "background_zh": "进度对账",
+        "sentence_en": "The supplier's figures diverged from our receiving records after the second shipment.",
+        "translation_zh": "第二批货到后，供应商的数字和我们的收货记录出现了差异。"
+      },
+      "context": {
+        "en": "Those lawmakers said parts of Teter's account diverged from Huang's earlier version, with the two executives giving different answers on some points.",
+        "zh": "这些议员说，泰特部分说法和黄仁勋先前的版本不一致，两位高管在一些问题上给出了不同答案。"
+      }
+    },
+    {
+      "id": "2026-12-03-ukraine-sustained",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "sustained",
+      "meaning_zh": "遭受，蒙受",
+      "example": "Ukraine's National Opera House and a German diplomatic building in Kyiv both sustained damage, with reports confirming physical harm to the buildings.",
+      "analysis_zh": "sustain damage 是正式报道里常见的搭配，指建筑或物体实际遭到损坏。后半句的 physical harm 明确 damage 是结果。suffered 同样合适；sustain 在另一些语境也可指维持运行，但这里不能按维持来理解。",
+      "cloze": "Ukraine's National Opera House and a German diplomatic building in Kyiv both ______ damage, with reports confirming physical harm to the buildings.",
+      "answer": "sustained",
+      "accepted": [
+        "suffered"
+      ],
+      "hint_zh": "遭受，蒙受",
+      "why_zh": "建筑受损的后果决定该用遭受而非维持。",
+      "imitation": {
+        "background_zh": "运输异常",
+        "sentence_en": "Two cartons sustained damage during transit, but the inner packaging was intact.",
+        "translation_zh": "两个纸箱在运输中受损，但内包装完好。"
+      },
+      "context": {
+        "en": "Ukraine's National Opera House and a German diplomatic building in Kyiv both sustained damage, with reports confirming physical harm to the buildings.",
+        "zh": "乌克兰国家歌剧院和德国在基辅的一栋外交建筑均受损，报道确认两处建筑受到实际损坏。"
+      }
+    },
+    {
+      "id": "2026-12-03-ukraine-gathering",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "gathering",
+      "meaning_zh": "集会，聚会，会议",
+      "example": "US Secretary of State Marco Rubio raised the danger at a gathering of NATO foreign ministers, where representatives had come together to discuss the conflict.",
+      "analysis_zh": "a gathering of 表示一群人为同一个目的聚到一起，着眼于人员集合，不必说明正式程序。where 后解释这些代表聚在一起讨论冲突，meeting 也适合且更正式。delegation 是代表团，不是代表们相聚这一场合。",
+      "cloze": "US Secretary of State Marco Rubio raised the danger at a ______ of NATO foreign ministers, where representatives had come together to discuss the conflict.",
+      "answer": "gathering",
+      "accepted": [
+        "meeting"
+      ],
+      "hint_zh": "集会，聚会，会议",
+      "why_zh": "用代表聚在一起的目的判断名词。",
+      "imitation": {
+        "background_zh": "项目例会",
+        "sentence_en": "The gathering gave planners from different sites time to compare notes.",
+        "translation_zh": "这次聚会让不同厂区的计划员有时间交流信息。"
+      },
+      "context": {
+        "en": "US Secretary of State Marco Rubio raised the danger at a gathering of NATO foreign ministers, where representatives had come together to discuss the conflict.",
+        "zh": "美国国务卿马尔科·鲁比奥在北约外长聚会时提到这一危险，与会代表聚在一起讨论这场冲突。"
+      }
+    },
+    {
+      "id": "2026-12-03-ukraine-spillover",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "spillover",
+      "meaning_zh": "外溢，波及范围扩大",
+      "example": "Rubio warned about spillover beyond Ukraine, meaning consequences that could spread to countries outside the immediate conflict.",
+      "analysis_zh": "spillover 着眼于影响越过原有范围向外传播，是外交、经济和供应链分析常用词。beyond Ukraine 和 spread to countries 提供空间线索。repercussions 侧重后续反响，能替换；fallout 常暗含负面余波。",
+      "cloze": "Rubio warned about ______ beyond Ukraine, meaning consequences that could spread to countries outside the immediate conflict.",
+      "answer": "spillover",
+      "accepted": [
+        "repercussions"
+      ],
+      "hint_zh": "外溢，波及范围扩大",
+      "why_zh": "根据影响越过既有边界来判断词义。",
+      "imitation": {
+        "background_zh": "供应链风险",
+        "sentence_en": "A port closure can cause spillover at nearby warehouses.",
+        "translation_zh": "一个港口关闭时，周边仓库也可能受到波及。"
+      },
+      "context": {
+        "en": "Rubio warned about spillover beyond Ukraine, meaning consequences that could spread to countries outside the immediate conflict.",
+        "zh": "鲁比奥警告影响可能外溢到乌克兰以外，波及没有直接卷入冲突的国家。"
+      }
+    },
+    {
+      "id": "2026-12-03-court-oral",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "oral",
+      "meaning_zh": "口头的",
+      "example": "The US Supreme Court heard oral arguments, with lawyers speaking in court and answering questions about state and local restrictions on certain firearms.",
+      "analysis_zh": "oral arguments 是美国法院程序中的固定说法，区别于当事人事先提交的书面意见。lawyers speaking in court 描述律师口头陈述并接受提问。spoken 能传达字面含义，但正式法律文件通常用 oral；它不是指裁决已经作出。",
+      "cloze": "The US Supreme Court heard ______ arguments, with lawyers speaking in court and answering questions about state and local restrictions on certain firearms.",
+      "answer": "oral",
+      "accepted": [
+        "spoken"
+      ],
+      "hint_zh": "口头的",
+      "why_zh": "律师现场陈述而非提交文件，说明程序类型。",
+      "imitation": {
+        "background_zh": "会议跟进",
+        "sentence_en": "We received oral approval in the meeting and requested written confirmation afterward.",
+        "translation_zh": "我们在会上获得了口头批准，会后又要求书面确认。"
+      },
+      "context": {
+        "en": "The US Supreme Court heard oral arguments, with lawyers speaking in court and answering questions about state and local restrictions on certain firearms.",
+        "zh": "美国最高法院听取了口头辩论，律师在庭上就州和地方对部分枪支的限制措施发言并回答问题。"
+      }
+    },
+    {
+      "id": "2026-12-03-court-challengers",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "challengers",
+      "meaning_zh": "提出法律挑战的一方",
+      "example": "The challengers cited the Second Amendment when asking the justices to strike down the restrictions they had contested.",
+      "analysis_zh": "这里的 challengers 是在法院质疑相关限制是否有效的一方，cited the Second Amendment 和 asking the justices 提供了程序线索。petitioners 则按他们向法院提出请求的身份命名。defendants 指被起诉的一方，不符合此句角色。",
+      "cloze": "The ______ cited the Second Amendment when asking the justices to strike down the restrictions they had contested.",
+      "answer": "challengers",
+      "accepted": [
+        "petitioners"
+      ],
+      "hint_zh": "提出法律挑战的一方",
+      "why_zh": "从请求撤销限制判断是谁在发起法律挑战。",
+      "imitation": {
+        "background_zh": "规则异议",
+        "sentence_en": "The challengers argued that the selection criteria had changed without notice.",
+        "translation_zh": "提出异议的一方认为，评选标准变了却没有事先通知。"
+      },
+      "context": {
+        "en": "The challengers cited the Second Amendment when asking the justices to strike down the restrictions they had contested.",
+        "zh": "提起挑战的一方援引宪法第二修正案，请求大法官撤销他们所质疑的限制。"
+      }
+    },
+    {
+      "id": "2026-12-03-court-pending",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "pending",
+      "meaning_zh": "尚未作出，仍待处理的",
+      "example": "A decision was still pending after the hearing: the justices had listened to both sides but had not announced an outcome.",
+      "analysis_zh": "pending 用于事项已启动但最终决定还没有出来。冒号后给出听审已经发生和未公布结果这两个必要条件。outstanding 也可表示尚未解决，不过在财务语境还常指未付清的金额；此处必须按处理状态理解。",
+      "cloze": "A decision was still ______ after the hearing: the justices had listened to both sides but had not announced an outcome.",
+      "answer": "pending",
+      "accepted": [
+        "outstanding"
+      ],
+      "hint_zh": "尚未作出，仍待处理的",
+      "why_zh": "根据已听审但未宣布判决辨认状态词。",
+      "imitation": {
+        "background_zh": "跨部门跟进",
+        "sentence_en": "The purchase order is still pending final approval.",
+        "translation_zh": "这张采购订单还在等最终审批。"
+      },
+      "context": {
+        "en": "A decision was still pending after the hearing: the justices had listened to both sides but had not announced an outcome.",
+        "zh": "听审后，判决仍未作出：大法官听过双方陈述，但尚未公布结果。"
+      }
+    },
+    {
+      "id": "2026-12-03-flock-headcount",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "headcount",
+      "meaning_zh": "在岗人数，员工总数",
+      "example": "Flock Safety said it would reduce its headcount by 28 percent, cutting the number of people it employs after an earlier reduction in October.",
+      "analysis_zh": "headcount 把员工人数作为可量化指标，和百分比、增减人数很常搭配。the number of people it employs 是明示线索。workforce 和 staff 是员工群体本身，放在原句同样合适，但不直接突出统计口径。",
+      "cloze": "Flock Safety said it would reduce its ______ by 28 percent, cutting the number of people it employs after an earlier reduction in October.",
+      "answer": "headcount",
+      "accepted": [
+        "workforce",
+        "staff"
+      ],
+      "hint_zh": "在岗人数，员工总数",
+      "why_zh": "百分比及既有裁减提示员工总数这一指标。",
+      "imitation": {
+        "background_zh": "产能计划",
+        "sentence_en": "The factory kept headcount flat while adding a second shift on one line.",
+        "translation_zh": "工厂在员工总人数不变的情况下，给一条产线加开了第二班。"
+      },
+      "context": {
+        "en": "Flock Safety said it would reduce its headcount by 28 percent, cutting the number of people it employs after an earlier reduction in October.",
+        "zh": "Flock Safety称将减少28%的员工人数，此前10月已进行过一轮人员缩减。"
+      }
+    },
+    {
+      "id": "2026-12-03-flock-surveillance",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "surveillance",
+      "meaning_zh": "监视，监控",
+      "example": "The firm's network has drawn criticism over widespread surveillance, as cameras can repeatedly record when vehicles pass particular places.",
+      "analysis_zh": "surveillance 强调对活动进行持续或系统性的观察，常见于公共安全及隐私争议。反复记录车辆何时经过某处是具体线索。monitoring 也可指连续观察，语气较中性；inspection 更像一次检查，不涵盖持续监视的特点。",
+      "cloze": "The firm's network has drawn criticism over widespread ______, as cameras can repeatedly record when vehicles pass particular places.",
+      "answer": "surveillance",
+      "accepted": [
+        "monitoring"
+      ],
+      "hint_zh": "监视，监控",
+      "why_zh": "反复记录活动是辨别持续监视的线索。",
+      "imitation": {
+        "background_zh": "合规审查",
+        "sentence_en": "The audit checked whether CCTV surveillance was limited to approved areas.",
+        "translation_zh": "审计核查了视频监控是否仅用于获准区域。"
+      },
+      "context": {
+        "en": "The firm's network has drawn criticism over widespread surveillance, as cameras can repeatedly record when vehicles pass particular places.",
+        "zh": "这家公司的网络因大范围监控引发批评，摄像头能够反复记录车辆何时经过特定地点。"
+      }
+    },
+    {
+      "id": "2026-12-03-flock-misuse",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "misuse",
+      "meaning_zh": "滥用，超出授权用途",
+      "example": "Privacy advocates worry about misuse of the records, such as access for purposes the system was never authorised to serve.",
+      "analysis_zh": "misuse of records 指未依原定目的或授权范围使用记录。后半句把问题限定为用途越权，不是数据出现错误。abuse 也合适，常更强调行为有害或权力遭到滥用；a breach 则常指突破边界，未必涉及获准用户的行为。",
+      "cloze": "Privacy advocates worry about ______ of the records, such as access for purposes the system was never authorised to serve.",
+      "answer": "misuse",
+      "accepted": [
+        "abuse"
+      ],
+      "hint_zh": "滥用，超出授权用途",
+      "why_zh": "看用途是否超授权，而非资料是否准确。",
+      "imitation": {
+        "background_zh": "权限管理",
+        "sentence_en": "Restricting exports reduces the risk of misuse of customer records.",
+        "translation_zh": "限制导出能降低客户记录被滥用的风险。"
+      },
+      "context": {
+        "en": "Privacy advocates worry about misuse of the records, such as access for purposes the system was never authorised to serve.",
+        "zh": "隐私倡议者担心记录遭到滥用，例如被查阅来满足系统从未获准的用途。"
+      }
+    },
+    {
+      "id": "2026-12-03-crm-undershot",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "undershot",
+      "meaning_zh": "低于预期，未达到目标",
+      "example": "Salesforce's estimate for final-quarter revenue undershot analysts' expectations, coming in below the level they had projected.",
+      "analysis_zh": "undershoot 用于数字低于目标或预期。这里既有 analysts' expectations，又用 below the level 重申差距方向，而且宾语前不需要介词。underestimate 是对某物估得太低，例如低估市场需求；它不等于公布结果低于别人预测。",
+      "cloze": "Salesforce's estimate for final-quarter revenue ______ analysts' expectations, coming in below the level they had projected.",
+      "answer": "undershot",
+      "accepted": [],
+      "hint_zh": "低于预期，未达到目标",
+      "why_zh": "根据 below 确定预测差距的方向。",
+      "imitation": {
+        "background_zh": "需求计划",
+        "sentence_en": "Actual demand undershot our forecast for the third month in a row.",
+        "translation_zh": "实际需求已连续第三个月低于我们的预测。"
+      },
+      "context": {
+        "en": "Salesforce's estimate for final-quarter revenue undershot analysts' expectations, coming in below the level they had projected.",
+        "zh": "Salesforce对最后一季收入的估计低于分析师事先给出的预期。"
+      }
+    },
+    {
+      "id": "2026-12-03-crm-obsolete",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "obsolete",
+      "meaning_zh": "过时而不再适用的",
+      "example": "Some investors fear AI could render established software features obsolete, making them no longer useful once newer tools can do the same work.",
+      "analysis_zh": "render something obsolete 表示新方法让旧流程或工具不再有用。后半句说明新工具能接替旧工作的情况。redundant 可强调原功能变得多余；outdated 更多表示版本或观念老旧，其功能却可能仍可使用。",
+      "cloze": "Some investors fear AI could render established software features ______, making them no longer useful once newer tools can do the same work.",
+      "answer": "obsolete",
+      "accepted": [
+        "redundant"
+      ],
+      "hint_zh": "过时而不再适用的",
+      "why_zh": "新工具能够接手旧功能，提示旧功能不再实用。",
+      "imitation": {
+        "background_zh": "质量流程",
+        "sentence_en": "The new inspection system will make the old checklist obsolete.",
+        "translation_zh": "新的检验系统会让旧检查表不再适用。"
+      },
+      "context": {
+        "en": "Some investors fear AI could render established software features obsolete, making them no longer useful once newer tools can do the same work.",
+        "zh": "一些投资者担心，AI工具能接手同样的工作后，原有的软件功能就不再有用。"
+      }
+    },
+    {
+      "id": "2026-12-03-crm-apace",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "apace",
+      "meaning_zh": "快速地，接连地",
+      "example": "The company has been buying AI start-ups apace, adding them in quick succession without fully reassuring investors.",
+      "analysis_zh": "apace 是偏书面的副词，表示行动正在快速推进，常见于 proceed 或 continue 等过程性表达。in quick succession 明示多次行动节奏很快。rapidly 或 quickly 都可替换；steadily 只强调平稳，不一定快。",
+      "cloze": "The company has been buying AI start-ups ______, adding them in quick succession without fully reassuring investors.",
+      "answer": "apace",
+      "accepted": [
+        "rapidly",
+        "quickly"
+      ],
+      "hint_zh": "快速地，接连地",
+      "why_zh": "由 in quick succession 判断收购的节奏。",
+      "imitation": {
+        "background_zh": "数字化进展",
+        "sentence_en": "The data cleanup continued apace after the team agreed on a single format.",
+        "translation_zh": "团队统一格式后，数据清理工作快速推进。"
+      },
+      "context": {
+        "en": "The company has been buying AI start-ups apace, adding them in quick succession without fully reassuring investors.",
+        "zh": "公司近期接连收购AI初创企业，但还没有完全消除投资者的疑虑。"
+      }
+    },
+    {
+      "id": "2026-12-03-nobel-renomination",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "renomination",
+      "meaning_zh": "再次提名",
+      "example": "Norwegian lawmakers declined to put the Nobel committee chair forward again, denying him renomination for a second term.",
+      "analysis_zh": "renomination 把提名程序与再次发生结合起来，put the chair forward again 明确是再次推荐同一位候选人。nomination 也能搭配第二任期；re-election 是再次当选，跟是否被提名是两个不同阶段。",
+      "cloze": "Norwegian lawmakers declined to put the Nobel committee chair forward again, denying him ______ for a second term.",
+      "answer": "renomination",
+      "accepted": [
+        "nomination"
+      ],
+      "hint_zh": "再次提名",
+      "why_zh": "把再次提名与最终当选两个程序分开。",
+      "imitation": {
+        "background_zh": "组织任期",
+        "sentence_en": "The committee chair declined renomination after completing her first term.",
+        "translation_zh": "这位委员会主席结束首个任期后拒绝了再次提名。"
+      },
+      "context": {
+        "en": "Norwegian lawmakers declined to put the Nobel committee chair forward again, denying him renomination for a second term.",
+        "zh": "挪威议员没有再次推举诺贝尔委员会主席，因而他未获第二任期的提名。"
+      }
+    },
+    {
+      "id": "2026-12-03-nobel-mismanagement",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "mismanagement",
+      "meaning_zh": "管理不当",
+      "example": "The chair faced allegations of financial mismanagement in a previous role, centred on claims that funds had been handled poorly.",
+      "analysis_zh": "financial mismanagement 指财务管理不善，并不自动指控侵占或欺诈。claims that funds had been handled poorly 给出语义解释；allegations 要求读者保留归因，不能当成已查实事实。misconduct 涵盖的不当行为比管理失当更广。",
+      "cloze": "The chair faced allegations of financial ______ in a previous role, centred on claims that funds had been handled poorly.",
+      "answer": "mismanagement",
+      "accepted": [],
+      "hint_zh": "管理不当",
+      "why_zh": "从资金处理与指控措辞判断失当的性质。",
+      "imitation": {
+        "background_zh": "预算复盘",
+        "sentence_en": "Late reporting can be a warning sign of financial mismanagement, but it is not proof.",
+        "translation_zh": "报告经常迟交可能是财务管理不善的信号，但本身不能证明存在管理不当。"
+      },
+      "context": {
+        "en": "The chair faced allegations of financial mismanagement in a previous role, centred on claims that funds had been handled poorly.",
+        "zh": "这位主席被指在此前职位上存在财务管理不当，指控聚焦于资金处理不善。"
+      }
+    },
+    {
+      "id": "2026-12-03-nobel-independence",
+      "date": "2026-12-03",
+      "type": "word",
+      "expression": "independence",
+      "meaning_zh": "独立性，自主决定的能力",
+      "example": "His supporters argued that party politics could threaten the committee's independence, casting doubt on its ability to make choices free of outside pressure.",
+      "analysis_zh": "independence 指能够不受外界控制作决定。free of outside pressure 明示这里谈决策是否受到党派影响，不是说委员会和政府从无程序联系。autonomy 强调有权自己管理；neutrality 主要强调不选择立场，侧重点不同。",
+      "cloze": "His supporters argued that party politics could threaten the committee's ______, casting doubt on its ability to make choices free of outside pressure.",
+      "answer": "independence",
+      "accepted": [
+        "autonomy"
+      ],
+      "hint_zh": "独立性，自主决定的能力",
+      "why_zh": "用免受外界压力这一条件识别制度评价。",
+      "imitation": {
+        "background_zh": "绩效评审",
+        "sentence_en": "External reviewers help protect the independence of the assessment.",
+        "translation_zh": "邀请外部评审有助于保障评估的独立性。"
+      },
+      "context": {
+        "en": "His supporters argued that party politics could threaten the committee's independence, casting doubt on its ability to make choices free of outside pressure.",
+        "zh": "他的支持者认为党派政治可能威胁委员会的独立性，使人质疑其能否不受外部压力作决定。"
+      }
+    },
+    {
       "id": "2026-12-02-omaha-ailing",
       "date": "2026-12-02",
       "type": "word",
@@ -10364,6 +10888,48 @@
     }
   ],
   "passages": [
+    {
+      "id": "2026-12-03-crypto",
+      "date": "2026-12-03",
+      "title": "Eight companies back a change in digital security",
+      "body": "Eight technology companies issued a {{2026-12-03-crypto-joint}} statement, putting their names to a single message rather than publishing separate announcements. The signatories urged organisations to {{2026-12-03-crypto-migrate}} to newer cryptographic standards, moving their systems away from older ones. The US security agency warned that the issue could affect protections for {{2026-12-03-crypto-sensitive}} information, including records that are not meant to be public."
+    },
+    {
+      "id": "2026-12-03-nvidia",
+      "date": "2026-12-03",
+      "title": "Two accounts from the same chipmaker",
+      "body": "Jensen Huang made a surprise {{2026-12-03-nvidia-appearance}} at Nvidia's technology event, taking the stage before an audience that had not expected him. Some lawmakers described Nvidia lawyer Tim Teter as {{2026-12-03-nvidia-forthright}}, saying he answered directly rather than avoiding their questions. Those lawmakers said parts of Teter's account {{2026-12-03-nvidia-diverged}} from Huang's earlier version, with the two executives giving different answers on some points."
+    },
+    {
+      "id": "2026-12-03-ukraine",
+      "date": "2026-12-03",
+      "title": "Public and diplomatic buildings hit in Kyiv",
+      "body": "Ukraine's National Opera House and a German diplomatic building in Kyiv both {{2026-12-03-ukraine-sustained}} damage, with reports confirming physical harm to the buildings. US Secretary of State Marco Rubio raised the danger at a {{2026-12-03-ukraine-gathering}} of NATO foreign ministers, where representatives had come together to discuss the conflict. Rubio warned about {{2026-12-03-ukraine-spillover}} beyond Ukraine, meaning consequences that could spread to countries outside the immediate conflict."
+    },
+    {
+      "id": "2026-12-03-court",
+      "date": "2026-12-03",
+      "title": "A constitutional dispute reaches the justices",
+      "body": "The US Supreme Court heard {{2026-12-03-court-oral}} arguments, with lawyers speaking in court and answering questions about state and local restrictions on certain firearms. The {{2026-12-03-court-challengers}} cited the Second Amendment when asking the justices to strike down the restrictions they had contested. A decision was still {{2026-12-03-court-pending}} after the hearing: the justices had listened to both sides but had not announced an outcome."
+    },
+    {
+      "id": "2026-12-03-flock",
+      "date": "2026-12-03",
+      "title": "A camera company cuts jobs again",
+      "body": "Flock Safety said it would reduce its {{2026-12-03-flock-headcount}} by 28 percent, cutting the number of people it employs after an earlier reduction in October. The firm's network has drawn criticism over widespread {{2026-12-03-flock-surveillance}}, as cameras can repeatedly record when vehicles pass particular places. Privacy advocates worry about {{2026-12-03-flock-misuse}} of the records, such as access for purposes the system was never authorised to serve."
+    },
+    {
+      "id": "2026-12-03-crm",
+      "date": "2026-12-03",
+      "title": "The market looks past Salesforce’s latest quarter",
+      "body": "Salesforce's estimate for final-quarter revenue {{2026-12-03-crm-undershot}} analysts' expectations, coming in below the level they had projected. Some investors fear AI could render established software features {{2026-12-03-crm-obsolete}}, making them no longer useful once newer tools can do the same work. The company has been buying AI start-ups {{2026-12-03-crm-apace}}, adding them in quick succession without fully reassuring investors."
+    },
+    {
+      "id": "2026-12-03-nobel",
+      "date": "2026-12-03",
+      "title": "A disputed change at the Nobel committee",
+      "body": "Norwegian lawmakers declined to put the Nobel committee chair forward again, denying him {{2026-12-03-nobel-renomination}} for a second term. The chair faced allegations of financial {{2026-12-03-nobel-mismanagement}} in a previous role, centred on claims that funds had been handled poorly. His supporters argued that party politics could threaten the committee's {{2026-12-03-nobel-independence}}, casting doubt on its ability to make choices free of outside pressure."
+    },
     {
       "id": "2026-12-02-omaha",
       "date": "2026-12-02",
