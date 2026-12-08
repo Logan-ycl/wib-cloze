@@ -1,579 +1,604 @@
 {
   "schema_version": 3,
   "edition": {
-    "date": "2026-12-05",
-    "title": "The World in Brief · Contextual Cloze · 5 December 2026",
-    "summary_zh": "七篇原创改写、21道单词填空，练习财务控制、调查归因、业务连续性、证据分级、量刑和问责。",
+    "date": "2026-12-07",
+    "title": "The World in Brief · Contextual Cloze · 7 December 2026",
+    "summary_zh": "七则原创新闻精读及21道单词填空。",
     "source_url": "https://www.economist.com/the-world-in-brief",
     "source_label": "The Economist · 订阅邮件学习版",
     "source_mode": "gmail",
     "is_demo": false,
-    "generated_at": "2026-12-06T01:06:46.696Z"
+    "generated_at": "2026-12-08T00:26:31.417Z"
   },
   "items": [
     {
-      "id": "2026-12-05-nvidia-deficiencies",
-      "date": "2026-12-05",
+      "id": "2026-12-07-israel-reins",
+      "date": "2026-12-07",
       "type": "word",
-      "expression": "deficiencies",
-      "meaning_zh": "缺陷，不足",
-      "example": "Nvidia said deficiencies in its internal controls made it harder to prevent or detect significant reporting errors in time.",
-      "analysis_zh": "deficiencies 指本来应具备的把关措施存在缺失或做得不够。后半句解释缺陷让公司难以及时预防或发现错误。weaknesses 是类似的宽泛说法；shortcomings 更口语一些。这里强调控制有问题，没有证明财务数字已经出错。",
-      "cloze": "Nvidia said ______ in its internal controls made it harder to prevent or detect significant reporting errors in time.",
-      "answer": "deficiencies",
-      "accepted": [
-        "weaknesses",
-        "shortcomings"
-      ],
-      "hint_zh": "缺陷，不足",
-      "why_zh": "由预防或发现错误的能力受损判断是缺陷。",
-      "imitation": {
-        "background_zh": "审计整改",
-        "sentence_en": "The team logged two deficiencies in the release process and assigned a date to each fix.",
-        "translation_zh": "团队记录了放行流程中的两项缺陷，并分别确定了整改日期。"
-      },
-      "context": {
-        "en": "Nvidia said deficiencies in its internal controls made it harder to prevent or detect significant reporting errors in time.",
-        "zh": "英伟达称，内部控制的缺陷让公司更难及时预防或发现重大报告错误。"
-      }
-    },
-    {
-      "id": "2026-12-05-nvidia-intended",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "intended",
-      "meaning_zh": "打算，计划",
-      "example": "The company requested more time for its quarterly filing and said it intended to submit the report within the extension, without promising it was already ready.",
-      "analysis_zh": "intend to 表示主体有做某事的意图，和已经完成或承诺必然完成不同。without promising 和 within the extension 分别交代承诺强度及时间窗。planned 或 aimed 同样合适；managed to 往往表示已经成功，和句意相反。",
-      "cloze": "The company requested more time for its quarterly filing and said it ______ to submit the report within the extension, without promising it was already ready.",
-      "answer": "intended",
-      "accepted": [
-        "planned",
-        "aimed"
-      ],
-      "hint_zh": "打算，计划",
-      "why_zh": "将申报意图与已经完成申报区分开。",
-      "imitation": {
-        "background_zh": "进度邮件",
-        "sentence_en": "We intend to submit the application this week, subject to the final review.",
-        "translation_zh": "我们打算本周提交申请，前提是最终审核通过。"
-      },
-      "context": {
-        "en": "The company requested more time for its quarterly filing and said it intended to submit the report within the extension, without promising it was already ready.",
-        "zh": "公司请求延长季报申报时限，并表示打算在延长期内提交报告，但没有声称报告已准备好。"
-      }
-    },
-    {
-      "id": "2026-12-05-nvidia-reliable",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "reliable",
-      "meaning_zh": "可依赖的",
-      "example": "Nvidia said earlier conclusions about controls should no longer be considered reliable, meaning investors should not use those assessments as proof that controls were effective.",
-      "analysis_zh": "reliable 在这里修饰过去对内控有效性的判断，表示不足以据此作决策。后半句限定了不应再依赖的对象是控制评估，并非历史财务报表本身。trustworthy 也能表达可信；accurate 则更强调与具体事实或数字相符。",
-      "cloze": "Nvidia said earlier conclusions about controls should no longer be considered ______, meaning investors should not use those assessments as proof that controls were effective.",
-      "answer": "reliable",
-      "accepted": [
-        "trustworthy",
-        "dependable"
-      ],
-      "hint_zh": "可依赖的",
-      "why_zh": "由能否拿来作依据判断可信赖程度。",
-      "imitation": {
-        "background_zh": "指标口径",
-        "sentence_en": "An early forecast is useful, but it is not a reliable basis for placing a firm order.",
-        "translation_zh": "初步预测有用，但还不能作为下正式订单的可靠依据。"
-      },
-      "context": {
-        "en": "Nvidia said earlier conclusions about controls should no longer be considered reliable, meaning investors should not use those assessments as proof that controls were effective.",
-        "zh": "英伟达表示，早先的内控结论不应再被视为可依赖，投资者不应据此认定内部控制有效。"
-      }
-    },
-    {
-      "id": "2026-12-05-hormuz-rescued",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "rescued",
-      "meaning_zh": "获救，被救出",
-      "example": "US officials said a military aircraft went down near the Strait of Hormuz and its pilot was rescued, meaning the person was brought to safety.",
-      "analysis_zh": "rescued 用于把处境危险的人带到安全地方。brought to safety 是识别这一步结果的线索。saved 可以表达类似结果，但含义更宽；located 只表示找到了人，不能证明人已经脱离危险或得到了救助。",
-      "cloze": "US officials said a military aircraft went down near the Strait of Hormuz and its pilot was ______, meaning the person was brought to safety.",
-      "answer": "rescued",
-      "accepted": [
-        "saved"
-      ],
-      "hint_zh": "获救，被救出",
-      "why_zh": "找到人和把人带到安全地点是两件事。",
-      "imitation": {
-        "background_zh": "户外安全",
-        "sentence_en": "The stranded walkers were rescued before conditions worsened.",
-        "translation_zh": "被困徒步者在情况恶化前获救了。"
-      },
-      "context": {
-        "en": "US officials said a military aircraft went down near the Strait of Hormuz and its pilot was rescued, meaning the person was brought to safety.",
-        "zh": "美国官员称，一架军用飞机在霍尔木兹海峡附近失事，飞行员获救并被送到安全处。"
-      }
-    },
-    {
-      "id": "2026-12-05-hormuz-undetermined",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "undetermined",
-      "meaning_zh": "未确定的",
-      "example": "The military said the cause remained undetermined, with investigators still trying to determine what brought the aircraft down.",
-      "analysis_zh": "undetermined 用于尚未查清的原因。后半句说明调查人员仍在确定事故原因。unknown 只表示不知道，undetermined 更突出调查结论尚未形成；inconclusive 通常描述证据或调查结果，搭配 cause 不如 undetermined 自然。",
-      "cloze": "The military said the cause remained ______, with investigators still trying to determine what brought the aircraft down.",
-      "answer": "undetermined",
-      "accepted": [
-        "unknown",
-        "unresolved"
-      ],
-      "hint_zh": "未确定的",
-      "why_zh": "调查仍在进行，因此只能描述为原因未定。",
-      "imitation": {
-        "background_zh": "质量调查",
-        "sentence_en": "The origin of the contamination remains undetermined pending the laboratory results.",
-        "translation_zh": "污染源尚未确定，要等实验室结果出来。"
-      },
-      "context": {
-        "en": "The military said the cause remained undetermined, with investigators still trying to determine what brought the aircraft down.",
-        "zh": "军方称，事故原因尚未确定，调查人员仍在查明飞机为何失事。"
-      }
-    },
-    {
-      "id": "2026-12-05-hormuz-attribution",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "attribution",
-      "meaning_zh": "责任归因，归属判定",
-      "example": "The incident prompted competing accounts, but attribution of responsibility would require evidence linking it to a specific actor.",
-      "analysis_zh": "attribution 在此指把事件或责任归到特定主体，不是泛泛谈事故本身。linking it to a specific actor 点明要完成什么判断。assignment 可表示归责；accusation 只是提出指控，不必然要求证据已经成立。",
-      "cloze": "The incident prompted competing accounts, but ______ of responsibility would require evidence linking it to a specific actor.",
-      "answer": "attribution",
-      "accepted": [
-        "assignment"
-      ],
-      "hint_zh": "责任归因，归属判定",
-      "why_zh": "由事件与主体之间的证据联系判断词义。",
-      "imitation": {
-        "background_zh": "项目归因",
-        "sentence_en": "Attribution of the delay requires evidence from both the warehouse and the carrier.",
-        "translation_zh": "要查清延误该归因于哪一方，需要仓库和承运商双方的证据。"
-      },
-      "context": {
-        "en": "The incident prompted competing accounts, but attribution of responsibility would require evidence linking it to a specific actor.",
-        "zh": "事件引发了相互竞争的说法，但要把责任归给某一方，需要有证据将其与事故联系起来。"
-      }
-    },
-    {
-      "id": "2026-12-05-mine-hostages",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "hostages",
-      "meaning_zh": "人质",
-      "example": "Local officials said attackers took hostages at the mining project, holding people against their will.",
-      "analysis_zh": "take hostages 指强行扣押人员作为人质；holding people against their will 说明不是自愿停留。captives 是被俘或被扣押的人，含义较广；detainees 可用于拘留程序，同原句中袭击者扣押人员的语境不完全相同。",
-      "cloze": "Local officials said attackers took ______ at the mining project, holding people against their will.",
-      "answer": "hostages",
-      "accepted": [
-        "captives"
-      ],
-      "hint_zh": "人质",
-      "why_zh": "强行扣押提供正式新闻用词的线索。",
-      "imitation": {
-        "background_zh": "时事阅读",
-        "sentence_en": "Mediators discussed the safe release of hostages.",
-        "translation_zh": "调解人员讨论了如何让人质安全获释。"
-      },
-      "context": {
-        "en": "Local officials said attackers took hostages at the mining project, holding people against their will.",
-        "zh": "当地官员称，袭击者在矿业项目扣押人员，将他们挟持为人质。"
-      }
-    },
-    {
-      "id": "2026-12-05-mine-developed",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "developed",
-      "meaning_zh": "开发建设中的",
-      "example": "The site was being developed as a copper and gold mine, with construction planned before extraction could begin.",
-      "analysis_zh": "develop a site as a mine 指把场地建设成能够采矿的项目，范围从建设到使场地投入使用。before extraction could begin 明确是前期项目活动。built 也能表达施工；operated 则通常说的是已开始运转的矿场。",
-      "cloze": "The site was being ______ as a copper and gold mine, with construction planned before extraction could begin.",
-      "answer": "developed",
-      "accepted": [
-        "built"
-      ],
-      "hint_zh": "开发建设中的",
-      "why_zh": "还未开采，说明项目在开发建设阶段。",
-      "imitation": {
-        "background_zh": "产线筹备",
-        "sentence_en": "The building is being developed as a regional distribution centre.",
-        "translation_zh": "这栋建筑正在被改建成区域配送中心。"
-      },
-      "context": {
-        "en": "The site was being developed as a copper and gold mine, with construction planned before extraction could begin.",
-        "zh": "这一场地正被开发为铜金矿，计划先完成建设，再开始开采。"
-      }
-    },
-    {
-      "id": "2026-12-05-mine-continuity",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "continuity",
-      "meaning_zh": "连续运作，持续性",
-      "example": "The attack raised questions about project continuity, or whether business activity could keep going despite the disruption.",
-      "analysis_zh": "continuity 在运营环境中指意外发生后业务还能不能继续，不只是能否按原计划完工。后半句 business activity could keep going 给出直接解释。recovery 强调受挫之后恢复，和不中断或尽量维持运营不是同一概念。",
-      "cloze": "The attack raised questions about project ______, or whether business activity could keep going despite the disruption.",
-      "answer": "continuity",
+      "expression": "reins",
+      "meaning_zh": "掌控权",
+      "example": "Gadi Eisenkot announced that he was ready to take the reins of a new Israeli government.",
+      "cloze": "Gadi Eisenkot announced that he was ready to take the ______ of a new Israeli government.",
+      "answer": "reins",
       "accepted": [],
-      "hint_zh": "连续运作，持续性",
-      "why_zh": "以能否接续运作判断中断的业务意义。",
+      "hint_zh": "掌控权",
+      "analysis_zh": "take the reins of 是源于驾驭马匹的惯用表达，reins 通常用复数，指接手组织或政府的领导权。此处 ready to 限定为准备接掌，后文信任投票尚未完成，因此不能写成已经就任。与 take office 相比，该表达突出掌控和领导责任。",
+      "why_zh": "宣布准备领导新政府，适用 take the reins of。",
       "imitation": {
-        "background_zh": "供应保障",
-        "sentence_en": "The backup supplier is there to protect production continuity.",
-        "translation_zh": "启用备用供应商，是为了保障生产能持续进行。"
+        "background_zh": "假设团队换届",
+        "sentence_en": "The deputy director is ready to take the reins of the programme.",
+        "translation_zh": "副总监已准备好接掌该计划。"
       },
       "context": {
-        "en": "The attack raised questions about project continuity, or whether business activity could keep going despite the disruption.",
-        "zh": "袭击引发了对项目能否持续运作的疑问，也就是在中断发生后是否还能继续开展业务。"
+        "en": "Gadi Eisenkot announced that he was ready to take the reins of a new Israeli government.",
+        "zh": "加迪·艾森科特宣布已准备好接掌以色列新政府。"
       }
     },
     {
-      "id": "2026-12-05-iarc-carcinogenic",
-      "date": "2026-12-05",
+      "id": "2026-12-07-israel-conditional",
+      "date": "2026-12-07",
       "type": "word",
-      "expression": "carcinogenic",
-      "meaning_zh": "有致癌性的",
-      "example": "The cancer agency described cannabis smoking as probably carcinogenic, classifying it as a possible cause of cancer rather than estimating an individual's risk.",
-      "analysis_zh": "carcinogenic 指具有引发癌症的能力。cause of cancer 给出直接线索，probably 是机构分类的一部分，不预测单个人得病的概率。toxic 泛指有害或有毒，不一定指致癌；也不能把这项评估套用到它未评估的用法。",
-      "cloze": "The cancer agency described cannabis smoking as probably ______, classifying it as a possible cause of cancer rather than estimating an individual's risk.",
-      "answer": "carcinogenic",
+      "expression": "conditional",
+      "meaning_zh": "取决于条件的",
+      "example": "The former general and his allies hold only 48 of 120 seats, so their ability to govern is conditional on winning further parliamentary backing.",
+      "cloze": "The former general and his allies hold only 48 of 120 seats, so their ability to govern is ______ on winning further parliamentary backing.",
+      "answer": "conditional",
+      "accepted": [
+        "dependent",
+        "contingent"
+      ],
+      "hint_zh": "取决于条件的",
+      "analysis_zh": "be conditional on 后接名词或动名词，表示某结果须满足前置条件。48席不足半数是可见的逻辑线索。dependent on 强调依赖关系，conditional on 更突出必须满足的要求；不能使用 conditional of。这里没有断言更多支持已经取得。",
+      "why_zh": "席位不足，必须获得额外支持才可能执政。",
+      "imitation": {
+        "background_zh": "假设设备采购审批",
+        "sentence_en": "The purchase is conditional on obtaining regulatory approval.",
+        "translation_zh": "采购须以获得监管批准为条件。"
+      },
+      "context": {
+        "en": "The former general and his allies hold only 48 of 120 seats, so their ability to govern is conditional on winning further parliamentary backing.",
+        "zh": "这位前将军及其盟友只拥有120席中的48席，因此执政能力取决于获得更多议会支持。"
+      }
+    },
+    {
+      "id": "2026-12-07-israel-tenure",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "tenure",
+      "meaning_zh": "任职期间",
+      "example": "He has a week to win a confidence vote that could end Netanyahu's long tenure as prime minister, although he has not identified his additional supporters.",
+      "cloze": "He has a week to win a confidence vote that could end Netanyahu's long ______ as prime minister, although he has not identified his additional supporters.",
+      "answer": "tenure",
+      "accepted": [
+        "term",
+        "spell",
+        "stint"
+      ],
+      "hint_zh": "任职期间",
+      "analysis_zh": "tenure as prime minister 表示担任某职务的整个期间，尤其适合长期任职的新闻背景。term 常指制度规定的一届任期，stint 或 spell 则可指一段工作经历。could end 说明这是投票可能带来的后果，不能提前认定政权已经交接。",
+      "why_zh": "long 与 as prime minister 指向任职时段。",
+      "imitation": {
+        "background_zh": "假设回顾职业发展",
+        "sentence_en": "During her tenure as operations director, she introduced a new planning system.",
+        "translation_zh": "她担任运营总监期间引入了一套新的计划系统。"
+      },
+      "context": {
+        "en": "He has a week to win a confidence vote that could end Netanyahu's long tenure as prime minister, although he has not identified his additional supporters.",
+        "zh": "他有一周时间赢得信任投票，该投票可能结束内塔尼亚胡长期担任总理的局面，不过他尚未说明新增支持者是谁。"
+      }
+    },
+    {
+      "id": "2026-12-07-gaza-corroboration",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "corroboration",
+      "meaning_zh": "佐证",
+      "example": "Israel said a military commander of Hamas had been killed in a strike, but the group offered no independent corroboration of that account.",
+      "cloze": "Israel said a military commander of Hamas had been killed in a strike, but the group offered no independent ______ of that account.",
+      "answer": "corroboration",
+      "accepted": [
+        "confirmation",
+        "verification",
+        "substantiation"
+      ],
+      "hint_zh": "佐证",
+      "analysis_zh": "corroboration of an account 指通过另一方陈述或其他证据支持某个说法。no independent 是判断证据状态的关键限定，confirmation 更泛指确认，corroboration 强调佐证来源。该句没有因为缺乏确认就认定以方说法虚假。",
+      "why_zh": "独立证据尚未出现，考查 corroboration of。",
+      "imitation": {
+        "background_zh": "假设调查质量投诉",
+        "sentence_en": "The auditor sought independent corroboration of the supplier's account.",
+        "translation_zh": "审核员寻求独立证据来佐证供应商的陈述。"
+      },
+      "context": {
+        "en": "Israel said a military commander of Hamas had been killed in a strike, but the group offered no independent corroboration of that account.",
+        "zh": "以色列称哈马斯一名军事指挥官在空袭中死亡，但该组织未提供对这一说法的独立佐证。"
+      }
+    },
+    {
+      "id": "2026-12-07-gaza-toll",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "toll",
+      "meaning_zh": "死亡人数",
+      "example": "Palestinian media put the death toll at four after the attack on a residential building.",
+      "cloze": "Palestinian media put the death ______ at four after the attack on a residential building.",
+      "answer": "toll",
+      "accepted": [
+        "count",
+        "total"
+      ],
+      "hint_zh": "死亡人数",
+      "analysis_zh": "put the death toll at a number 是报道伤亡数字的固定句型，put 在这里表示估计或认定数值，并非放置。death toll 专指死亡人数，casualty toll 还可能包含伤者。媒体是数字的归因来源，本句没有将其说成独立核验后的统计。",
+      "why_zh": "at four 提供人数线索，death toll 是固定新闻表达。",
+      "imitation": {
+        "background_zh": "假设阅读灾害新闻",
+        "sentence_en": "Local authorities put the death toll at two.",
+        "translation_zh": "当地有关部门称死亡人数为两人。"
+      },
+      "context": {
+        "en": "Palestinian media put the death toll at four after the attack on a residential building.",
+        "zh": "巴勒斯坦媒体称，住宅楼遭袭后死亡人数为四人。"
+      }
+    },
+    {
+      "id": "2026-12-07-gaza-warning",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "warning",
+      "meaning_zh": "警告；信号",
+      "example": "Netanyahu's remarks about holding Hamas's leaders to account were a warning of further action, rather than an announcement that all had been killed.",
+      "cloze": "Netanyahu's remarks about holding Hamas's leaders to account were a ______ of further action, rather than an announcement that all had been killed.",
+      "answer": "warning",
+      "accepted": [
+        "signal",
+        "indication",
+        "threat"
+      ],
+      "hint_zh": "警告；信号",
+      "analysis_zh": "a warning of further action 表示发出后续行动的警告，of 引出预期事件。signal 更中性，threat 强调对目标的不利后果。remarks about holding somebody to account 指追究责任的表态，不能据此推断尚未发生的行动或其具体结果。",
+      "why_zh": "讲话针对未来行动，适合 warning of。",
+      "imitation": {
+        "background_zh": "假设合同履约沟通",
+        "sentence_en": "The letter was a warning of further action if payments remained overdue.",
+        "translation_zh": "该函警告如果款项继续逾期，将采取进一步行动。"
+      },
+      "context": {
+        "en": "Netanyahu's remarks about holding Hamas's leaders to account were a warning of further action, rather than an announcement that all had been killed.",
+        "zh": "内塔尼亚胡关于追究哈马斯领导人责任的讲话是进一步行动的警告，并未宣布所有人已被杀死。"
+      }
+    },
+    {
+      "id": "2026-12-07-markets-clock",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "clock",
+      "meaning_zh": "昼夜不停",
+      "example": "American stock exchanges moved to a trading schedule that is almost round the clock, operating for 23 hours on five days each week.",
+      "cloze": "American stock exchanges moved to a trading schedule that is almost round the ______, operating for 23 hours on five days each week.",
+      "answer": "clock",
       "accepted": [],
-      "hint_zh": "有致癌性的",
-      "why_zh": "机构描述的是致癌危害的性质。",
+      "hint_zh": "昼夜不停",
+      "analysis_zh": "round the clock 是固定时间表达，表示昼夜不停地运作；美式还常写 around the clock。almost 与23小时的具体数字相互呼应，说明每天仍有一小时未开放。此处是表语短语，不需要连字符；作名词前定语时通常写 round-the-clock。",
+      "why_zh": "23小时对应 almost round the clock。",
       "imitation": {
-        "background_zh": "报告核对",
-        "sentence_en": "The label identifies a carcinogenic hazard without estimating the risk for a particular worker.",
-        "translation_zh": "标签标明存在致癌危害，但没有估计某位工人的具体风险。"
+        "background_zh": "假设工厂设备监控",
+        "sentence_en": "Technicians monitored the production line round the clock during the trial.",
+        "translation_zh": "试产期间技术人员全天候监控制造产线。"
       },
       "context": {
-        "en": "The cancer agency described cannabis smoking as probably carcinogenic, classifying it as a possible cause of cancer rather than estimating an individual's risk.",
-        "zh": "癌症研究机构把吸食大麻归为很可能致癌，评估的是这一行为是否可能导致癌症，而没有估计个人风险。"
+        "en": "American stock exchanges moved to a trading schedule that is almost round the clock, operating for 23 hours on five days each week.",
+        "zh": "美国证券交易所转向近乎全天候的交易安排，每周五天，每天交易23小时。"
       }
     },
     {
-      "id": "2026-12-05-iarc-limited",
-      "date": "2026-12-05",
+      "id": "2026-12-07-markets-frictions",
+      "date": "2026-12-07",
       "type": "word",
-      "expression": "limited",
-      "meaning_zh": "有限的，尚不足以完全确认的",
-      "example": "The working group described the human evidence as limited, meaning the available studies did not establish the association with full certainty.",
-      "analysis_zh": "limited 形容证据有限，表示有一些线索却不足以作十分确定的结论。without full certainty 将它和已经证实区分开。inconclusive 可表达未达定论，但不一定等同于机构术语；absent 则表示毫无证据，比原文更强。",
-      "cloze": "The working group described the human evidence as ______, meaning the available studies did not establish the association with full certainty.",
-      "answer": "limited",
+      "expression": "frictions",
+      "meaning_zh": "摩擦；阻碍",
+      "example": "The reform aims to remove trading frictions for investors in Asia who previously faced inconvenient market hours.",
+      "cloze": "The reform aims to remove trading ______ for investors in Asia who previously faced inconvenient market hours.",
+      "answer": "frictions",
       "accepted": [
-        "inconclusive"
+        "barriers",
+        "obstacles",
+        "constraints",
+        "impediments"
       ],
-      "hint_zh": "有限的，尚不足以完全确认的",
-      "why_zh": "辨别有限人体证据和完全没有证据。",
+      "hint_zh": "摩擦；阻碍",
+      "analysis_zh": "trading frictions 指降低交易便利性的成本或制度障碍，包括时差及交易时段限制。复数形式可以涵盖多种阻碍。barriers 更像明确门槛，frictions 也可描述轻微但持续的交易不便。aims to 表示改革目标，不能据此认定障碍已经消失。",
+      "why_zh": "不便的交易时段是 trading frictions 的具体表现。",
       "imitation": {
-        "background_zh": "验证报告",
-        "sentence_en": "Evidence from the pilot is limited because only one site took part.",
-        "translation_zh": "试点证据有限，因为只有一个场地参加了。"
+        "background_zh": "假设优化跨境订单",
+        "sentence_en": "A unified ordering system could reduce transaction frictions between partners.",
+        "translation_zh": "统一下单系统可以减少合作伙伴之间的交易摩擦。"
       },
       "context": {
-        "en": "The working group described the human evidence as limited, meaning the available studies did not establish the association with full certainty.",
-        "zh": "工作组说人体证据有限，现有研究还不能非常确定地证实这种关联。"
+        "en": "The reform aims to remove trading frictions for investors in Asia who previously faced inconvenient market hours.",
+        "zh": "改革旨在减少亚洲投资者的交易障碍，他们此前面对不便的市场交易时段。"
       }
     },
     {
-      "id": "2026-12-05-iarc-classification",
-      "date": "2026-12-05",
+      "id": "2026-12-07-markets-lost",
+      "date": "2026-12-07",
       "type": "word",
-      "expression": "classification",
-      "meaning_zh": "分类，类别判定",
-      "example": "A hazard classification describes what a substance or activity might cause; it is not a calculation of how likely the outcome is for one person.",
-      "analysis_zh": "classification 是按统一标准把对象归类。分号前后的对照，提示此处需要能区分定性归类与个人风险量化的名词。categorisation 也合适；calculation 强调量化计算，正是分号后明确说没有做的事。",
-      "cloze": "A hazard ______ describes what a substance or activity might cause; it is not a calculation of how likely the outcome is for one person.",
-      "answer": "classification",
+      "expression": "lost",
+      "meaning_zh": "流失的",
+      "example": "By opening the Monday session at 9pm on Sunday in New York, exchanges hope to win back business lost to alternative trading venues.",
+      "cloze": "By opening the Monday session at 9pm on Sunday in New York, exchanges hope to win back business ______ to alternative trading venues.",
+      "answer": "lost",
       "accepted": [
-        "categorisation"
+        "ceded"
       ],
-      "hint_zh": "分类，类别判定",
-      "why_zh": "用分号后的个人风险计算区分类别判断。",
+      "hint_zh": "流失的",
+      "analysis_zh": "business lost to competitors 是过去分词作后置定语，等于 business that was lost to competitors。to 引出夺走业务的竞争方，win back 表示重新获取此前失去的业务。ceded 强调让出份额，lost 更中性。hope to 表示商业目标，不能当成市场份额已经恢复。",
+      "why_zh": "win back 暗示此前流失，lost to 表明流向。",
       "imitation": {
-        "background_zh": "风险分级",
-        "sentence_en": "A risk classification determines which reviews the change needs.",
-        "translation_zh": "风险分级决定这项变更需要经过哪些评审。"
+        "background_zh": "假设市场拓展",
+        "sentence_en": "The distributor hopes to recover sales lost to cheaper competitors.",
+        "translation_zh": "经销商希望恢复被低价竞争对手夺走的销售额。"
       },
       "context": {
-        "en": "A hazard classification describes what a substance or activity might cause; it is not a calculation of how likely the outcome is for one person.",
-        "zh": "危害分类是判断一种物质或活动可能导致什么结果，不是计算某一个人出现该结果的概率。"
+        "en": "By opening the Monday session at 9pm on Sunday in New York, exchanges hope to win back business lost to alternative trading venues.",
+        "zh": "通过在纽约当地周日晚九点开启周一交易时段，交易所希望夺回流向其他交易场所的业务。"
       }
     },
     {
-      "id": "2026-12-05-bolton-retention",
-      "date": "2026-12-05",
+      "id": "2026-12-07-ukraine-unannounced",
+      "date": "2026-12-07",
       "type": "word",
-      "expression": "retention",
-      "meaning_zh": "保留，留存",
-      "example": "The case concerned the retention of national defence information, including keeping material after it should no longer have been held.",
-      "analysis_zh": "retention 来自 retain，表示持续保有资料或物品。including keeping material 明确是继续持有，而不是第一次取得或把材料传给别人。possession 只陈述持有状态，retention 更突出本来有机会归还却仍留存的时间因素。",
-      "cloze": "The case concerned the ______ of national defence information, including keeping material after it should no longer have been held.",
-      "answer": "retention",
+      "expression": "unannounced",
+      "meaning_zh": "事先未公布的",
+      "example": "Volodymyr Zelensky made an unannounced visit to Britain, arriving at a military airbase for talks with the defence secretary.",
+      "cloze": "Volodymyr Zelensky made an ______ visit to Britain, arriving at a military airbase for talks with the defence secretary.",
+      "answer": "unannounced",
+      "accepted": [
+        "unexpected",
+        "unscheduled"
+      ],
+      "hint_zh": "事先未公布的",
+      "analysis_zh": "an unannounced visit 指未事先向公众公布的访问，强调消息发布方式。unexpected 强调出乎预料，unscheduled 则暗示不在原先日程内。三个词都能表达报道中的突然访问，但不能推断双方没有提前协调。冠词 an 要求后接元音音素开头的形容词。",
+      "why_zh": "突然到访是 unannounced visit 的语境线索。",
+      "imitation": {
+        "background_zh": "假设工厂现场审查",
+        "sentence_en": "The quality inspector paid an unannounced visit to the warehouse.",
+        "translation_zh": "质量检查员在未事先通知的情况下到访仓库。"
+      },
+      "context": {
+        "en": "Volodymyr Zelensky made an unannounced visit to Britain, arriving at a military airbase for talks with the defence secretary.",
+        "zh": "泽连斯基突然访问英国，抵达军事空军基地与国防大臣会谈。"
+      }
+    },
+    {
+      "id": "2026-12-07-ukraine-manifestation",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "manifestation",
+      "meaning_zh": "具体体现",
+      "example": "The airbase is being used for pilot training, a practical manifestation of Britain's military support for Ukraine.",
+      "cloze": "The airbase is being used for pilot training, a practical ______ of Britain's military support for Ukraine.",
+      "answer": "manifestation",
+      "accepted": [
+        "demonstration",
+        "expression",
+        "illustration",
+        "example"
+      ],
+      "hint_zh": "具体体现",
+      "analysis_zh": "a manifestation of 表示某个抽象现象的具体表现，pilot training 是可见的实际活动，support 是抽象政策。demonstration 强调展示或证明，manifestation 强调通过实际行为表现出来。is being used 是进行时被动语态，说明基地目前承担这一用途。",
+      "why_zh": "实际培训活动体现抽象的军事支持。",
+      "imitation": {
+        "background_zh": "假设讨论供应商合作",
+        "sentence_en": "The shared testing facility is a practical manifestation of the partnership.",
+        "translation_zh": "共享检测设施是合作关系的具体体现。"
+      },
+      "context": {
+        "en": "The airbase is being used for pilot training, a practical manifestation of Britain's military support for Ukraine.",
+        "zh": "该空军基地正用于飞行员培训，这是英国对乌克兰军事支持的具体体现。"
+      }
+    },
+    {
+      "id": "2026-12-07-ukraine-forefront",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "forefront",
+      "meaning_zh": "最受关注的位置",
+      "example": "His planned meetings at Westminster and Downing Street are intended to keep Ukraine's concerns at the forefront of British political debate.",
+      "cloze": "His planned meetings at Westminster and Downing Street are intended to keep Ukraine's concerns at the ______ of British political debate.",
+      "answer": "forefront",
+      "accepted": [
+        "centre",
+        "center",
+        "heart"
+      ],
+      "hint_zh": "最受关注的位置",
+      "analysis_zh": "at the forefront of a debate 表示处于讨论的最前沿或最受关注的位置，forefront 常与 innovation、policy 等名词搭配。centre 或 heart 更突出核心位置。intended to 描述此行目标，依据是总统希望乌克兰继续受到倾听和支持，并不保证会谈产生新承诺。",
+      "why_zh": "keep ... at the forefront of 表示持续维持议题的关注度。",
+      "imitation": {
+        "background_zh": "假设项目风险管理",
+        "sentence_en": "The review kept supply continuity at the forefront of management discussions.",
+        "translation_zh": "评审使供应连续性始终处于管理层讨论的核心。"
+      },
+      "context": {
+        "en": "His planned meetings at Westminster and Downing Street are intended to keep Ukraine's concerns at the forefront of British political debate.",
+        "zh": "他计划在威斯敏斯特及唐宁街举行会谈，旨在使乌克兰的关切继续处于英国政治讨论的核心位置。"
+      }
+    },
+    {
+      "id": "2026-12-07-nvidia-unregistered",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "unregistered",
+      "meaning_zh": "未经登记的",
+      "example": "CBS reported that investigators were examining whether Alice Huang had acted as an unregistered foreign agent when lobbying for a foreign organisation.",
+      "cloze": "CBS reported that investigators were examining whether Alice Huang had acted as an ______ foreign agent when lobbying for a foreign organisation.",
+      "answer": "unregistered",
       "accepted": [],
-      "hint_zh": "保留，留存",
-      "why_zh": "持续持有是核心，区别信息获取和传递。",
+      "hint_zh": "未经登记的",
+      "analysis_zh": "unregistered foreign agent 指未履行适用登记义务的外国代理人，un 前缀表示缺少注册状态。whether 和 reported 共同限定为媒体报道的调查问题，尚未形成违法认定。registered 是相反状态，不符合调查未登记的核心线索；未经登记也不自动等于间谍罪成立。",
+      "why_zh": "调查重点是可能未履行登记义务。",
       "imitation": {
-        "background_zh": "文件管理",
-        "sentence_en": "Our retention policy tells teams when to archive or delete old records.",
-        "translation_zh": "文件留存政策规定了何时归档或删除旧记录。"
+        "background_zh": "假设经销资质审核",
+        "sentence_en": "The compliance team identified an unregistered intermediary in the sales channel.",
+        "translation_zh": "合规团队发现销售渠道中有一个未经登记的中介。"
       },
       "context": {
-        "en": "The case concerned the retention of national defence information, including keeping material after it should no longer have been held.",
-        "zh": "案件涉及保留国防信息，包括在不应继续持有时仍将材料留存。"
+        "en": "CBS reported that investigators were examining whether Alice Huang had acted as an unregistered foreign agent when lobbying for a foreign organisation.",
+        "zh": "哥伦比亚广播公司报道称，调查人员正在审查黄艾丽丝为外国组织开展游说时是否属于未经登记的外国代理人。"
       }
     },
     {
-      "id": "2026-12-05-bolton-imprisonment",
-      "date": "2026-12-05",
+      "id": "2026-12-07-nvidia-substantiate",
+      "date": "2026-12-07",
       "type": "word",
-      "expression": "imprisonment",
-      "meaning_zh": "监禁",
-      "example": "The court imposed six months of imprisonment, sentencing Bolton to time in prison.",
-      "analysis_zh": "imprisonment 指由法院判处失去人身自由并在监狱服刑。sentencing Bolton to time in prison 给出行为线索。incarceration 也可表达监禁；detention 更宽泛，可包括等待审理时被拘留，未必是正式判刑。",
-      "cloze": "The court imposed six months of ______, sentencing Bolton to time in prison.",
-      "answer": "imprisonment",
+      "expression": "substantiate",
+      "meaning_zh": "证实；提供依据",
+      "example": "The attorney-general said prosecutors had found nothing to substantiate a criminal accusation against Nvidia's chief executive.",
+      "cloze": "The attorney-general said prosecutors had found nothing to ______ a criminal accusation against Nvidia's chief executive.",
+      "answer": "substantiate",
       "accepted": [
-        "incarceration"
+        "support",
+        "corroborate",
+        "establish",
+        "justify"
       ],
-      "hint_zh": "监禁",
-      "why_zh": "按量刑措辞判断是正式的监禁。",
+      "hint_zh": "证实；提供依据",
+      "analysis_zh": "substantiate an accusation 指用事实或证据支持指控，常用于法律及调查报告。nothing to 后接不定式原形，强调目前没有发现支持指控的材料。support 较广泛，substantiate 强调提供实质依据；没有发现证据不等于证明任何潜在违法行为绝无可能。",
+      "why_zh": "nothing to 与刑事指控形成证据不足的逻辑。",
       "imitation": {
-        "background_zh": "法律阅读",
-        "sentence_en": "The statute sets a maximum period of imprisonment for the offence.",
-        "translation_zh": "该法律规定了这项罪行的最高监禁期限。"
+        "background_zh": "假设处理审计争议",
+        "sentence_en": "The reviewer requested documents to substantiate the cost claim.",
+        "translation_zh": "审核人员要求提供文件来证实成本申报。"
       },
       "context": {
-        "en": "The court imposed six months of imprisonment, sentencing Bolton to time in prison.",
-        "zh": "法院判处博尔顿六个月监禁。"
+        "en": "The attorney-general said prosecutors had found nothing to substantiate a criminal accusation against Nvidia's chief executive.",
+        "zh": "美国司法部长称，检方没有找到能够证实针对英伟达首席执行官刑事指控的材料。"
       }
     },
     {
-      "id": "2026-12-05-bolton-probation",
-      "date": "2026-12-05",
+      "id": "2026-12-07-nvidia-preclude",
+      "date": "2026-12-07",
       "type": "word",
-      "expression": "probation",
-      "meaning_zh": "缓刑考验或社区监管",
-      "example": "Bolton's lawyer had asked the judge for probation, a court-supervised period in the community rather than time inside a prison.",
-      "analysis_zh": "probation 在量刑中表示在社区接受法院监督，和监狱服刑不同。court-supervised period 与 rather than time inside a prison 给出定义。parole 往往是入狱服刑后获准有条件提前释放，不能替换这里的审判阶段请求。",
-      "cloze": "Bolton's lawyer had asked the judge for ______, a court-supervised period in the community rather than time inside a prison.",
-      "answer": "probation",
+      "expression": "preclude",
+      "meaning_zh": "排除",
+      "example": "That statement does not preclude the possibility of separate export-control breaches, which remain under investigation.",
+      "cloze": "That statement does not ______ the possibility of separate export-control breaches, which remain under investigation.",
+      "answer": "preclude",
+      "accepted": [
+        "exclude",
+        "eliminate",
+        "negate"
+      ],
+      "hint_zh": "排除",
+      "analysis_zh": "preclude the possibility of 表示排除某种可能性，preclude 也可接动名词表示阻止某事发生。does not 后用动词原形，后面的 remain under investigation 是不能排除的明确线索。exclude 更常用于排除范围，preclude 在正式论证中强调某结果未被逻辑排除。",
+      "why_zh": "调查继续，故现有表态不能排除其他违规可能。",
+      "imitation": {
+        "background_zh": "假设分析产品稳定性异常",
+        "sentence_en": "A passing initial test does not preclude the possibility of long-term degradation.",
+        "translation_zh": "初始测试合格并不能排除长期降解的可能性。"
+      },
+      "context": {
+        "en": "That statement does not preclude the possibility of separate export-control breaches, which remain under investigation.",
+        "zh": "该表态并未排除另有出口管制违规行为的可能性，相关事项仍在调查。"
+      }
+    },
+    {
+      "id": "2026-12-07-gambia-cap",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "cap",
+      "meaning_zh": "上限",
+      "example": "Adama Barrow won a third presidential term in the Gambia, where there is no constitutional cap on how many terms a president may serve.",
+      "cloze": "Adama Barrow won a third presidential term in the Gambia, where there is no constitutional ______ on how many terms a president may serve.",
+      "answer": "cap",
+      "accepted": [
+        "limit",
+        "restriction",
+        "ceiling"
+      ],
+      "hint_zh": "上限",
+      "analysis_zh": "a cap on a number 表示对数量设置最高限额，常见于预算、任期及价格政策。on 后接被限制的事项，此处是 how many 引导的名词性从句。limit 更通用，ceiling 强调最高界线。no 明确说明现行制度没有此上限。",
+      "why_zh": "how many terms 指向数量上限，搭配 cap on。",
+      "imitation": {
+        "background_zh": "假设制定项目预算",
+        "sentence_en": "The board imposed a cap on discretionary spending.",
+        "translation_zh": "董事会为可自由支配的支出设置了上限。"
+      },
+      "context": {
+        "en": "Adama Barrow won a third presidential term in the Gambia, where there is no constitutional cap on how many terms a president may serve.",
+        "zh": "阿达马·巴罗赢得冈比亚总统第三个任期，该国宪法未限制总统可以担任多少届。"
+      }
+    },
+    {
+      "id": "2026-12-07-gambia-rule",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "rule",
+      "meaning_zh": "统治时期",
+      "example": "He first won power in 2016, bringing to an end the 22-year rule of Yahya Jammeh.",
+      "cloze": "He first won power in 2016, bringing to an end the 22-year ______ of Yahya Jammeh.",
+      "answer": "rule",
+      "accepted": [
+        "reign",
+        "regime"
+      ],
+      "hint_zh": "统治时期",
+      "analysis_zh": "the rule of a leader 表示其掌权统治期间，22-year 是复合形容词，year 使用单数。reign 原多用于君主，也可比喻长期统治；regime 侧重政权或统治体制。bring to an end 是使某段时期终结的固定结构，注意介词 to。",
+      "why_zh": "22-year 和人物姓名共同限定此前统治时期。",
+      "imitation": {
+        "background_zh": "假设阅读历史材料",
+        "sentence_en": "The election brought an end to decades of military rule.",
+        "translation_zh": "这场选举结束了数十年的军事统治。"
+      },
+      "context": {
+        "en": "He first won power in 2016, bringing to an end the 22-year rule of Yahya Jammeh.",
+        "zh": "他于2016年首次赢得选举，结束了叶海亚·贾梅长达22年的统治。"
+      }
+    },
+    {
+      "id": "2026-12-07-gambia-nothing",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "nothing",
+      "meaning_zh": "未取得成果",
+      "example": "Although Barrow had campaigned for presidential term limits, his two attempts to get them through parliament came to nothing.",
+      "cloze": "Although Barrow had campaigned for presidential term limits, his two attempts to get them through parliament came to ______.",
+      "answer": "nothing",
+      "accepted": [
+        "naught",
+        "nought"
+      ],
+      "hint_zh": "未取得成果",
+      "analysis_zh": "come to nothing 表示计划或努力最终未产生预期成果，是完整惯用结构。naught 或 nought 可作较少见的书面替换。Although 引出承诺，后半句交代两次尝试失败的反差。不能用 nowhere 直接替换，因为 come to nowhere 不属于这一固定表达。",
+      "why_zh": "前有改革承诺，后有两次未成功，考查 come to nothing。",
+      "imitation": {
+        "background_zh": "假设跨部门方案评审",
+        "sentence_en": "The initial negotiations came to nothing because neither side could agree on payment terms.",
+        "translation_zh": "由于双方无法就付款条件达成一致，最初的谈判未取得成果。"
+      },
+      "context": {
+        "en": "Although Barrow had campaigned for presidential term limits, his two attempts to get them through parliament came to nothing.",
+        "zh": "尽管巴罗曾竞选承诺推动总统任期限制，但两次推动议会通过的尝试均告失败。"
+      }
+    },
+    {
+      "id": "2026-12-07-tiger-bait",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "bait",
+      "meaning_zh": "诱饵",
+      "example": "Forest officials in Tamil Nadu used goats and blood as bait in an effort to draw an escaped tiger back towards a zoo.",
+      "cloze": "Forest officials in Tamil Nadu used goats and blood as ______ in an effort to draw an escaped tiger back towards a zoo.",
+      "answer": "bait",
+      "accepted": [
+        "lures",
+        "attractants"
+      ],
+      "hint_zh": "诱饵",
+      "analysis_zh": "use something as bait 指用某物作诱饵以吸引目标，bait 在此通常为不可数名词，也可比喻吸引人的条件。lures 或 attractants 是复数可数替代。in an effort to 表明这是搜寻措施的目的，不能据此认定老虎已经被诱回。",
+      "why_zh": "draw ... back 与诱捕措施明确对应 bait。",
+      "imitation": {
+        "background_zh": "假设观察钓鱼活动",
+        "sentence_en": "The anglers used worms as bait.",
+        "translation_zh": "钓鱼者使用蚯蚓作为鱼饵。"
+      },
+      "context": {
+        "en": "Forest officials in Tamil Nadu used goats and blood as bait in an effort to draw an escaped tiger back towards a zoo.",
+        "zh": "泰米尔纳德邦林业人员使用山羊和血液作为诱饵，试图将逃脱的老虎引回动物园附近。"
+      }
+    },
+    {
+      "id": "2026-12-07-tiger-enclosure",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "enclosure",
+      "meaning_zh": "围栏；圈养空间",
+      "example": "Military personnel and drones joined the search for T37, which had broken out of its enclosure on Saturday.",
+      "cloze": "Military personnel and drones joined the search for T37, which had broken out of its ______ on Saturday.",
+      "answer": "enclosure",
+      "accepted": [
+        "cage",
+        "pen"
+      ],
+      "hint_zh": "围栏；圈养空间",
+      "analysis_zh": "break out of an enclosure 表示从限制活动的围栏或圈养空间逃脱，enclosure 指有边界的封闭区域，不限定材质。cage 更具体指笼子，pen 多指牲畜围栏。had broken out 用过去完成时说明逃脱发生于搜寻之前。",
+      "why_zh": "broken out of 和动物园背景限定圈养空间。",
+      "imitation": {
+        "background_zh": "假设参观野生动物园",
+        "sentence_en": "Visitors watched the animals from outside the enclosure.",
+        "translation_zh": "游客在围栏外观察动物。"
+      },
+      "context": {
+        "en": "Military personnel and drones joined the search for T37, which had broken out of its enclosure on Saturday.",
+        "zh": "军方人员和无人机参与搜寻T37，这只老虎于周六逃出了圈养空间。"
+      }
+    },
+    {
+      "id": "2026-12-07-tiger-captivity",
+      "date": "2026-12-07",
+      "type": "word",
+      "expression": "captivity",
+      "meaning_zh": "圈养状态",
+      "example": "The tiger had been taken into captivity in September following reports that it had killed two people in the state.",
+      "cloze": "The tiger had been taken into ______ in September following reports that it had killed two people in the state.",
+      "answer": "captivity",
       "accepted": [],
-      "hint_zh": "缓刑考验或社区监管",
-      "why_zh": "社区监督与入狱的区别说明律师请求的内容。",
+      "hint_zh": "圈养状态",
+      "analysis_zh": "take an animal into captivity 表示使野生动物进入受人类控制的圈养状态，captivity 是不可数名词，常搭配 in captivity。custody 多用于人员或法律监管，不如 captivity 适合野生动物。following reports that 保留致死事件的消息归因，避免写成亲自核实的事实。",
+      "why_zh": "野生动物被送入动物园，适合 into captivity。",
       "imitation": {
-        "background_zh": "法律阅读",
-        "sentence_en": "The judge considered probation but decided that a prison term was necessary.",
-        "translation_zh": "法官考虑过社区监管，但最终认为有必要判处监禁。"
+        "background_zh": "假设阅读动物保护报道",
+        "sentence_en": "The injured bird was kept in captivity until it recovered.",
+        "translation_zh": "受伤的鸟被暂时圈养直至康复。"
       },
       "context": {
-        "en": "Bolton's lawyer had asked the judge for probation, a court-supervised period in the community rather than time inside a prison.",
-        "zh": "博尔顿的律师原希望法院让他接受社区监管，而非进入监狱服刑。"
-      }
-    },
-    {
-      "id": "2026-12-05-ai-framework",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "framework",
-      "meaning_zh": "框架，总体原则体系",
-      "example": "The foundation published a framework for responsible AI development, using a set of broad principles rather than a detailed operating manual.",
-      "analysis_zh": "framework 指把相关原则组织成总体结构，可指导日后的规则和行动。broad principles 与 detailed operating manual 对比了总体结构和具体操作手册。procedure 往往要求按步骤执行，精细程度与此处强调的层级不同。",
-      "cloze": "The foundation published a ______ for responsible AI development, using a set of broad principles rather than a detailed operating manual.",
-      "answer": "framework",
-      "accepted": [],
-      "hint_zh": "框架，总体原则体系",
-      "why_zh": "整体原则而非操作步骤限定了名词的层级。",
-      "imitation": {
-        "background_zh": "流程建设",
-        "sentence_en": "The framework sets the review stages, and each team writes its own checklist.",
-        "translation_zh": "框架规定评审阶段，各团队再编写各自的检查表。"
-      },
-      "context": {
-        "en": "The foundation published a framework for responsible AI development, using a set of broad principles rather than a detailed operating manual.",
-        "zh": "基金会发布了负责任开发AI的总体框架，用的是原则，不是详细操作手册。"
-      }
-    },
-    {
-      "id": "2026-12-05-ai-accountability",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "accountability",
-      "meaning_zh": "问责，责任可追溯",
-      "example": "The document stresses human accountability, meaning identifiable people should answer for how systems are designed and used.",
-      "analysis_zh": "accountability 强调有人必须对决定或结果作交代。answer for 是最直接的搭配线索。responsibility 可指道德责任或分配的职责，accountability 则进一步说明能追问到谁；ownership 更侧重主导和负责推进。",
-      "cloze": "The document stresses human ______, meaning identifiable people should answer for how systems are designed and used.",
-      "answer": "accountability",
-      "accepted": [
-        "responsibility"
-      ],
-      "hint_zh": "问责，责任可追溯",
-      "why_zh": "由能追问到具体的人定位问责这一含义。",
-      "imitation": {
-        "background_zh": "责任划分",
-        "sentence_en": "The project charter clarifies accountability when a decision crosses team boundaries.",
-        "translation_zh": "项目章程明确了跨团队决策的问责归属。"
-      },
-      "context": {
-        "en": "The document stresses human accountability, meaning identifiable people should answer for how systems are designed and used.",
-        "zh": "文件强调由人承担问责，也就是要能追问到谁对系统设计和使用负责。"
-      }
-    },
-    {
-      "id": "2026-12-05-ai-voluntary",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "voluntary",
-      "meaning_zh": "自愿遵守的",
-      "example": "The principles are voluntary: organisations may follow them, but the document does not impose a legal duty to do so.",
-      "analysis_zh": "voluntary 表明在没有强制要求的情况下自行选择。may follow 与 does not impose a legal duty 把它同法定义务区分开。optional 同样可以说明可选择；informal 只说明形式较随意，并不能说明是否强制。",
-      "cloze": "The principles are ______: organisations may follow them, but the document does not impose a legal duty to do so.",
-      "answer": "voluntary",
-      "accepted": [
-        "optional"
-      ],
-      "hint_zh": "自愿遵守的",
-      "why_zh": "可采用而无法定义务，提示自愿性。",
-      "imitation": {
-        "background_zh": "供应商培训",
-        "sentence_en": "The first session is voluntary, but the compliance assessment is mandatory.",
-        "translation_zh": "第一场培训可自愿参加，合规测评则是必做的。"
-      },
-      "context": {
-        "en": "The principles are voluntary: organisations may follow them, but the document does not impose a legal duty to do so.",
-        "zh": "这些原则由各组织自愿采用，文件没有规定遵守它们的法律义务。"
-      }
-    },
-    {
-      "id": "2026-12-05-cuba-violation",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "violation",
-      "meaning_zh": "违反，侵犯",
-      "example": "Cuban officials described the episode as a violation of their airspace, arguing that it breached their aviation rules.",
-      "analysis_zh": "violation 指违反规定或侵害受保护的范围，后面的 breached their aviation rules 点明政府为何提出抗议。breach 同样能指规则被打破；incident 只说明发生了一件事，没有本句需要的对违规性质的表述。",
-      "cloze": "Cuban officials described the episode as a ______ of their airspace, arguing that it breached their aviation rules.",
-      "answer": "violation",
-      "accepted": [
-        "breach"
-      ],
-      "hint_zh": "违反，侵犯",
-      "why_zh": "从政府的违规主张辨认名词。",
-      "imitation": {
-        "background_zh": "合同审核",
-        "sentence_en": "Shipping before the release approval would be a violation of the agreed procedure.",
-        "translation_zh": "未经放行批准就发货，将违反双方约定的流程。"
-      },
-      "context": {
-        "en": "Cuban officials described the episode as a violation of their airspace, arguing that it breached their aviation rules.",
-        "zh": "古巴官员将此事形容为对其领空的侵犯，认为它违反了航空规定。"
-      }
-    },
-    {
-      "id": "2026-12-05-cuba-leaflets",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "leaflets",
-      "meaning_zh": "传单",
-      "example": "The material dropped over Havana was described as political leaflets, small printed sheets intended for people to read.",
-      "analysis_zh": "leaflets 指用来分发的印刷小页，small printed sheets 给出可直接看出的物品形态。flyers 或 pamphlets 也可以表达散发的小型印刷材料；posters 通常指张贴展示的大幅海报，不能只凭是纸质宣传材料就选。",
-      "cloze": "The material dropped over Havana was described as political ______, small printed sheets intended for people to read.",
-      "answer": "leaflets",
-      "accepted": [
-        "flyers",
-        "pamphlets"
-      ],
-      "hint_zh": "传单",
-      "why_zh": "从纸张形态和用途辨认这种材料。",
-      "imitation": {
-        "background_zh": "社区活动",
-        "sentence_en": "Volunteers handed out leaflets with the meeting date and venue.",
-        "translation_zh": "志愿者发放了写有开会日期和地点的传单。"
-      },
-      "context": {
-        "en": "The material dropped over Havana was described as political leaflets, small printed sheets intended for people to read.",
-        "zh": "据报道，在哈瓦那上空散发的是政治传单，也就是供人们阅读的小张印刷品。"
-      }
-    },
-    {
-      "id": "2026-12-05-cuba-disputed",
-      "date": "2026-12-05",
-      "type": "word",
-      "expression": "disputed",
-      "meaning_zh": "反驳，否认某种说法",
-      "example": "A US official disputed that the government had participated, saying it had no role in the episode.",
-      "analysis_zh": "dispute a claim 或 dispute that 接受质疑的是一项说法，不是在陈述经核实的事实。no role 说明这位官员明确反对有关参与的说法。rejected 也合适且态度较明确；questioned 可能只表示怀疑，没有那么强。",
-      "cloze": "A US official ______ that the government had participated, saying it had no role in the episode.",
-      "answer": "disputed",
-      "accepted": [
-        "rejected"
-      ],
-      "hint_zh": "反驳，否认某种说法",
-      "why_zh": "由明确否认有角色判断说话者的态度。",
-      "imitation": {
-        "background_zh": "交付异议",
-        "sentence_en": "The buyer disputed that it had approved the revised delivery date.",
-        "translation_zh": "买方否认已批准过修改后的交付日。"
-      },
-      "context": {
-        "en": "A US official disputed that the government had participated, saying it had no role in the episode.",
-        "zh": "一名美国官员否认政府参与，表示美方政府在这一事件中没有扮演任何角色。"
+        "en": "The tiger had been taken into captivity in September following reports that it had killed two people in the state.",
+        "zh": "据报道该老虎曾在该邦造成两人死亡，随后于九月被圈养。"
       }
     }
   ],
   "passages": [
     {
-      "id": "2026-12-05-nvidia",
-      "date": "2026-12-05",
-      "title": "A chipmaker files a notice instead of its report",
-      "body": "Nvidia said {{2026-12-05-nvidia-deficiencies}} in its internal controls made it harder to prevent or detect significant reporting errors in time. The company requested more time for its quarterly filing and said it {{2026-12-05-nvidia-intended}} to submit the report within the extension, without promising it was already ready. Nvidia said earlier conclusions about controls should no longer be considered {{2026-12-05-nvidia-reliable}}, meaning investors should not use those assessments as proof that controls were effective."
+      "id": "2026-12-07-israel",
+      "date": "2026-12-07",
+      "title": "Eisenkot approaches a crucial parliamentary vote",
+      "body": "Gadi Eisenkot announced that he was ready to take the {{2026-12-07-israel-reins}} of a new Israeli government. The former general and his allies hold only 48 of 120 seats, so their ability to govern is {{2026-12-07-israel-conditional}} on winning further parliamentary backing. He has a week to win a confidence vote that could end Netanyahu's long {{2026-12-07-israel-tenure}} as prime minister, although he has not identified his additional supporters."
     },
     {
-      "id": "2026-12-05-hormuz",
-      "date": "2026-12-05",
-      "title": "An aircrew member is safe",
-      "body": "US officials said a military aircraft went down near the Strait of Hormuz and its pilot was {{2026-12-05-hormuz-rescued}}, meaning the person was brought to safety. The military said the cause remained {{2026-12-05-hormuz-undetermined}}, with investigators still trying to determine what brought the aircraft down. The incident prompted competing accounts, but {{2026-12-05-hormuz-attribution}} of responsibility would require evidence linking it to a specific actor."
+      "id": "2026-12-07-gaza",
+      "date": "2026-12-07",
+      "title": "Israel reports a strike in Gaza City",
+      "body": "Israel said a military commander of Hamas had been killed in a strike, but the group offered no independent {{2026-12-07-gaza-corroboration}} of that account. Palestinian media put the death {{2026-12-07-gaza-toll}} at four after the attack on a residential building. Netanyahu's remarks about holding Hamas's leaders to account were a {{2026-12-07-gaza-warning}} of further action, rather than an announcement that all had been killed."
     },
     {
-      "id": "2026-12-05-mine",
-      "date": "2026-12-05",
-      "title": "A copper and gold project faces disruption",
-      "body": "Local officials said attackers took {{2026-12-05-mine-hostages}} at the mining project, holding people against their will. The site was being {{2026-12-05-mine-developed}} as a copper and gold mine, with construction planned before extraction could begin. The attack raised questions about project {{2026-12-05-mine-continuity}}, or whether business activity could keep going despite the disruption."
+      "id": "2026-12-07-markets",
+      "date": "2026-12-07",
+      "title": "US exchanges extend the trading day",
+      "body": "American stock exchanges moved to a trading schedule that is almost round the {{2026-12-07-markets-clock}}, operating for 23 hours on five days each week. The reform aims to remove trading {{2026-12-07-markets-frictions}} for investors in Asia who previously faced inconvenient market hours. By opening the Monday session at 9pm on Sunday in New York, exchanges hope to win back business {{2026-12-07-markets-lost}} to alternative trading venues."
     },
     {
-      "id": "2026-12-05-iarc",
-      "date": "2026-12-05",
-      "title": "What a cancer agency’s category means",
-      "body": "The cancer agency described cannabis smoking as probably {{2026-12-05-iarc-carcinogenic}}, classifying it as a possible cause of cancer rather than estimating an individual's risk. The working group described the human evidence as {{2026-12-05-iarc-limited}}, meaning the available studies did not establish the association with full certainty. A hazard {{2026-12-05-iarc-classification}} describes what a substance or activity might cause; it is not a calculation of how likely the outcome is for one person."
+      "id": "2026-12-07-ukraine",
+      "date": "2026-12-07",
+      "title": "Zelensky travels to Britain for talks",
+      "body": "Volodymyr Zelensky made an {{2026-12-07-ukraine-unannounced}} visit to Britain, arriving at a military airbase for talks with the defence secretary. The airbase is being used for pilot training, a practical {{2026-12-07-ukraine-manifestation}} of Britain's military support for Ukraine. His planned meetings at Westminster and Downing Street are intended to keep Ukraine's concerns at the {{2026-12-07-ukraine-forefront}} of British political debate."
     },
     {
-      "id": "2026-12-05-bolton",
-      "date": "2026-12-05",
-      "title": "A former adviser receives a prison term",
-      "body": "The case concerned the {{2026-12-05-bolton-retention}} of national defence information, including keeping material after it should no longer have been held. The court imposed six months of {{2026-12-05-bolton-imprisonment}}, sentencing Bolton to time in prison. Bolton's lawyer had asked the judge for {{2026-12-05-bolton-probation}}, a court-supervised period in the community rather than time inside a prison."
+      "id": "2026-12-07-nvidia",
+      "date": "2026-12-07",
+      "title": "US authorities examine foreign lobbying allegations",
+      "body": "CBS reported that investigators were examining whether Alice Huang had acted as an {{2026-12-07-nvidia-unregistered}} foreign agent when lobbying for a foreign organisation. The attorney-general said prosecutors had found nothing to {{2026-12-07-nvidia-substantiate}} a criminal accusation against Nvidia's chief executive. That statement does not {{2026-12-07-nvidia-preclude}} the possibility of separate export-control breaches, which remain under investigation."
     },
     {
-      "id": "2026-12-05-ai",
-      "date": "2026-12-05",
-      "title": "The Dumfries House principles",
-      "body": "The foundation published a {{2026-12-05-ai-framework}} for responsible AI development, using a set of broad principles rather than a detailed operating manual. The document stresses human {{2026-12-05-ai-accountability}}, meaning identifiable people should answer for how systems are designed and used. The principles are {{2026-12-05-ai-voluntary}}: organisations may follow them, but the document does not impose a legal duty to do so."
+      "id": "2026-12-07-gambia",
+      "date": "2026-12-07",
+      "title": "Barrow wins another presidential election",
+      "body": "Adama Barrow won a third presidential term in the Gambia, where there is no constitutional {{2026-12-07-gambia-cap}} on how many terms a president may serve. He first won power in 2016, bringing to an end the 22-year {{2026-12-07-gambia-rule}} of Yahya Jammeh. Although Barrow had campaigned for presidential term limits, his two attempts to get them through parliament came to {{2026-12-07-gambia-nothing}}."
     },
     {
-      "id": "2026-12-05-cuba",
-      "date": "2026-12-05",
-      "title": "Havana objects to an aircraft incident",
-      "body": "Cuban officials described the episode as a {{2026-12-05-cuba-violation}} of their airspace, arguing that it breached their aviation rules. The material dropped over Havana was described as political {{2026-12-05-cuba-leaflets}}, small printed sheets intended for people to read. A US official {{2026-12-05-cuba-disputed}} that the government had participated, saying it had no role in the episode."
+      "id": "2026-12-07-tiger",
+      "date": "2026-12-07",
+      "title": "Search continues for a tiger in Tamil Nadu",
+      "body": "Forest officials in Tamil Nadu used goats and blood as {{2026-12-07-tiger-bait}} in an effort to draw an escaped tiger back towards a zoo. Military personnel and drones joined the search for T37, which had broken out of its {{2026-12-07-tiger-enclosure}} on Saturday. The tiger had been taken into {{2026-12-07-tiger-captivity}} in September following reports that it had killed two people in the state."
     }
   ]
 }
