@@ -13026,6 +13026,1121 @@
         "en": "The vehicle was one of three built for the 1992 film Batman Returns, and its lack of road legality may have deterred potential buyers.",
         "zh": "该车是为1992年电影《蝙蝠侠归来》打造的三辆车之一，无法合法上路可能使潜在买家却步。"
       }
+    },
+    {
+      "id": "2026-11-10-fbi-parallel",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "parallel",
+      "meaning_zh": "并行的",
+      "example": "Trump described federal investigators looking into the reports in a parallel inquiry, alongside Nvidia's internal review.",
+      "analysis_zh": "alongside 表示两条调查线同时存在，不暗示二者属于同一程序。parallel 强调两个程序并行，也容许各有主体和取证方法。joint 则通常指联合工作，不能从这条新闻推断出来。",
+      "cloze": "Trump described federal investigators looking into the reports in a ______ inquiry, alongside Nvidia's internal review.",
+      "answer": "parallel",
+      "accepted": [
+        "simultaneous",
+        "concurrent"
+      ],
+      "hint_zh": "alongside 表示两条调查线同时存在，不暗示二者属于同一程序。",
+      "why_zh": "alongside 表示两条调查线同时存在，不暗示二者属于同一程序。",
+      "imitation": {
+        "background_zh": "工厂和供应商同步比对",
+        "sentence_en": "We ran a parallel inquiry at the warehouse and the plant.",
+        "translation_zh": "我们在仓库和工厂并行开展调查。"
+      },
+      "context": {
+        "en": "Trump described federal investigators looking into the reports in a parallel inquiry, alongside Nvidia's internal review.",
+        "zh": "特朗普称联邦调查人员正在并行调查这些报道，英伟达也在做内部审查。"
+      }
+    },
+    {
+      "id": "2026-11-10-fbi-awareness",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "awareness",
+      "meaning_zh": "知悉；了解",
+      "example": "According to Trump, Huang denied any awareness of a connection between the woman named in the reports and China.",
+      "analysis_zh": "denied any 后接名词，with knowledge of 的含义相当；否认知道不等于证明不存在。awareness of 搭配所知内容；若要说并不知晓，可写 deny awareness of，而不是 deny that any connection existed。",
+      "cloze": "According to Trump, Huang denied any ______ of a connection between the woman named in the reports and China.",
+      "answer": "awareness",
+      "accepted": [
+        "knowledge"
+      ],
+      "hint_zh": "denied any 后接名词，with knowledge of 的含义相当；否认知道不等于证明不存在。",
+      "why_zh": "denied any 后接名词，with knowledge of 的含义相当；否认知道不等于证明不存在。",
+      "imitation": {
+        "background_zh": "合规访谈",
+        "sentence_en": "The manager denied any awareness of the unauthorised changes.",
+        "translation_zh": "经理否认知悉未经授权的改动。"
+      },
+      "context": {
+        "en": "According to Trump, Huang denied any awareness of a connection between the woman named in the reports and China.",
+        "zh": "据特朗普说，黄仁勋否认自己知道被报道点名的女子与中国之间存在联系。"
+      }
+    },
+    {
+      "id": "2026-11-10-fbi-denial",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "denial",
+      "meaning_zh": "否认",
+      "example": "That denial was conveyed by the president, rather than presented as an investigative finding.",
+      "analysis_zh": "that 回指上一句的立场，rather than 区分当事人否认与调查方认定。常见搭配是 issue a denial 或 a denial of the claim；否认的来源和独立调查结论应分清，statement 则不预设否认立场。",
+      "cloze": "That ______ was conveyed by the president, rather than presented as an investigative finding.",
+      "answer": "denial",
+      "accepted": [],
+      "hint_zh": "that 回指上一句的立场，rather than 区分当事人否认与调查方认定。",
+      "why_zh": "that 回指上一句的立场，rather than 区分当事人否认与调查方认定。",
+      "imitation": {
+        "background_zh": "处理质量争议",
+        "sentence_en": "The supplier issued a denial before the audit findings were released.",
+        "translation_zh": "供应商在审计结果发布前作出否认。"
+      },
+      "context": {
+        "en": "That denial was conveyed by the president, rather than presented as an investigative finding.",
+        "zh": "这一否认由总统转述，并非作为调查结论发布。"
+      }
+    },
+    {
+      "id": "2026-11-10-iran-effectively",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "effectively",
+      "meaning_zh": "事实上；实质上",
+      "example": "Trump described the conflict as effectively over, meaning he regarded it as finished in practice even without a formal conclusion.",
+      "analysis_zh": "finished in practice 解释副词，限定的是实际状态，不是正式宣告或法律地位。effectively over 中的副词不是‘有效率地’，这里相当于 for practical purposes，允许仍未完成正式手续。",
+      "cloze": "Trump described the conflict as ______ over, meaning he regarded it as finished in practice even without a formal conclusion.",
+      "answer": "effectively",
+      "accepted": [
+        "practically",
+        "essentially",
+        "virtually"
+      ],
+      "hint_zh": "finished in practice 解释副词，限定的是实际状态，不是正式宣告或法律地位。",
+      "why_zh": "finished in practice 解释副词，限定的是实际状态，不是正式宣告或法律地位。",
+      "imitation": {
+        "background_zh": "项目结项交接",
+        "sentence_en": "The rollout was effectively complete before the paperwork was signed.",
+        "translation_zh": "签字手续办完前，推广实际上已经完成。"
+      },
+      "context": {
+        "en": "Trump described the conflict as effectively over, meaning he regarded it as finished in practice even without a formal conclusion.",
+        "zh": "特朗普称冲突实际上已经结束，意思是即使没有正式结论，他也认为战事在实际上已经结束。"
+      }
+    },
+    {
+      "id": "2026-11-10-iran-momentum",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "momentum",
+      "meaning_zh": "势头；动力",
+      "example": "After meeting Qatar's prime minister he said negotiations had gained momentum, what he presented as a growing push towards a deal.",
+      "analysis_zh": "gained momentum 强调进展的推动力持续增长；它不表示协议已签署。gain momentum 指进展获得推动力，与达到某个既定结果不同；lose momentum 则表示推进变慢或动力减弱。",
+      "cloze": "After meeting Qatar's prime minister he said negotiations had gained ______, what he presented as a growing push towards a deal.",
+      "answer": "momentum",
+      "accepted": [
+        "traction",
+        "pace",
+        "speed"
+      ],
+      "hint_zh": "gained momentum 强调进展的推动力持续增长；它不表示协议已签署。",
+      "why_zh": "gained momentum 强调进展的推动力持续增长；它不表示协议已签署。",
+      "imitation": {
+        "background_zh": "跨部门改善项目",
+        "sentence_en": "The project gained momentum after the first trial succeeded.",
+        "translation_zh": "第一次试产成功后，项目的推进势头增强。"
+      },
+      "context": {
+        "en": "After meeting Qatar's prime minister he said negotiations had gained momentum, what he presented as a growing push towards a deal.",
+        "zh": "会见卡塔尔首相后，他称谈判的势头增强，并把它描述为推动达成协议的动力。"
+      }
+    },
+    {
+      "id": "2026-11-10-iran-repudiated",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "repudiated",
+      "meaning_zh": "断然否认",
+      "example": "An Iranian official repudiated that account, flatly rejecting the claim that the war had ended.",
+      "analysis_zh": "flatly rejecting 解释语气，repudiate 侧重明确拒绝承认一项主张。repudiate 常接 claim、agreement 或 responsibility；问的是讲话者是否明确拒斥，并不自动说明其手中有反证。",
+      "cloze": "An Iranian official ______ that account, flatly rejecting the claim that the war had ended.",
+      "answer": "repudiated",
+      "accepted": [
+        "rejected",
+        "dismissed",
+        "denied",
+        "disputed",
+        "refuted"
+      ],
+      "hint_zh": "flatly rejecting 解释语气，repudiate 侧重明确拒绝承认一项主张。",
+      "why_zh": "flatly rejecting 解释语气，repudiate 侧重明确拒绝承认一项主张。",
+      "imitation": {
+        "background_zh": "合同争议会议",
+        "sentence_en": "The buyer repudiated the claim that it had agreed to the surcharge.",
+        "translation_zh": "买方断然否认已同意附加费的说法。"
+      },
+      "context": {
+        "en": "An Iranian official repudiated that account, flatly rejecting the claim that the war had ended.",
+        "zh": "一名伊朗官员断然否认了这一说法，拒绝接受战争已经结束的断言。"
+      }
+    },
+    {
+      "id": "2026-11-10-oil-memorandum",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "memorandum",
+      "meaning_zh": "备忘录",
+      "example": "ExxonMobil signed a memorandum of understanding with Venezuela's government and its state oil company.",
+      "analysis_zh": "a memorandum of understanding 是 MOU 的完整名称，通常表达框架意向。签署谅解备忘录只说明各方形成书面意向，约束力须看文本特定条款，不能从名称推导出投资已经交割。",
+      "cloze": "ExxonMobil signed a ______ of understanding with Venezuela's government and its state oil company.",
+      "answer": "memorandum",
+      "accepted": [],
+      "hint_zh": "a memorandum of understanding 是 MOU 的完整名称，通常表达框架意向。",
+      "why_zh": "a memorandum of understanding 是 MOU 的完整名称，通常表达框架意向。",
+      "imitation": {
+        "background_zh": "签署试点合作框架",
+        "sentence_en": "The partners signed a memorandum of understanding on the pilot.",
+        "translation_zh": "合作方就试点签署了谅解备忘录。"
+      },
+      "context": {
+        "en": "ExxonMobil signed a memorandum of understanding with Venezuela's government and its state oil company.",
+        "zh": "埃克森美孚与委内瑞拉政府和该国国有石油公司签署了一份谅解备忘录。"
+      }
+    },
+    {
+      "id": "2026-11-10-oil-upstream",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "upstream",
+      "meaning_zh": "上游的",
+      "example": "The document points to possible upstream work, the exploration or production side of the oil business, rather than refining and retail.",
+      "analysis_zh": "exploration or production 对照 refining and retail，把产业链环节锁定在上游。行业里的 upstream 指原油产出之前或产出环节；downstream 指向后续加工、销售。这里不是描述地理上的水流方向。",
+      "cloze": "The document points to possible ______ work, the exploration or production side of the oil business, rather than refining and retail.",
+      "answer": "upstream",
+      "accepted": [],
+      "hint_zh": "exploration or production 对照 refining and retail，把产业链环节锁定在上游。",
+      "why_zh": "exploration or production 对照 refining and retail，把产业链环节锁定在上游。",
+      "imitation": {
+        "background_zh": "绘制能源价值链",
+        "sentence_en": "The company seeks upstream partners to explore the basin.",
+        "translation_zh": "公司寻找上游合作伙伴勘探该盆地。"
+      },
+      "context": {
+        "en": "The document points to possible upstream work, the exploration or production side of the oil business, rather than refining and retail.",
+        "zh": "文件指向可能的上游业务，即石油行业的勘探或开采，而非炼化和零售。"
+      }
+    },
+    {
+      "id": "2026-11-10-oil-preliminary",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "preliminary",
+      "meaning_zh": "初步的",
+      "example": "The commitment is only preliminary: the document sets out possibilities before any final investment decision.",
+      "analysis_zh": "only 与 before any final decision 表示仍在前期，不等于最终批准。preliminary 强调初步阶段，而 provisional 往往还带可临时采用、以后再改的含义；这里的文件只列将来可能的合作。",
+      "cloze": "The commitment is only ______: the document sets out possibilities before any final investment decision.",
+      "answer": "preliminary",
+      "accepted": [
+        "tentative",
+        "provisional",
+        "initial"
+      ],
+      "hint_zh": "only 与 before any final decision 表示仍在前期，不等于最终批准。",
+      "why_zh": "only 与 before any final decision 表示仍在前期，不等于最终批准。",
+      "imitation": {
+        "background_zh": "审查投资计划",
+        "sentence_en": "We reached a preliminary agreement on the site.",
+        "translation_zh": "我们就选址达成了初步协议。"
+      },
+      "context": {
+        "en": "The commitment is only preliminary: the document sets out possibilities before any final investment decision.",
+        "zh": "这项承诺处于初步阶段，文件只是列出在作出最终投资决定前的可能性。"
+      }
+    },
+    {
+      "id": "2026-11-10-france-ascribed",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "ascribed",
+      "meaning_zh": "将……归因于",
+      "example": "French authorities ascribed the supermarket incidents to Iran, identifying a suspected source rather than announcing a court judgment.",
+      "analysis_zh": "ascribe 与 to 搭配，把事件与被怀疑的来源相连；归因是检方立场而非法院定案。ascribe A to B 与 attribute A to B 基本同义；后者更常用。to 后接所主张的来源，句法本身不表示归因有定论。",
+      "cloze": "French authorities ______ the supermarket incidents to Iran, identifying a suspected source rather than announcing a court judgment.",
+      "answer": "ascribed",
+      "accepted": [
+        "attributed",
+        "linked",
+        "traced"
+      ],
+      "hint_zh": "ascribe 与 to 搭配，把事件与被怀疑的来源相连；归因是检方立场而非法院定案。",
+      "why_zh": "ascribe 与 to 搭配，把事件与被怀疑的来源相连；归因是检方立场而非法院定案。",
+      "imitation": {
+        "background_zh": "质量问题汇报",
+        "sentence_en": "The team ascribed the failures to a faulty batch.",
+        "translation_zh": "团队将这些故障归因于一批有缺陷的产品。"
+      },
+      "context": {
+        "en": "French authorities ascribed the supermarket incidents to Iran, identifying a suspected source rather than announcing a court judgment.",
+        "zh": "法国当局把超市事件归因于伊朗，提出了涉嫌责任方，并没有宣布法院裁决。"
+      }
+    },
+    {
+      "id": "2026-11-10-france-spoilage",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "spoilage",
+      "meaning_zh": "变质；腐坏",
+      "example": "Prosecutors reported substantial food spoilage, leaving groceries unfit to sell.",
+      "analysis_zh": "unfit to sell 给出食物的后果；spoilage 指产品变坏的过程或数量。作不可数名词指因为变质造成的损耗，比 waste 更具体：外包装和过度采购也会造成浪费，却不一定是腐败变质。",
+      "cloze": "Prosecutors reported substantial food ______, leaving groceries unfit to sell.",
+      "answer": "spoilage",
+      "accepted": [
+        "deterioration",
+        "decay"
+      ],
+      "hint_zh": "unfit to sell 给出食物的后果；spoilage 指产品变坏的过程或数量。",
+      "why_zh": "unfit to sell 给出食物的后果；spoilage 指产品变坏的过程或数量。",
+      "imitation": {
+        "background_zh": "盘点冷链损耗",
+        "sentence_en": "The updated handling procedure reduced spoilage in transit.",
+        "translation_zh": "更新后的操作程序降低了运输中的腐坏损耗。"
+      },
+      "context": {
+        "en": "Prosecutors reported substantial food spoilage, leaving groceries unfit to sell.",
+        "zh": "检方称有大量食品腐坏，导致这些商品不能出售。"
+      }
+    },
+    {
+      "id": "2026-11-10-france-warrants",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "warrants",
+      "meaning_zh": "令状",
+      "example": "The Paris prosecutor announced arrest warrants for three people, authorising their detention rather than declaring them guilty.",
+      "analysis_zh": "arrest warrants 是法律固定搭配，表示获授权实施逮捕的法律文件。这里复数 warrants 对应多个司法文书；arrest 是前置修饰成分，不表示三人已被抓获或定罪。",
+      "cloze": "The Paris prosecutor announced arrest ______ for three people, authorising their detention rather than declaring them guilty.",
+      "answer": "warrants",
+      "accepted": [
+        "orders"
+      ],
+      "hint_zh": "arrest warrants 是法律固定搭配，表示获授权实施逮捕的法律文件。",
+      "why_zh": "arrest warrants 是法律固定搭配，表示获授权实施逮捕的法律文件。",
+      "imitation": {
+        "background_zh": "区分法律文件",
+        "sentence_en": "The court issued arrest warrants after reviewing the submissions.",
+        "translation_zh": "法院审阅提交材料后发出了逮捕令。"
+      },
+      "context": {
+        "en": "The Paris prosecutor announced arrest warrants for three people, authorising their detention rather than declaring them guilty.",
+        "zh": "巴黎检察官宣布对三人发出逮捕令，这授权拘捕，并非判定有罪。"
+      }
+    },
+    {
+      "id": "2026-11-10-congress-impeachment",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "impeachment",
+      "meaning_zh": "弹劾",
+      "example": "Republican congressman Thomas Massie revived articles of impeachment against the defence secretary, restarting an effort to bring formal charges in Congress.",
+      "analysis_zh": "articles of impeachment 是专门术语，提出正式指控并不等于已罢免。它与 removal 要区分：提出弹劾条款开启或推进指控过程，是否免职取决于后续表决和程序。",
+      "cloze": "Republican congressman Thomas Massie revived articles of ______ against the defence secretary, restarting an effort to bring formal charges in Congress.",
+      "answer": "impeachment",
+      "accepted": [],
+      "hint_zh": "articles of impeachment 是专门术语，提出正式指控并不等于已罢免。",
+      "why_zh": "articles of impeachment 是专门术语，提出正式指控并不等于已罢免。",
+      "imitation": {
+        "background_zh": "阅读美国历史",
+        "sentence_en": "The House debated articles of impeachment for two days.",
+        "translation_zh": "众议院辩论了两天弹劾条款。"
+      },
+      "context": {
+        "en": "Republican congressman Thomas Massie revived articles of impeachment against the defence secretary, restarting an effort to bring formal charges in Congress.",
+        "zh": "共和党众议员托马斯·马西重新提出针对国防部长的弹劾条款，重启由国会提出正式指控的程序。"
+      }
+    },
+    {
+      "id": "2026-11-10-congress-scuttled",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "scuttled",
+      "meaning_zh": "蓄意阻挠",
+      "example": "Party leaders had scuttled an earlier effort, deliberately preventing it from going forward in September.",
+      "analysis_zh": "deliberately preventing 说明令计划失败，而不是自然消失或仅表示反对。scuttle 原有沉船义，新闻里常见 scuttle a deal 或 a proposal，强调某种行为让计划告吹，不是仅推迟日程。",
+      "cloze": "Party leaders had ______ an earlier effort, deliberately preventing it from going forward in September.",
+      "answer": "scuttled",
+      "accepted": [
+        "blocked",
+        "derailed",
+        "thwarted",
+        "torpedoed",
+        "sabotaged"
+      ],
+      "hint_zh": "deliberately preventing 说明令计划失败，而不是自然消失或仅表示反对。",
+      "why_zh": "deliberately preventing 说明令计划失败，而不是自然消失或仅表示反对。",
+      "imitation": {
+        "background_zh": "复盘谈判破裂",
+        "sentence_en": "A dispute over liability scuttled the agreement.",
+        "translation_zh": "有关责任的争议使协议告吹。"
+      },
+      "context": {
+        "en": "Party leaders had scuttled an earlier effort, deliberately preventing it from going forward in September.",
+        "zh": "该党领导层曾在九月阻挠先前的尝试，使之未能推进。"
+      }
+    },
+    {
+      "id": "2026-11-10-congress-authorisation",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "authorisation",
+      "meaning_zh": "授权",
+      "example": "The proposal alleges the secretary acted without congressional authorisation, the approval lawmakers would have had to provide.",
+      "analysis_zh": "同位语 approval 指正式授权，without 构成指控的核心条件，不能误为已被判有罪。congressional authorisation 把批准主体限定为国会；它不同于事后听证、行政部门自行签字或一般政治支持。",
+      "cloze": "The proposal alleges the secretary acted without congressional ______, the approval lawmakers would have had to provide.",
+      "answer": "authorisation",
+      "accepted": [
+        "authorization",
+        "approval",
+        "permission",
+        "consent"
+      ],
+      "hint_zh": "同位语 approval 指正式授权，without 构成指控的核心条件，不能误为已被判有罪。",
+      "why_zh": "同位语 approval 指正式授权，without 构成指控的核心条件，不能误为已被判有罪。",
+      "imitation": {
+        "background_zh": "变更供应范围",
+        "sentence_en": "The plant cannot extend the scope without written authorisation.",
+        "translation_zh": "未经书面授权，工厂不能扩大工作范围。"
+      },
+      "context": {
+        "en": "The proposal alleges the secretary acted without congressional authorisation, the approval lawmakers would have had to provide.",
+        "zh": "该议案指称部长没有取得国会授权，即没有得到议员本应提供的许可。"
+      }
+    },
+    {
+      "id": "2026-11-10-fuel-curbed",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "curbed",
+      "meaning_zh": "限制，抑制",
+      "example": "Rosneft curbed petrol sales, limiting how much could be sold as the refining sector came under pressure.",
+      "analysis_zh": "limiting how much 让意思落在约束规模上，不能扩大为停止全部销售。常见搭配 curb spending、curb sales；相较于 banned，它只说控制规模，并未断言这一活动已被全部禁止。",
+      "cloze": "Rosneft ______ petrol sales, limiting how much could be sold as the refining sector came under pressure.",
+      "answer": "curbed",
+      "accepted": [
+        "restricted",
+        "limited",
+        "capped",
+        "reduced"
+      ],
+      "hint_zh": "limiting how much 让意思落在约束规模上，不能扩大为停止全部销售。",
+      "why_zh": "limiting how much 让意思落在约束规模上，不能扩大为停止全部销售。",
+      "imitation": {
+        "background_zh": "管控稀缺货品",
+        "sentence_en": "The distributor curbed sales of the scarce item to prevent stockouts.",
+        "translation_zh": "经销商限制销售紧缺品，防止断货。"
+      },
+      "context": {
+        "en": "Rosneft curbed petrol sales, limiting how much could be sold as the refining sector came under pressure.",
+        "zh": "俄罗斯石油公司限制汽油销售；炼油行业承压时，它限制了可售数量。"
+      }
+    },
+    {
+      "id": "2026-11-10-fuel-armistice",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "armistice",
+      "meaning_zh": "停战协定",
+      "example": "Diplomacy had not produced an energy armistice, a pause in attacks on energy infrastructure.",
+      "analysis_zh": "逗号后说明这种协定定向停火；未能达成意味着不能当成已承诺的停火。armistice 着重停止交战，与正式和平条约有别；本段又谈的是针对能源设施的有限安排，不应扩大到所有战事。",
+      "cloze": "Diplomacy had not produced an energy ______, a pause in attacks on energy infrastructure.",
+      "answer": "armistice",
+      "accepted": [
+        "ceasefire",
+        "truce"
+      ],
+      "hint_zh": "逗号后说明这种协定定向停火；未能达成意味着不能当成已承诺的停火。",
+      "why_zh": "逗号后说明这种协定定向停火；未能达成意味着不能当成已承诺的停火。",
+      "imitation": {
+        "background_zh": "读国际新闻",
+        "sentence_en": "The two sides signed an armistice but continued to negotiate a treaty.",
+        "translation_zh": "双方签署了停战协定，但继续就条约谈判。"
+      },
+      "context": {
+        "en": "Diplomacy had not produced an energy armistice, a pause in attacks on energy infrastructure.",
+        "zh": "外交努力未能达成能源停战安排，也就是暂停针对能源设施的攻击。"
+      }
+    },
+    {
+      "id": "2026-11-10-fuel-capacity",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "capacity",
+      "meaning_zh": "产能",
+      "example": "One large refinery makes up around 7% of the country's refining capacity, a measure of how much oil facilities can process.",
+      "analysis_zh": "后半句 how much facilities can process 指可加工量，不是某日实际加工量。refining capacity 是加工能力指标；refinery output 是一定时期实际加工成果，产能份额不能直接当作当日产量份额。",
+      "cloze": "One large refinery makes up around 7% of the country's refining ______, a measure of how much oil facilities can process.",
+      "answer": "capacity",
+      "accepted": [
+        "capability",
+        "potential"
+      ],
+      "hint_zh": "后半句 how much facilities can process 指可加工量，不是某日实际加工量。",
+      "why_zh": "后半句 how much facilities can process 指可加工量，不是某日实际加工量。",
+      "imitation": {
+        "background_zh": "月度产销平衡",
+        "sentence_en": "The new line will increase packing capacity by a quarter.",
+        "translation_zh": "新产线将使包装产能提高四分之一。"
+      },
+      "context": {
+        "en": "One large refinery makes up around 7% of the country's refining capacity, a measure of how much oil facilities can process.",
+        "zh": "一家大型炼油厂约占全国炼油产能的7%，炼油产能表示设施能加工多少石油。"
+      }
+    },
+    {
+      "id": "2026-11-10-britain-precautionary",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "precautionary",
+      "meaning_zh": "预防性的",
+      "example": "Officials portrayed moving aircraft out of a British base as precautionary, a step taken to reduce risk from a possible threat.",
+      "analysis_zh": "possible threat 与 reduce risk 意味着事前防范，不能反推所担忧的事情已经发生。precautionary step 与备选、有害结果未发生的语境相容，也可与 temporary 搭配，但它强调目的而不强调持续多久。",
+      "cloze": "Officials portrayed moving aircraft out of a British base as ______, a step taken to reduce risk from a possible threat.",
+      "answer": "precautionary",
+      "accepted": [
+        "preventive",
+        "preventative",
+        "protective"
+      ],
+      "hint_zh": "possible threat 与 reduce risk 意味着事前防范，不能反推所担忧的事情已经发生。",
+      "why_zh": "possible threat 与 reduce risk 意味着事前防范，不能反推所担忧的事情已经发生。",
+      "imitation": {
+        "background_zh": "设备预防维修",
+        "sentence_en": "The factory carried out a precautionary inspection.",
+        "translation_zh": "工厂做了一次预防性检查。"
+      },
+      "context": {
+        "en": "Officials portrayed moving aircraft out of a British base as precautionary, a step taken to reduce risk from a possible threat.",
+        "zh": "官员把将飞机移出英国一个基地的行动称为预防措施，目的是降低潜在威胁造成的风险。"
+      }
+    },
+    {
+      "id": "2026-11-10-britain-relocated",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "relocated",
+      "meaning_zh": "转移到别处的",
+      "example": "Some support aircraft were relocated, moved to another location rather than merely taken out of service.",
+      "analysis_zh": "moved to another location 表示资产位置变化；只是停用并不需要另行运走。relocate 表示移到别处，可用于设备、人员、企业；grounded 是禁飞或留在地面，不向读者交代搬到了哪里。",
+      "cloze": "Some support aircraft were ______, moved to another location rather than merely taken out of service.",
+      "answer": "relocated",
+      "accepted": [
+        "moved",
+        "transferred",
+        "repositioned",
+        "redeployed"
+      ],
+      "hint_zh": "moved to another location 表示资产位置变化；只是停用并不需要另行运走。",
+      "why_zh": "moved to another location 表示资产位置变化；只是停用并不需要另行运走。",
+      "imitation": {
+        "background_zh": "设备搬迁项目",
+        "sentence_en": "The backup equipment was relocated to another site.",
+        "translation_zh": "备用设备被转移到了另一个地点。"
+      },
+      "context": {
+        "en": "Some support aircraft were relocated, moved to another location rather than merely taken out of service.",
+        "zh": "一些支援飞机被转移到其他地方，而非仅仅停用。"
+      }
+    },
+    {
+      "id": "2026-11-10-britain-unverified",
+      "date": "2026-11-10",
+      "type": "word",
+      "expression": "unverified",
+      "meaning_zh": "未经证实的",
+      "example": "The threat remained unverified in the public reports; the relocation does not itself verify the allegation.",
+      "analysis_zh": "does not itself verify 给出证据限制，不能从预防措施倒推威胁已经证实。unverified 是还没有得到核实，不等于 false；它允许有原始指称，但说明尚未达到可独立确认的程度。",
+      "cloze": "The threat remained ______ in the public reports; the relocation does not itself verify the allegation.",
+      "answer": "unverified",
+      "accepted": [
+        "unconfirmed",
+        "unproven",
+        "uncertain"
+      ],
+      "hint_zh": "does not itself verify 给出证据限制，不能从预防措施倒推威胁已经证实。",
+      "why_zh": "does not itself verify 给出证据限制，不能从预防措施倒推威胁已经证实。",
+      "imitation": {
+        "background_zh": "异常通报",
+        "sentence_en": "The cause remained unverified in the first report.",
+        "translation_zh": "第一份报告仍未证实原因。"
+      },
+      "context": {
+        "en": "The threat remained unverified in the public reports; the relocation does not itself verify the allegation.",
+        "zh": "公开报道中的威胁仍未得到证实；转移飞机本身不能证实指控。"
+      }
+    },
+    {
+      "id": "2026-11-09-board-probing",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "probing",
+      "meaning_zh": "深入调查",
+      "example": "Nvidia's directors said they were probing reports of a possible foreign intelligence effort involving the company's chief executive.",
+      "analysis_zh": "probe reports 是主动查证报道，不能把报道内容当成调查结论。其语气比 look at 更主动，常用于新闻中有范围地查证异常，而 report 只表示把信息报道出来。",
+      "cloze": "Nvidia's directors said they were ______ reports of a possible foreign intelligence effort involving the company's chief executive.",
+      "answer": "probing",
+      "accepted": [
+        "investigating",
+        "examining",
+        "reviewing"
+      ],
+      "hint_zh": "probe reports 是主动查证报道，不能把报道内容当成调查结论。",
+      "why_zh": "probe reports 是主动查证报道，不能把报道内容当成调查结论。",
+      "imitation": {
+        "background_zh": "测试报告有异常",
+        "sentence_en": "The quality team is probing reports of faulty packaging.",
+        "translation_zh": "质量团队正在调查包装有缺陷的报告。"
+      },
+      "context": {
+        "en": "Nvidia's directors said they were probing reports of a possible foreign intelligence effort involving the company's chief executive.",
+        "zh": "英伟达董事表示，他们正在调查有关首席执行官可能涉及外国情报活动的报道。"
+      }
+    },
+    {
+      "id": "2026-11-09-board-recognised",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "recognised",
+      "meaning_zh": "承认原先不愿接受的事实",
+      "example": "Jensen Huang recognised that he had had an affair, but the admission did not establish the intelligence allegation.",
+      "analysis_zh": "that 引导所承认的具体事实；recognise 在此指承认事情的性质或真实性，并非凭外貌认出某个人。后文限制这项承认的证明力，不能把一项个人事实扩大为另一项尚待调查的指控。这个动词搭配 that 从句时是承认事实；此处不能解读成黄仁勋也接受有关情报活动的指控。",
+      "cloze": "Jensen Huang ______ that he had had an affair, but the admission did not establish the intelligence allegation.",
+      "answer": "recognised",
+      "accepted": [
+        "recognized",
+        "acknowledged",
+        "admitted",
+        "confirmed",
+        "conceded"
+      ],
+      "hint_zh": "that 引导所承认的具体事实；recognise 在此指承认事情的性质或真实性，并非凭外貌认出某个人。后文限制这项承认的证明力，不能把一项个人事实扩大为另一项尚待调查的指控。",
+      "why_zh": "that 引导所承认的具体事实；recognise 在此指承认事情的性质或真实性，并非凭外貌认出某个人。后文限制这项承认的证明力，不能把一项个人事实扩大为另一项尚待调查的指控。",
+      "imitation": {
+        "background_zh": "项目负责人复盘",
+        "sentence_en": "She recognised that the team had missed a deadline.",
+        "translation_zh": "她承认团队错过了一个截止日期。"
+      },
+      "context": {
+        "en": "Jensen Huang recognised that he had had an affair, but the admission did not establish the intelligence allegation.",
+        "zh": "黄仁勋承认有过婚外情，但这项承认不构成对情报指控的证明。"
+      }
+    },
+    {
+      "id": "2026-11-09-board-confidentiality",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "confidentiality",
+      "meaning_zh": "保密性",
+      "example": "The board said it had no reason to believe the confidentiality of company secrets had been breached.",
+      "analysis_zh": "of company secrets 说明对象是信息；breached 指破坏秘密应保持不被外泄的状态。breach of confidentiality 是正式的保密表达；privacy 通常以个人或个人数据为中心，这里强调公司对秘密的保护。",
+      "cloze": "The board said it had no reason to believe the ______ of company secrets had been breached.",
+      "answer": "confidentiality",
+      "accepted": [],
+      "hint_zh": "of company secrets 说明对象是信息；breached 指破坏秘密应保持不被外泄的状态。",
+      "why_zh": "of company secrets 说明对象是信息；breached 指破坏秘密应保持不被外泄的状态。",
+      "imitation": {
+        "background_zh": "权限检查",
+        "sentence_en": "Access controls are designed to preserve the confidentiality of customer records.",
+        "translation_zh": "访问控制旨在维护客户记录的保密性。"
+      },
+      "context": {
+        "en": "The board said it had no reason to believe the confidentiality of company secrets had been breached.",
+        "zh": "董事会称，没有理由认为公司机密的保密性已遭破坏。"
+      }
+    },
+    {
+      "id": "2026-11-09-talks-provided",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "provided",
+      "meaning_zh": "只要，前提是",
+      "example": "Donald Trump said further attacks on Iran were highly unlikely, provided negotiations continued to make progress.",
+      "analysis_zh": "前半句判断成立有条件；provided 在此是连接条件从句的连词。句中逗号分开主句与附带条件。as long as 也能表达这种前提；because 不能，因为尚无事实可作为确定原因。",
+      "cloze": "Donald Trump said further attacks on Iran were highly unlikely, ______ negotiations continued to make progress.",
+      "answer": "provided",
+      "accepted": [
+        "assuming",
+        "if"
+      ],
+      "hint_zh": "前半句判断成立有条件；provided 在此是连接条件从句的连词。",
+      "why_zh": "前半句判断成立有条件；provided 在此是连接条件从句的连词。",
+      "imitation": {
+        "background_zh": "确认供应商交期",
+        "sentence_en": "We can launch in June, provided the audit is completed in May.",
+        "translation_zh": "只要五月完成审核，我们就能在六月上线。"
+      },
+      "context": {
+        "en": "Donald Trump said further attacks on Iran were highly unlikely, provided negotiations continued to make progress.",
+        "zh": "唐纳德·特朗普称，只要谈判继续取得进展，美国就极不可能再次攻击伊朗。"
+      }
+    },
+    {
+      "id": "2026-11-09-talks-resumption",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "resumption",
+      "meaning_zh": "中断后恢复",
+      "example": "A resumption of fighting would mean hostilities restarting after the present pause.",
+      "analysis_zh": "restarting after the present pause 给出的是恢复而非新的首次开始。常见结构为 the resumption of talks 或 the resumption of fighting。continuation 可指一直没有中断，和这里的重启有别。",
+      "cloze": "A ______ of fighting would mean hostilities restarting after the present pause.",
+      "answer": "resumption",
+      "accepted": [
+        "restart",
+        "renewal",
+        "recommencement"
+      ],
+      "hint_zh": "restarting after the present pause 给出的是恢复而非新的首次开始。",
+      "why_zh": "restarting after the present pause 给出的是恢复而非新的首次开始。",
+      "imitation": {
+        "background_zh": "暂停的试产",
+        "sentence_en": "We are waiting for the resumption of trial production.",
+        "translation_zh": "我们在等待试产恢复。"
+      },
+      "context": {
+        "en": "A resumption of fighting would mean hostilities restarting after the present pause.",
+        "zh": "战事一旦恢复，就意味着当前的停顿结束，敌对行动重新开始。"
+      }
+    },
+    {
+      "id": "2026-11-09-talks-liability",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "liability",
+      "meaning_zh": "不利因素；负担",
+      "example": "The unpopular war had become a political liability for Republican candidates, weakening rather than helping their electoral position.",
+      "analysis_zh": "weakening rather than helping 明确是在讲不利因素，不是资产或法律责任。政治语境下它和 asset 的评价相反，与资产负债表里的复数 liabilities 也不是同一个具体用法。",
+      "cloze": "The unpopular war had become a political ______ for Republican candidates, weakening rather than helping their electoral position.",
+      "answer": "liability",
+      "accepted": [
+        "burden",
+        "handicap",
+        "disadvantage"
+      ],
+      "hint_zh": "weakening rather than helping 明确是在讲不利因素，不是资产或法律责任。",
+      "why_zh": "weakening rather than helping 明确是在讲不利因素，不是资产或法律责任。",
+      "imitation": {
+        "background_zh": "竞选或比选复盘",
+        "sentence_en": "An unreliable supplier quickly became a liability in the tender.",
+        "translation_zh": "一家不可靠的供应商很快成了投标中的负担。"
+      },
+      "context": {
+        "en": "The unpopular war had become a political liability for Republican candidates, weakening rather than helping their electoral position.",
+        "zh": "这场不受欢迎的战争成为共和党候选人的政治包袱，削弱而非改善其选举处境。"
+      }
+    },
+    {
+      "id": "2026-11-09-trade-deferral",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "deferral",
+      "meaning_zh": "推迟生效",
+      "example": "The two-month deferral moves the earliest date for the higher duties back, leaving them on the table instead of cancelling them.",
+      "analysis_zh": "moves the earliest date back 和 instead of cancelling 联合表明只是推迟。deferral 指改变执行日，不能与 waiver 混淆；后一词涉及豁免应做之事，而不是换一个日期再做。",
+      "cloze": "The two-month ______ moves the earliest date for the higher duties back, leaving them on the table instead of cancelling them.",
+      "answer": "deferral",
+      "accepted": [
+        "delay",
+        "postponement",
+        "extension"
+      ],
+      "hint_zh": "moves the earliest date back 和 instead of cancelling 联合表明只是推迟。",
+      "why_zh": "moves the earliest date back 和 instead of cancelling 联合表明只是推迟。",
+      "imitation": {
+        "background_zh": "里程碑变更",
+        "sentence_en": "The deferral of the audit gives the factory another week to prepare.",
+        "translation_zh": "审核延期让工厂多出一周准备。"
+      },
+      "context": {
+        "en": "The two-month deferral moves the earliest date for the higher duties back, leaving them on the table instead of cancelling them.",
+        "zh": "这次两个月的延后把加征关税的最早日期往后推，并未取消这一选项。"
+      }
+    },
+    {
+      "id": "2026-11-09-trade-waivers",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "waivers",
+      "meaning_zh": "豁免",
+      "example": "Certain rare-earth export controls still have waivers, limited exceptions that let qualifying exports proceed for now.",
+      "analysis_zh": "逗号后的 limited exceptions 直接说明一般规则仍存在，个别情况不适用。这里保留管制框架但在约定范围内暂不适用，可进一步核对期限及资格；suspension 强调暂停某项规则或措施本身。",
+      "cloze": "Certain rare-earth export controls still have ______, limited exceptions that let qualifying exports proceed for now.",
+      "answer": "waivers",
+      "accepted": [
+        "exemptions",
+        "exceptions",
+        "dispensations"
+      ],
+      "hint_zh": "逗号后的 limited exceptions 直接说明一般规则仍存在，个别情况不适用。",
+      "why_zh": "逗号后的 limited exceptions 直接说明一般规则仍存在，个别情况不适用。",
+      "imitation": {
+        "background_zh": "查验报关规则",
+        "sentence_en": "The new policy gives temporary waivers to qualifying shipments.",
+        "translation_zh": "新政策对符合条件的货物给予临时豁免。"
+      },
+      "context": {
+        "en": "Certain rare-earth export controls still have waivers, limited exceptions that let qualifying exports proceed for now.",
+        "zh": "某些稀土出口管制仍适用豁免，即暂时允许符合条件的出口继续进行的有限例外。"
+      }
+    },
+    {
+      "id": "2026-11-09-trade-truce",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "truce",
+      "meaning_zh": "暂时休战",
+      "example": "The announcement keeps a broader trade truce in place; the two governments are holding off on escalation without settling every disagreement.",
+      "analysis_zh": "hold off on escalation without settling every disagreement 指暂停对抗而非最终解决。trade truce 是把停战借用于贸易冲突，和 trade treaty 的长久规则安排不同；双方尚未消除结构性争端。",
+      "cloze": "The announcement keeps a broader trade ______ in place; the two governments are holding off on escalation without settling every disagreement.",
+      "answer": "truce",
+      "accepted": [
+        "ceasefire",
+        "standstill",
+        "armistice"
+      ],
+      "hint_zh": "hold off on escalation without settling every disagreement 指暂停对抗而非最终解决。",
+      "why_zh": "hold off on escalation without settling every disagreement 指暂停对抗而非最终解决。",
+      "imitation": {
+        "background_zh": "处理团队争议",
+        "sentence_en": "Both departments agreed to a truce while the new figures were checked.",
+        "translation_zh": "两部门同意在复核新数字期间暂时搁置争执。"
+      },
+      "context": {
+        "en": "The announcement keeps a broader trade truce in place; the two governments are holding off on escalation without settling every disagreement.",
+        "zh": "这项宣布延续了更广泛的贸易休战安排；双方暂缓升级，并未解决全部分歧。"
+      }
+    },
+    {
+      "id": "2026-11-09-prices-slack",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "slack",
+      "meaning_zh": "需求疲软的",
+      "example": "Domestic demand stayed slack, with consumer-price growth easing to 0.7% from 0.9% in September.",
+      "analysis_zh": "consumer-price growth easing 与新闻中弱需求相符；这里的 slack 形容消费和购买力度不足。slack demand 描写需求水平偏弱，并不等于通缩；本句居民价格仍上涨，只是同比涨得没有上月快。",
+      "cloze": "Domestic demand stayed ______, with consumer-price growth easing to 0.7% from 0.9% in September.",
+      "answer": "slack",
+      "accepted": [
+        "weak",
+        "sluggish",
+        "muted",
+        "soft",
+        "tepid",
+        "subdued"
+      ],
+      "hint_zh": "consumer-price growth easing 与新闻中弱需求相符；这里的 slack 形容消费和购买力度不足。",
+      "why_zh": "consumer-price growth easing 与新闻中弱需求相符；这里的 slack 形容消费和购买力度不足。",
+      "imitation": {
+        "background_zh": "门店销量回顾",
+        "sentence_en": "Demand stayed slack after the holiday promotion ended.",
+        "translation_zh": "节日促销结束后，需求仍然疲软。"
+      },
+      "context": {
+        "en": "Domestic demand stayed slack, with consumer-price growth easing to 0.7% from 0.9% in September.",
+        "zh": "国内需求仍偏弱，居民消费价格同比增速从九月的0.9%降至0.7%。"
+      }
+    },
+    {
+      "id": "2026-11-09-prices-sharpest",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "sharpest",
+      "meaning_zh": "幅度最大的",
+      "example": "Producers recorded their sharpest rise in prices in four years, as the annual increase reached 5.7%.",
+      "analysis_zh": "in four years 要作历年比较；steep 指变化幅度大，最高级突出这一时期的最大值。a sharp rise 的 sharp 形容上升幅度；highest prices 比较价格水平，跟本句的同比变化幅度有别。",
+      "cloze": "Producers recorded their ______ rise in prices in four years, as the annual increase reached 5.7%.",
+      "answer": "sharpest",
+      "accepted": [
+        "steepest",
+        "largest",
+        "biggest",
+        "strongest",
+        "fastest"
+      ],
+      "hint_zh": "in four years 要作历年比较；steep 指变化幅度大，最高级突出这一时期的最大值。",
+      "why_zh": "in four years 要作历年比较；steep 指变化幅度大，最高级突出这一时期的最大值。",
+      "imitation": {
+        "background_zh": "季度业绩总结",
+        "sentence_en": "Freight recorded its sharpest increase in three years.",
+        "translation_zh": "运费录得三年来最大涨幅。"
+      },
+      "context": {
+        "en": "Producers recorded their sharpest rise in prices in four years, as the annual increase reached 5.7%.",
+        "zh": "生产者价格同比上涨5.7%，为四年来最大涨幅。"
+      }
+    },
+    {
+      "id": "2026-11-09-prices-input",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "input",
+      "meaning_zh": "生产投入的",
+      "example": "Higher energy prices help explain why factories faced greater input costs even as consumer inflation cooled.",
+      "analysis_zh": "工厂购买能源用于生产；相对于卖出产品的价格，这里是生产端投入。input cost 与 output price 分别指投入端成本和产出端售价；能源更贵可以先从成本端显现，不要求消费价格同幅变化。",
+      "cloze": "Higher energy prices help explain why factories faced greater ______ costs even as consumer inflation cooled.",
+      "answer": "input",
+      "accepted": [
+        "production",
+        "operating",
+        "manufacturing"
+      ],
+      "hint_zh": "工厂购买能源用于生产；相对于卖出产品的价格，这里是生产端投入。",
+      "why_zh": "工厂购买能源用于生产；相对于卖出产品的价格，这里是生产端投入。",
+      "imitation": {
+        "background_zh": "拆分制造成本差异",
+        "sentence_en": "Rising packaging prices pushed up input costs for the plant.",
+        "translation_zh": "包装价格上涨推高了工厂的投入成本。"
+      },
+      "context": {
+        "en": "Higher energy prices help explain why factories faced greater input costs even as consumer inflation cooled.",
+        "zh": "能源价格上涨有助于解释为什么消费通胀降温时，工厂的投入成本反而升高。"
+      }
+    },
+    {
+      "id": "2026-11-09-hasina-deposed",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "deposed",
+      "meaning_zh": "被赶下台的",
+      "example": "Sheikh Hasina, the deposed prime minister of Bangladesh, has sought travel papers after an uprising ended her rule.",
+      "analysis_zh": "an uprising ended her rule 表明是失去权位，不只是任期自然届满。deposed 作过去分词放在职位前，表示领导人曾被赶下台。former 只能说以前担任过，不能交代离开的性质。",
+      "cloze": "Sheikh Hasina, the ______ prime minister of Bangladesh, has sought travel papers after an uprising ended her rule.",
+      "answer": "deposed",
+      "accepted": [
+        "ousted",
+        "removed",
+        "overthrown"
+      ],
+      "hint_zh": "an uprising ended her rule 表明是失去权位，不只是任期自然届满。",
+      "why_zh": "an uprising ended her rule 表明是失去权位，不只是任期自然届满。",
+      "imitation": {
+        "background_zh": "读政变历史报道",
+        "sentence_en": "The deposed leader later returned to public life.",
+        "translation_zh": "被赶下台的领导人后来重返公共生活。"
+      },
+      "context": {
+        "en": "Sheikh Hasina, the deposed prime minister of Bangladesh, has sought travel papers after an uprising ended her rule.",
+        "zh": "孟加拉国前总理谢赫·哈西娜在一场结束其统治的起义后被赶下台，如今她申请了旅行证件。"
+      }
+    },
+    {
+      "id": "2026-11-09-hasina-residing",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "residing",
+      "meaning_zh": "居住于",
+      "example": "She has been residing in India since losing power, making her home outside Bangladesh for now.",
+      "analysis_zh": "making her home 描述持续居住而非短访，have been 加现在分词表明这段状态从过去延续。residing 常与 in 搭配，比 visiting 强调一段时间在当地居住；句中 since 标出开始的参照点。",
+      "cloze": "She has been ______ in India since losing power, making her home outside Bangladesh for now.",
+      "answer": "residing",
+      "accepted": [
+        "living",
+        "staying"
+      ],
+      "hint_zh": "making her home 描述持续居住而非短访，have been 加现在分词表明这段状态从过去延续。",
+      "why_zh": "making her home 描述持续居住而非短访，have been 加现在分词表明这段状态从过去延续。",
+      "imitation": {
+        "background_zh": "人员调动信息",
+        "sentence_en": "Employees residing abroad can join the briefing remotely.",
+        "translation_zh": "居住在海外的员工可以远程参加简报会。"
+      },
+      "context": {
+        "en": "She has been residing in India since losing power, making her home outside Bangladesh for now.",
+        "zh": "自失去权力以来，她一直居住在印度，目前在孟加拉国之外生活。"
+      }
+    },
+    {
+      "id": "2026-11-09-hasina-absence",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "absence",
+      "meaning_zh": "缺席",
+      "example": "A Bangladeshi court sentenced her in her absence; she was not physically present at the proceedings.",
+      "analysis_zh": "分号后直接说明没有出庭；in her absence 对应法律表述 in absentia。in someone’s absence 也可表示某人不在场时有人代理；此处和 sentenced 连用，特指法院审理时当事人缺席。",
+      "cloze": "A Bangladeshi court sentenced her in her ______; she was not physically present at the proceedings.",
+      "answer": "absence",
+      "accepted": [],
+      "hint_zh": "分号后直接说明没有出庭；in her absence 对应法律表述 in absentia。",
+      "why_zh": "分号后直接说明没有出庭；in her absence 对应法律表述 in absentia。",
+      "imitation": {
+        "background_zh": "会议口译",
+        "sentence_en": "The committee postponed the vote in her absence.",
+        "translation_zh": "委员会因她缺席推迟了表决。"
+      },
+      "context": {
+        "en": "A Bangladeshi court sentenced her in her absence; she was not physically present at the proceedings.",
+        "zh": "孟加拉国一家法院在她缺席时作出判决；审理时她本人不在场。"
+      }
+    },
+    {
+      "id": "2026-11-09-records-purportedly",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "purportedly",
+      "meaning_zh": "据称",
+      "example": "The people who released the estimate purportedly obtained official death-certificate records, but their access and the dataset have not been independently verified.",
+      "analysis_zh": "but 后的 not independently verified 明确要求保留消息来源的说法，不把它当成已验证事实。副词修饰 obtained 整个动作，表明消息只处于声称层级。apparently 有时表示可据迹象判断，此处没有独立材料支持。",
+      "cloze": "The people who released the estimate ______ obtained official death-certificate records, but their access and the dataset have not been independently verified.",
+      "answer": "purportedly",
+      "accepted": [
+        "reportedly",
+        "allegedly",
+        "supposedly"
+      ],
+      "hint_zh": "but 后的 not independently verified 明确要求保留消息来源的说法，不把它当成已验证事实。",
+      "why_zh": "but 后的 not independently verified 明确要求保留消息来源的说法，不把它当成已验证事实。",
+      "imitation": {
+        "background_zh": "核实内部报表",
+        "sentence_en": "The spreadsheet purportedly came from a former employee.",
+        "translation_zh": "这份表格据称来自一名前员工。"
+      },
+      "context": {
+        "en": "The people who released the estimate purportedly obtained official death-certificate records, but their access and the dataset have not been independently verified.",
+        "zh": "发布估计数字的人据称取得了官方死亡证明记录，但取得渠道和数据集均未获独立核实。"
+      }
+    },
+    {
+      "id": "2026-11-09-records-undercount",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "undercount",
+      "meaning_zh": "少计的数字",
+      "example": "The group described its figure as an undercount, saying the actual toll could be higher than the records suggested.",
+      "analysis_zh": "actual toll could be higher 指记录遗漏了一部分，因此不是高估，也不代表其估计已经核实。an undercount 特指计数不足，常见于普查、抽样或登记；它和未知真实数相比较，不是统计中把已有数字重新舍入。",
+      "cloze": "The group described its figure as an ______, saying the actual toll could be higher than the records suggested.",
+      "answer": "undercount",
+      "accepted": [
+        "underestimate"
+      ],
+      "hint_zh": "actual toll could be higher 指记录遗漏了一部分，因此不是高估，也不代表其估计已经核实。",
+      "why_zh": "actual toll could be higher 指记录遗漏了一部分，因此不是高估，也不代表其估计已经核实。",
+      "imitation": {
+        "background_zh": "盘点数据排查",
+        "sentence_en": "Broken barcode scanners can lead to an undercount.",
+        "translation_zh": "条码扫描器出故障可能造成少计。"
+      },
+      "context": {
+        "en": "The group described its figure as an undercount, saying the actual toll could be higher than the records suggested.",
+        "zh": "该团体把自己的数字称为偏低的计数，认为实际人数可能高于记录所示。"
+      }
+    },
+    {
+      "id": "2026-11-09-records-substantiation",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "substantiation",
+      "meaning_zh": "有证据的证实",
+      "example": "With little official data being published, the estimate still lacks independent substantiation from a reliable source.",
+      "analysis_zh": "independent 与 reliable source 提示需有外部材料支撑，不是重复转述或个人相信。常见搭配是 independent 或 documentary substantiation；相信某个说法只是态度，佐证则要有可以核对的来源。",
+      "cloze": "With little official data being published, the estimate still lacks independent ______ from a reliable source.",
+      "answer": "substantiation",
+      "accepted": [
+        "corroboration",
+        "confirmation",
+        "verification",
+        "validation",
+        "support",
+        "evidence"
+      ],
+      "hint_zh": "independent 与 reliable source 提示需有外部材料支撑，不是重复转述或个人相信。",
+      "why_zh": "independent 与 reliable source 提示需有外部材料支撑，不是重复转述或个人相信。",
+      "imitation": {
+        "background_zh": "项目事故评审",
+        "sentence_en": "The auditor asked for documentary substantiation of the claim.",
+        "translation_zh": "审计员要求提供支持该说法的书面证据。"
+      },
+      "context": {
+        "en": "With little official data being published, the estimate still lacks independent substantiation from a reliable source.",
+        "zh": "目前很少有官方数据公开，这项估计仍缺乏可靠来源的独立证实。"
+      }
+    },
+    {
+      "id": "2026-11-09-pope-veiled",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "veiled",
+      "meaning_zh": "隐晦的",
+      "example": "Pope Leo's remarks were a veiled rebuke: he discussed the impact of budget cuts without directly accusing the president.",
+      "analysis_zh": "without directly accusing 提示通过暗示表达批评，而不公开点名。veiled 经常形容 criticism、warning 等；barely veiled 更接近听众其实很容易听出针对谁，但原话并未直接点明。",
+      "cloze": "Pope Leo's remarks were a ______ rebuke: he discussed the impact of budget cuts without directly accusing the president.",
+      "answer": "veiled",
+      "accepted": [
+        "indirect",
+        "implicit",
+        "subtle",
+        "oblique"
+      ],
+      "hint_zh": "without directly accusing 提示通过暗示表达批评，而不公开点名。",
+      "why_zh": "without directly accusing 提示通过暗示表达批评，而不公开点名。",
+      "imitation": {
+        "background_zh": "解读董事声明",
+        "sentence_en": "The speech included a thinly veiled criticism of the merger.",
+        "translation_zh": "这场讲话对合并提出了几乎不加掩饰的批评。"
+      },
+      "context": {
+        "en": "Pope Leo's remarks were a veiled rebuke: he discussed the impact of budget cuts without directly accusing the president.",
+        "zh": "教宗良的发言是含蓄的批评：他谈到预算削减的影响，但未直接指责总统。"
+      }
+    },
+    {
+      "id": "2026-11-09-pope-austerity",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "austerity",
+      "meaning_zh": "财政紧缩",
+      "example": "The Argentine government's austerity programme has aimed to restrain public spending through cuts.",
+      "analysis_zh": "restrain public spending through cuts 给出紧缩政策的方式，不能换成经济增长本身。austerity programme 带宏观政策色彩，有别于单个项目节省开支；支持或反对这项政策不是这个词本身要表达的意思。",
+      "cloze": "The Argentine government's ______ programme has aimed to restrain public spending through cuts.",
+      "answer": "austerity",
+      "accepted": [
+        "retrenchment"
+      ],
+      "hint_zh": "restrain public spending through cuts 给出紧缩政策的方式，不能换成经济增长本身。",
+      "why_zh": "restrain public spending through cuts 给出紧缩政策的方式，不能换成经济增长本身。",
+      "imitation": {
+        "background_zh": "跟踪公共采购",
+        "sentence_en": "Local hospitals delayed upgrades under the austerity programme.",
+        "translation_zh": "在紧缩计划下，当地医院推迟了升级。"
+      },
+      "context": {
+        "en": "The Argentine government's austerity programme has aimed to restrain public spending through cuts.",
+        "zh": "阿根廷政府的紧缩方案旨在通过削减开支来控制公共支出。"
+      }
+    },
+    {
+      "id": "2026-11-09-pope-infirm",
+      "date": "2026-11-09",
+      "type": "word",
+      "expression": "infirm",
+      "meaning_zh": "体弱的",
+      "example": "He drew attention to poor, elderly and infirm people, including those whose health leaves them physically frail.",
+      "analysis_zh": "physically frail 说明体弱；这里与 poor、elderly 并列列举受影响人群。infirm 偏正式，多指持续的身体虚弱。它不等同于 elderly：年长者未必体弱，较年轻者也可能需要照护。",
+      "cloze": "He drew attention to poor, elderly and ______ people, including those whose health leaves them physically frail.",
+      "answer": "infirm",
+      "accepted": [
+        "frail",
+        "sick",
+        "unwell",
+        "ill"
+      ],
+      "hint_zh": "physically frail 说明体弱；这里与 poor、elderly 并列列举受影响人群。",
+      "why_zh": "physically frail 说明体弱；这里与 poor、elderly 并列列举受影响人群。",
+      "imitation": {
+        "background_zh": "社区送药项目",
+        "sentence_en": "Volunteers delivered groceries to infirm residents.",
+        "translation_zh": "志愿者给体弱的居民送去食物杂货。"
+      },
+      "context": {
+        "en": "He drew attention to poor, elderly and infirm people, including those whose health leaves them physically frail.",
+        "zh": "他请大家关注贫困者、老人和体弱者，包括健康状况导致身体虚弱的人。"
+      }
     }
   ],
   "passages": [
@@ -14014,6 +15129,90 @@
       "date": "2026-11-24",
       "title": "Movie vehicle fails to find a buyer",
       "body": "A custom-built Batmobile failed to sell at a Los Angeles {{2026-11-24-batmobile-auction}}. The auction house had hoped for $7m, but bidding {{2026-11-24-batmobile-stalled}} at $3.25m. The vehicle was one of three built for the 1992 film Batman Returns, and its lack of road legality may have {{2026-11-24-batmobile-deterred}} potential buyers."
+    },
+    {
+      "id": "2026-11-10-fbi",
+      "date": "2026-11-10",
+      "title": "A Second Inquiry Into the Nvidia Reports",
+      "body": "The president said he had spoken with Nvidia's chief executive about the reports. Trump described federal investigators looking into the reports in a {{2026-11-10-fbi-parallel}} inquiry, alongside Nvidia's internal review. According to Trump, Huang denied any {{2026-11-10-fbi-awareness}} of a connection between the woman named in the reports and China. That {{2026-11-10-fbi-denial}} was conveyed by the president, rather than presented as an investigative finding."
+    },
+    {
+      "id": "2026-11-10-iran",
+      "date": "2026-11-10",
+      "title": "Washington and Tehran Disagree",
+      "body": "The two sides gave different descriptions of the same negotiations. Trump described the conflict as {{2026-11-10-iran-effectively}} over, meaning he regarded it as finished in practice even without a formal conclusion. After meeting Qatar's prime minister he said negotiations had gained {{2026-11-10-iran-momentum}}, what he presented as a growing push towards a deal. An Iranian official {{2026-11-10-iran-repudiated}} that account, flatly rejecting the claim that the war had ended."
+    },
+    {
+      "id": "2026-11-10-oil",
+      "date": "2026-11-10",
+      "title": "An Oil Company Reopens Talks",
+      "body": "The announcement follows a long absence from the country for the American oil company. ExxonMobil signed a {{2026-11-10-oil-memorandum}} of understanding with Venezuela's government and its state oil company. The document points to possible {{2026-11-10-oil-upstream}} work, the exploration or production side of the oil business, rather than refining and retail. The commitment is only {{2026-11-10-oil-preliminary}}: the document sets out possibilities before any final investment decision."
+    },
+    {
+      "id": "2026-11-10-france",
+      "date": "2026-11-10",
+      "title": "France Investigates Supermarket Disruptions",
+      "body": "The investigation follows disruptions at hundreds of supermarkets. French authorities {{2026-11-10-france-ascribed}} the supermarket incidents to Iran, identifying a suspected source rather than announcing a court judgment. Prosecutors reported substantial food {{2026-11-10-france-spoilage}}, leaving groceries unfit to sell. The Paris prosecutor announced arrest {{2026-11-10-france-warrants}} for three people, authorising their detention rather than declaring them guilty."
+    },
+    {
+      "id": "2026-11-10-congress",
+      "date": "2026-11-10",
+      "title": "A House Member Revives a Resolution",
+      "body": "Massie is seeking a vote on the renewed effort despite opposition from party leaders. Republican congressman Thomas Massie revived articles of {{2026-11-10-congress-impeachment}} against the defence secretary, restarting an effort to bring formal charges in Congress. Party leaders had {{2026-11-10-congress-scuttled}} an earlier effort, deliberately preventing it from going forward in September. The proposal alleges the secretary acted without congressional {{2026-11-10-congress-authorisation}}, the approval lawmakers would have had to provide."
+    },
+    {
+      "id": "2026-11-10-fuel",
+      "date": "2026-11-10",
+      "title": "Russian Fuel Supply Under Strain",
+      "body": "The supply restrictions accompanied renewed disruption to Russian refineries. Rosneft {{2026-11-10-fuel-curbed}} petrol sales, limiting how much could be sold as the refining sector came under pressure. Diplomacy had not produced an energy {{2026-11-10-fuel-armistice}}, a pause in attacks on energy infrastructure. One large refinery makes up around 7% of the country's refining {{2026-11-10-fuel-capacity}}, a measure of how much oil facilities can process."
+    },
+    {
+      "id": "2026-11-10-britain",
+      "date": "2026-11-10",
+      "title": "A Military Base in Britain",
+      "body": "The United States linked the decision to a threat it attributed to Iran. Officials portrayed moving aircraft out of a British base as {{2026-11-10-britain-precautionary}}, a step taken to reduce risk from a possible threat. Some support aircraft were {{2026-11-10-britain-relocated}}, moved to another location rather than merely taken out of service. The threat remained {{2026-11-10-britain-unverified}} in the public reports; the relocation does not itself verify the allegation."
+    },
+    {
+      "id": "2026-11-09-board",
+      "date": "2026-11-09",
+      "title": "A Chipmaker's Internal Review",
+      "body": "This is the company's own review of the reported allegations. Nvidia's directors said they were {{2026-11-09-board-probing}} reports of a possible foreign intelligence effort involving the company's chief executive. Jensen Huang {{2026-11-09-board-recognised}} that he had had an affair, but the admission did not establish the intelligence allegation. The board said it had no reason to believe the {{2026-11-09-board-confidentiality}} of company secrets had been breached."
+    },
+    {
+      "id": "2026-11-09-talks",
+      "date": "2026-11-09",
+      "title": "A Condition for Restraint",
+      "body": "He linked his assessment to talks concerning Iran's nuclear programme and the Strait of Hormuz. Donald Trump said further attacks on Iran were highly unlikely, {{2026-11-09-talks-provided}} negotiations continued to make progress. A {{2026-11-09-talks-resumption}} of fighting would mean hostilities restarting after the present pause. The unpopular war had become a political {{2026-11-09-talks-liability}} for Republican candidates, weakening rather than helping their electoral position."
+    },
+    {
+      "id": "2026-11-09-trade",
+      "date": "2026-11-09",
+      "title": "China Keeps Trade Measures on Hold",
+      "body": "China announced that certain US trade restrictions would remain suspended for another two months. The two-month {{2026-11-09-trade-deferral}} moves the earliest date for the higher duties back, leaving them on the table instead of cancelling them. Certain rare-earth export controls still have {{2026-11-09-trade-waivers}}, limited exceptions that let qualifying exports proceed for now. The announcement keeps a broader trade {{2026-11-09-trade-truce}} in place; the two governments are holding off on escalation without settling every disagreement."
+    },
+    {
+      "id": "2026-11-09-prices",
+      "date": "2026-11-09",
+      "title": "Two Price Measures Diverge",
+      "body": "The October release points to different pressures on producers and consumers. Domestic demand stayed {{2026-11-09-prices-slack}}, with consumer-price growth easing to 0.7% from 0.9% in September. Producers recorded their {{2026-11-09-prices-sharpest}} rise in prices in four years, as the annual increase reached 5.7%. Higher energy prices help explain why factories faced greater {{2026-11-09-prices-input}} costs even as consumer inflation cooled."
+    },
+    {
+      "id": "2026-11-09-hasina",
+      "date": "2026-11-09",
+      "title": "Documents for a Possible Return",
+      "body": "The former leader has requested a passport and identity papers. Sheikh Hasina, the {{2026-11-09-hasina-deposed}} prime minister of Bangladesh, has sought travel papers after an uprising ended her rule. She has been {{2026-11-09-hasina-residing}} in India since losing power, making her home outside Bangladesh for now. A Bangladeshi court sentenced her in her {{2026-11-09-hasina-absence}}; she was not physically present at the proceedings."
+    },
+    {
+      "id": "2026-11-09-records",
+      "date": "2026-11-09",
+      "title": "An Unverified Wartime Estimate",
+      "body": "The group said it used Russian statistical records to form its estimate. The people who released the estimate {{2026-11-09-records-purportedly}} obtained official death-certificate records, but their access and the dataset have not been independently verified. The group described its figure as an {{2026-11-09-records-undercount}}, saying the actual toll could be higher than the records suggested. With little official data being published, the estimate still lacks independent {{2026-11-09-records-substantiation}} from a reliable source."
+    },
+    {
+      "id": "2026-11-09-pope",
+      "date": "2026-11-09",
+      "title": "A Speech in Buenos Aires",
+      "body": "The speech took place with Argentina's president in attendance. Pope Leo's remarks were a {{2026-11-09-pope-veiled}} rebuke: he discussed the impact of budget cuts without directly accusing the president. The Argentine government's {{2026-11-09-pope-austerity}} programme has aimed to restrain public spending through cuts. He drew attention to poor, elderly and {{2026-11-09-pope-infirm}} people, including those whose health leaves them physically frail."
     }
   ]
 }
