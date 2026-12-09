@@ -1,604 +1,611 @@
 {
   "schema_version": 3,
   "edition": {
-    "date": "2026-12-07",
-    "title": "The World in Brief · Contextual Cloze · 7 December 2026",
-    "summary_zh": "七则原创新闻精读及21道单词填空。",
+    "date": "2026-12-08",
+    "title": "The World in Brief · Contextual Cloze · 8 December 2026",
+    "summary_zh": "七则原创新闻精读及21道单词填空，聚焦语义逻辑、法规表达和商业用词。",
     "source_url": "https://www.economist.com/the-world-in-brief",
     "source_label": "The Economist · 订阅邮件学习版",
     "source_mode": "gmail",
     "is_demo": false,
-    "generated_at": "2026-12-08T00:26:31.417Z"
+    "generated_at": "2026-12-09T04:57:13.778Z"
   },
   "items": [
     {
-      "id": "2026-12-07-israel-reins",
-      "date": "2026-12-07",
+      "id": "2026-12-08-funding-appropriations",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "reins",
-      "meaning_zh": "掌控权",
-      "example": "Gadi Eisenkot announced that he was ready to take the reins of a new Israeli government.",
-      "cloze": "Gadi Eisenkot announced that he was ready to take the ______ of a new Israeli government.",
-      "answer": "reins",
+      "expression": "appropriations",
+      "meaning_zh": "法定拨款",
+      "example": "If lawmakers cannot agree on new appropriations to fund federal agencies, President Donald Trump has threatened to stop aid to Ukraine.",
+      "analysis_zh": "fund 与 lawmakers 提供了立法拨款的线索；复数 appropriations 指经立法授权、可用于特定对象的资金。它不是预算预测，也有别于表示付款动作的 payments；空处需要的是国会同意的拨款。",
+      "cloze": "If lawmakers cannot agree on new ______ to fund federal agencies, President Donald Trump has threatened to stop aid to Ukraine.",
+      "answer": "appropriations",
+      "accepted": [
+        "funding"
+      ],
+      "hint_zh": "法定拨款；常用于批准政府部门的支出授权。",
+      "why_zh": "法定拨款；常用于批准政府部门的支出授权。",
+      "imitation": {
+        "background_zh": "下年度预算评审",
+        "sentence_en": "The committee approved new appropriations for railway repairs.",
+        "translation_zh": "委员会批准了用于铁路维修的新拨款。"
+      },
+      "context": {
+        "en": "If lawmakers cannot agree on new appropriations to fund federal agencies, President Donald Trump has threatened to stop aid to Ukraine.",
+        "zh": "如果议员无法就为联邦机构提供资金的新拨款达成一致，美国总统特朗普就可能停止对乌克兰的援助，这是他发出的警告。"
+      }
+    },
+    {
+      "id": "2026-12-08-funding-stationed",
+      "date": "2026-12-08",
+      "type": "word",
+      "expression": "stationed",
+      "meaning_zh": "驻扎的",
+      "example": "He has also raised the possibility of bringing back troops currently stationed overseas, rather than sending out new units.",
+      "analysis_zh": "be stationed 表示人员被派驻在某地执行任务；此处过去分词作为后置定语修饰 troops，相当于 troops that are stationed overseas。overseas 交代驻地，bringing back 则提示这里说的是原先在当地的人员。",
+      "cloze": "He has also raised the possibility of bringing back troops currently ______ overseas, rather than sending out new units.",
+      "answer": "stationed",
+      "accepted": [
+        "deployed",
+        "based"
+      ],
+      "hint_zh": "空处修饰已在海外的部队，表示驻扎状态。",
+      "why_zh": "空处修饰已在海外的部队，表示驻扎状态。",
+      "imitation": {
+        "background_zh": "联合演习行前简报",
+        "sentence_en": "Staff stationed near the border will join remotely.",
+        "translation_zh": "派驻边境附近的人员将远程参加。"
+      },
+      "context": {
+        "en": "He has also raised the possibility of bringing back troops currently stationed overseas, rather than sending out new units.",
+        "zh": "他还提出可能召回目前驻扎在海外的部队，而非派出新部队。"
+      }
+    },
+    {
+      "id": "2026-12-08-funding-drawdown",
+      "date": "2026-12-08",
+      "type": "word",
+      "expression": "drawdown",
+      "meaning_zh": "有组织地缩减",
+      "example": "Any drawdown in the overseas force would mean fewer personnel on the ground, but the announcement sets out a possibility, not a completed move.",
+      "analysis_zh": "drawdown 在军事语境指逐步减少人员或装备，在财经语境还可指资产从峰值回落。此处 fewer personnel on the ground 限定了缩减对象，为局部减员留下空间，不能自行推断所有部队都会撤走。",
+      "cloze": "Any ______ in the overseas force would mean fewer personnel on the ground, but the announcement sets out a possibility, not a completed move.",
+      "answer": "drawdown",
+      "accepted": [
+        "reduction",
+        "decrease",
+        "cut"
+      ],
+      "hint_zh": "fewer personnel 是缩减的释义线索。",
+      "why_zh": "fewer personnel 是缩减的释义线索。",
+      "imitation": {
+        "background_zh": "季度库存会议",
+        "sentence_en": "The team planned a gradual drawdown of spare inventory.",
+        "translation_zh": "团队计划逐步减少备用库存。"
+      },
+      "context": {
+        "en": "Any drawdown in the overseas force would mean fewer personnel on the ground, but the announcement sets out a possibility, not a completed move.",
+        "zh": "如果缩减海外驻军，当地人员就会减少；但声明提出的是一种可能性，并未宣布撤军完成。"
+      }
+    },
+    {
+      "id": "2026-12-08-nvidia-counsel",
+      "date": "2026-12-08",
+      "type": "word",
+      "expression": "counsel",
+      "meaning_zh": "法律顾问",
+      "example": "As Nvidia's general counsel, Tim Teter was questioned about who oversaw the chipmaker's compliance with American export rules.",
+      "analysis_zh": "general counsel 是企业首席法律顾问这一固定头衔，counsel 在这里指人，不指建议。空前 general 与后面的合规问询共同锁定职位；council 表示委员会或理事会，拼写相近但不表示这个岗位。",
+      "cloze": "As Nvidia's general ______, Tim Teter was questioned about who oversaw the chipmaker's compliance with American export rules.",
+      "answer": "counsel",
       "accepted": [],
-      "hint_zh": "掌控权",
-      "analysis_zh": "take the reins of 是源于驾驭马匹的惯用表达，reins 通常用复数，指接手组织或政府的领导权。此处 ready to 限定为准备接掌，后文信任投票尚未完成，因此不能写成已经就任。与 take office 相比，该表达突出掌控和领导责任。",
-      "why_zh": "宣布准备领导新政府，适用 take the reins of。",
+      "hint_zh": "general 与企业身份组成固定法律头衔。",
+      "why_zh": "general 与企业身份组成固定法律头衔。",
       "imitation": {
-        "background_zh": "假设团队换届",
-        "sentence_en": "The deputy director is ready to take the reins of the programme.",
-        "translation_zh": "副总监已准备好接掌该计划。"
+        "background_zh": "合同批注",
+        "sentence_en": "The general counsel reviewed the supply agreement before signing.",
+        "translation_zh": "总法律顾问在签约前审阅了供货协议。"
       },
       "context": {
-        "en": "Gadi Eisenkot announced that he was ready to take the reins of a new Israeli government.",
-        "zh": "加迪·艾森科特宣布已准备好接掌以色列新政府。"
+        "en": "As Nvidia's general counsel, Tim Teter was questioned about who oversaw the chipmaker's compliance with American export rules.",
+        "zh": "身为英伟达总法律顾问，蒂姆·泰特被问到谁负责监督公司遵守美国出口规则。"
       }
     },
     {
-      "id": "2026-12-07-israel-conditional",
-      "date": "2026-12-07",
+      "id": "2026-12-08-nvidia-remit",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "conditional",
-      "meaning_zh": "取决于条件的",
-      "example": "The former general and his allies hold only 48 of 120 seats, so their ability to govern is conditional on winning further parliamentary backing.",
-      "cloze": "The former general and his allies hold only 48 of 120 seats, so their ability to govern is ______ on winning further parliamentary backing.",
-      "answer": "conditional",
+      "expression": "remit",
+      "meaning_zh": "职责范围",
+      "example": "Teter said final accountability fell outside his remit, the formal scope of duties assigned to him.",
+      "analysis_zh": "remit 作名词指个人、组织或委员会获交办的权限及事项范围，常与 within 或 outside 搭配。后面的同位语解释了这个名词；它强调职责边界，比 workload 所指的工作量或 title 所指的头衔更准确。",
+      "cloze": "Teter said final accountability fell outside his ______, the formal scope of duties assigned to him.",
+      "answer": "remit",
       "accepted": [
-        "dependent",
-        "contingent"
+        "mandate",
+        "jurisdiction"
       ],
-      "hint_zh": "取决于条件的",
-      "analysis_zh": "be conditional on 后接名词或动名词，表示某结果须满足前置条件。48席不足半数是可见的逻辑线索。dependent on 强调依赖关系，conditional on 更突出必须满足的要求；不能使用 conditional of。这里没有断言更多支持已经取得。",
-      "why_zh": "席位不足，必须获得额外支持才可能执政。",
+      "hint_zh": "同位语解释此处指被正式交办的职责范围。",
+      "why_zh": "同位语解释此处指被正式交办的职责范围。",
       "imitation": {
-        "background_zh": "假设设备采购审批",
-        "sentence_en": "The purchase is conditional on obtaining regulatory approval.",
-        "translation_zh": "采购须以获得监管批准为条件。"
+        "background_zh": "跨部门分工",
+        "sentence_en": "Supplier qualification falls within the quality team's remit.",
+        "translation_zh": "供应商资格审核属于质量团队的职责范围。"
       },
       "context": {
-        "en": "The former general and his allies hold only 48 of 120 seats, so their ability to govern is conditional on winning further parliamentary backing.",
-        "zh": "这位前将军及其盟友只拥有120席中的48席，因此执政能力取决于获得更多议会支持。"
+        "en": "Teter said final accountability fell outside his remit, the formal scope of duties assigned to him.",
+        "zh": "泰特表示，最终问责超出他的职责范围，也就是正式交由他履行的义务范围。"
       }
     },
     {
-      "id": "2026-12-07-israel-tenure",
-      "date": "2026-12-07",
+      "id": "2026-12-08-nvidia-contradicted",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "tenure",
-      "meaning_zh": "任职期间",
-      "example": "He has a week to win a confidence vote that could end Netanyahu's long tenure as prime minister, although he has not identified his additional supporters.",
-      "cloze": "He has a week to win a confidence vote that could end Netanyahu's long ______ as prime minister, although he has not identified his additional supporters.",
-      "answer": "tenure",
+      "expression": "contradicted",
+      "meaning_zh": "与……矛盾",
+      "example": "That account contradicted the chief executive's earlier description of who was in charge; the conflicting accounts alone do not establish a violation.",
+      "analysis_zh": "contradict 是及物动词，可直接接 account、statement 或 evidence，不需要加 with。分号后的 conflicting accounts 提示这里不是补充说法，而是两种说法冲突；发生冲突和哪一方被证据推翻仍是两件事。",
+      "cloze": "That account ______ the chief executive's earlier description of who was in charge; the conflicting accounts alone do not establish a violation.",
+      "answer": "contradicted",
       "accepted": [
-        "term",
-        "spell",
-        "stint"
+        "challenged",
+        "disputed"
       ],
-      "hint_zh": "任职期间",
-      "analysis_zh": "tenure as prime minister 表示担任某职务的整个期间，尤其适合长期任职的新闻背景。term 常指制度规定的一届任期，stint 或 spell 则可指一段工作经历。could end 说明这是投票可能带来的后果，不能提前认定政权已经交接。",
-      "why_zh": "long 与 as prime minister 指向任职时段。",
+      "hint_zh": "conflicting 指向两个版本的内容互相冲突。",
+      "why_zh": "conflicting 指向两个版本的内容互相冲突。",
       "imitation": {
-        "background_zh": "假设回顾职业发展",
-        "sentence_en": "During her tenure as operations director, she introduced a new planning system.",
-        "translation_zh": "她担任运营总监期间引入了一套新的计划系统。"
+        "background_zh": "库存盘点",
+        "sentence_en": "The inventory count contradicted the figures in the weekly report.",
+        "translation_zh": "盘点结果与周报里的数字相矛盾。"
       },
       "context": {
-        "en": "He has a week to win a confidence vote that could end Netanyahu's long tenure as prime minister, although he has not identified his additional supporters.",
-        "zh": "他有一周时间赢得信任投票，该投票可能结束内塔尼亚胡长期担任总理的局面，不过他尚未说明新增支持者是谁。"
+        "en": "That account contradicted the chief executive's earlier description of who was in charge; the conflicting accounts alone do not establish a violation.",
+        "zh": "这一说法与首席执行官之前对责任归属的描述相冲突；两种说法不一致本身并不能证明存在违规。"
       }
     },
     {
-      "id": "2026-12-07-gaza-corroboration",
-      "date": "2026-12-07",
+      "id": "2026-12-08-tesla-deadlock",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "corroboration",
-      "meaning_zh": "佐证",
-      "example": "Israel said a military commander of Hamas had been killed in a strike, but the group offered no independent corroboration of that account.",
-      "cloze": "Israel said a military commander of Hamas had been killed in a strike, but the group offered no independent ______ of that account.",
-      "answer": "corroboration",
+      "expression": "deadlock",
+      "meaning_zh": "僵局",
+      "example": "The discussions between Tesla and SpaceX ended in deadlock: neither side would accept the other's proposed terms.",
+      "analysis_zh": "deadlock 指各方立场造成的进展停滞，常用 end in deadlock 或 break the deadlock。冒号后给出双方都不肯接受条件这个成因；disagreement 只说明不一致，并不一定意味着谈判已经无法向前。",
+      "cloze": "The discussions between Tesla and SpaceX ended in ______: neither side would accept the other's proposed terms.",
+      "answer": "deadlock",
       "accepted": [
-        "confirmation",
-        "verification",
-        "substantiation"
+        "impasse",
+        "stalemate"
       ],
-      "hint_zh": "佐证",
-      "analysis_zh": "corroboration of an account 指通过另一方陈述或其他证据支持某个说法。no independent 是判断证据状态的关键限定，confirmation 更泛指确认，corroboration 强调佐证来源。该句没有因为缺乏确认就认定以方说法虚假。",
-      "why_zh": "独立证据尚未出现，考查 corroboration of。",
+      "hint_zh": "冒号明确是双方立场把谈判卡住。",
+      "why_zh": "冒号明确是双方立场把谈判卡住。",
       "imitation": {
-        "background_zh": "假设调查质量投诉",
-        "sentence_en": "The auditor sought independent corroboration of the supplier's account.",
-        "translation_zh": "审核员寻求独立证据来佐证供应商的陈述。"
+        "background_zh": "合资方案谈判",
+        "sentence_en": "Talks ended in deadlock over voting rights.",
+        "translation_zh": "双方因表决权问题谈判陷入僵局。"
       },
       "context": {
-        "en": "Israel said a military commander of Hamas had been killed in a strike, but the group offered no independent corroboration of that account.",
-        "zh": "以色列称哈马斯一名军事指挥官在空袭中死亡，但该组织未提供对这一说法的独立佐证。"
+        "en": "The discussions between Tesla and SpaceX ended in deadlock: neither side would accept the other's proposed terms.",
+        "zh": "特斯拉与 SpaceX 的谈判陷入僵局，双方均不愿接受对方提出的条件。"
       }
     },
     {
-      "id": "2026-12-07-gaza-toll",
-      "date": "2026-12-07",
+      "id": "2026-12-08-tesla-appraisal",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "toll",
-      "meaning_zh": "死亡人数",
-      "example": "Palestinian media put the death toll at four after the attack on a residential building.",
-      "cloze": "Palestinian media put the death ______ at four after the attack on a residential building.",
-      "answer": "toll",
+      "expression": "appraisal",
+      "meaning_zh": "价值评估",
+      "example": "A dispute over what the businesses were worth, in other words their financial appraisal, was among the sticking points.",
+      "analysis_zh": "appraisal 指对价值、表现或情况作出的审慎评估，此处 financial appraisal 受前文 what the businesses were worth 限定为估值。它既可指过程也可指形成的判断；与收入或市值不同，不一定能从单一财马报表直接读出。",
+      "cloze": "A dispute over what the businesses were worth, in other words their financial ______, was among the sticking points.",
+      "answer": "appraisal",
       "accepted": [
-        "count",
-        "total"
+        "valuation",
+        "assessment",
+        "evaluation"
       ],
-      "hint_zh": "死亡人数",
-      "analysis_zh": "put the death toll at a number 是报道伤亡数字的固定句型，put 在这里表示估计或认定数值，并非放置。death toll 专指死亡人数，casualty toll 还可能包含伤者。媒体是数字的归因来源，本句没有将其说成独立核验后的统计。",
-      "why_zh": "at four 提供人数线索，death toll 是固定新闻表达。",
+      "hint_zh": "in other words 给出前后同义的估值线索。",
+      "why_zh": "in other words 给出前后同义的估值线索。",
       "imitation": {
-        "background_zh": "假设阅读灾害新闻",
-        "sentence_en": "Local authorities put the death toll at two.",
-        "translation_zh": "当地有关部门称死亡人数为两人。"
+        "background_zh": "设备租购比较",
+        "sentence_en": "An independent appraisal put the equipment's value at $40,000.",
+        "translation_zh": "独立评估给这套设备估值四万美元。"
       },
       "context": {
-        "en": "Palestinian media put the death toll at four after the attack on a residential building.",
-        "zh": "巴勒斯坦媒体称，住宅楼遭袭后死亡人数为四人。"
+        "en": "A dispute over what the businesses were worth, in other words their financial appraisal, was among the sticking points.",
+        "zh": "分歧之一是双方对两家公司价值的判断，也就是对其财务价值的评估。"
       }
     },
     {
-      "id": "2026-12-07-gaza-warning",
-      "date": "2026-12-07",
+      "id": "2026-12-08-tesla-excluded",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "warning",
-      "meaning_zh": "警告；信号",
-      "example": "Netanyahu's remarks about holding Hamas's leaders to account were a warning of further action, rather than an announcement that all had been killed.",
-      "cloze": "Netanyahu's remarks about holding Hamas's leaders to account were a ______ of further action, rather than an announcement that all had been killed.",
-      "answer": "warning",
+      "expression": "excluded",
+      "meaning_zh": "被排除在外",
+      "example": "Elon Musk was excluded from formal bargaining, though he continued to promote the transaction from outside the negotiating process.",
+      "analysis_zh": "exclude someone from something 意为不让某人参与；被动式 was excluded from 突出他被排除，而不是自己选择不参加。though 让外部公开支持与未进入正式程序形成对比。recuse oneself 则通常表示当事人自行回避。",
+      "cloze": "Elon Musk was ______ from formal bargaining, though he continued to promote the transaction from outside the negotiating process.",
+      "answer": "excluded",
       "accepted": [
-        "signal",
-        "indication",
-        "threat"
+        "barred",
+        "prevented"
       ],
-      "hint_zh": "警告；信号",
-      "analysis_zh": "a warning of further action 表示发出后续行动的警告，of 引出预期事件。signal 更中性，threat 强调对目标的不利后果。remarks about holding somebody to account 指追究责任的表态，不能据此推断尚未发生的行动或其具体结果。",
-      "why_zh": "讲话针对未来行动，适合 warning of。",
+      "hint_zh": "from 与程序外继续表态，合起来指被排除。",
+      "why_zh": "from 与程序外继续表态，合起来指被排除。",
       "imitation": {
-        "background_zh": "假设合同履约沟通",
-        "sentence_en": "The letter was a warning of further action if payments remained overdue.",
-        "translation_zh": "该函警告如果款项继续逾期，将采取进一步行动。"
+        "background_zh": "利益冲突处理",
+        "sentence_en": "The supplier was excluded from the scoring meeting.",
+        "translation_zh": "供应商未被允许参加评分会议。"
       },
       "context": {
-        "en": "Netanyahu's remarks about holding Hamas's leaders to account were a warning of further action, rather than an announcement that all had been killed.",
-        "zh": "内塔尼亚胡关于追究哈马斯领导人责任的讲话是进一步行动的警告，并未宣布所有人已被杀死。"
+        "en": "Elon Musk was excluded from formal bargaining, though he continued to promote the transaction from outside the negotiating process.",
+        "zh": "埃隆·马斯克未被允许参与正式谈判，但他仍在谈判程序之外支持这笔交易。"
       }
     },
     {
-      "id": "2026-12-07-markets-clock",
-      "date": "2026-12-07",
+      "id": "2026-12-08-uk-delegated",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "clock",
-      "meaning_zh": "昼夜不停",
-      "example": "American stock exchanges moved to a trading schedule that is almost round the clock, operating for 23 hours on five days each week.",
-      "cloze": "American stock exchanges moved to a trading schedule that is almost round the ______, operating for 23 hours on five days each week.",
-      "answer": "clock",
+      "expression": "delegated",
+      "meaning_zh": "授权的",
+      "example": "The bill envisages some rules being implemented through delegated legislation, under powers passed down from Parliament to ministers.",
+      "analysis_zh": "delegated legislation 指立法机关通过成文法授予权力，再由部长等制定的规则；passed down 是对授权关系的提示。它并不等于没有任何监督，只说明这类规则与议会从头审议的主要立法程序不同。",
+      "cloze": "The bill envisages some rules being implemented through ______ legislation, under powers passed down from Parliament to ministers.",
+      "answer": "delegated",
+      "accepted": [
+        "secondary",
+        "subordinate"
+      ],
+      "hint_zh": "由议会下授权力，构成授权立法这一法律搭配。",
+      "why_zh": "由议会下授权力，构成授权立法这一法律搭配。",
+      "imitation": {
+        "background_zh": "读监管影响说明",
+        "sentence_en": "The ministry can update the schedule through delegated legislation.",
+        "translation_zh": "该部可通过授权立法更新附表。"
+      },
+      "context": {
+        "en": "The bill envisages some rules being implemented through delegated legislation, under powers passed down from Parliament to ministers.",
+        "zh": "法案设想，部分规则可由部长根据议会下放的权力，通过授权立法来执行。"
+      }
+    },
+    {
+      "id": "2026-12-08-uk-harmonise",
+      "date": "2026-12-08",
+      "type": "word",
+      "expression": "harmonise",
+      "meaning_zh": "协调使一致",
+      "example": "One aim is to harmonise food rules with the European Union so that differing standards cause fewer obstacles to trade.",
+      "analysis_zh": "harmonise 在法规语境是让不同制度彼此相容，常见结构为 harmonise rules with another system。目的状语给出减少标准差异的效果。它不像 copy 那样意味着逐字照搬；美式拼写 harmonize 表达相同意思。",
+      "cloze": "One aim is to ______ food rules with the European Union so that differing standards cause fewer obstacles to trade.",
+      "answer": "harmonise",
+      "accepted": [
+        "harmonize",
+        "align",
+        "reconcile",
+        "standardise",
+        "standardize"
+      ],
+      "hint_zh": "标准差异变少，指使两套规则趋于一致。",
+      "why_zh": "标准差异变少，指使两套规则趋于一致。",
+      "imitation": {
+        "background_zh": "供应商体系整合",
+        "sentence_en": "The teams want to harmonise their inspection standards.",
+        "translation_zh": "各团队希望统一各自的检验标准。"
+      },
+      "context": {
+        "en": "One aim is to harmonise food rules with the European Union so that differing standards cause fewer obstacles to trade.",
+        "zh": "其中一个目标是协调与欧盟的食品规则，减少标准差异造成的贸易障碍。"
+      }
+    },
+    {
+      "id": "2026-12-08-uk-enact",
+      "date": "2026-12-08",
+      "type": "word",
+      "expression": "enact",
+      "meaning_zh": "使成为法律",
+      "example": "The vote allows detailed examination to begin; it does not enact the proposal or give it the force of law.",
+      "analysis_zh": "enact 作及物动词，在此指使议案正式成为法律，而不是让它进入辩论。or give it the force of law 在句中用来换一种说法解释前面的动词；实施已生效法律的 implement 与阶段尚早的此处不符。",
+      "cloze": "The vote allows detailed examination to begin; it does not ______ the proposal or give it the force of law.",
+      "answer": "enact",
+      "accepted": [
+        "pass",
+        "adopt"
+      ],
+      "hint_zh": "force of law 提示正式生效而非程序推进。",
+      "why_zh": "force of law 提示正式生效而非程序推进。",
+      "imitation": {
+        "background_zh": "政策跟踪会议",
+        "sentence_en": "The legislature may enact the proposal next spring.",
+        "translation_zh": "立法机关可能在明年春天把提案正式制定为法律。"
+      },
+      "context": {
+        "en": "The vote allows detailed examination to begin; it does not enact the proposal or give it the force of law.",
+        "zh": "这次投票让详细审查得以启动，但并未通过该提案使其成为具有法律效力的法规。"
+      }
+    },
+    {
+      "id": "2026-12-08-aviation-outpace",
+      "date": "2026-12-08",
+      "type": "word",
+      "expression": "outpace",
+      "meaning_zh": "增速超过",
+      "example": "Revenue could rise, but operating costs are expected to outpace it in percentage growth, narrowing the profit margin.",
+      "analysis_zh": "outpace 原意是速度超过，在商业文本中常表示一个指标的增速超过另一个。in percentage growth 强调比较的是增长率而非收入金额；it 指 revenue。but 与 narrowing 一起提示，成本较快上升会挤压利润。",
+      "cloze": "Revenue could rise, but operating costs are expected to ______ it in percentage growth, narrowing the profit margin.",
+      "answer": "outpace",
+      "accepted": [
+        "outstrip",
+        "exceed",
+        "outrun",
+        "surpass"
+      ],
+      "hint_zh": "利润率收窄，需要成本增速超过收入。",
+      "why_zh": "利润率收窄，需要成本增速超过收入。",
+      "imitation": {
+        "background_zh": "工厂成本分析",
+        "sentence_en": "Freight costs continued to outpace sales growth.",
+        "translation_zh": "运费的增速持续超过销售增速。"
+      },
+      "context": {
+        "en": "Revenue could rise, but operating costs are expected to outpace it in percentage growth, narrowing the profit margin.",
+        "zh": "收入可能增加，但预计经营成本的百分比增速更高，从而压缩利润率。"
+      }
+    },
+    {
+      "id": "2026-12-08-aviation-hedging",
+      "date": "2026-12-08",
+      "type": "word",
+      "expression": "hedging",
+      "meaning_zh": "价格对冲",
+      "example": "Fuel price hedging can protect some carriers from increases temporarily, using contracts that lock in prices or limit exposure.",
+      "analysis_zh": "hedging 指用金融合约等手段减少对未来价格变化的敞口。句末的 using contracts 说明了具体工具；预算本身不会改变实际成交价，储油则是实物安排。对冲可减少波动风险，并不保证成本永远较低。",
+      "cloze": "Fuel price ______ can protect some carriers from increases temporarily, using contracts that lock in prices or limit exposure.",
+      "answer": "hedging",
       "accepted": [],
-      "hint_zh": "昼夜不停",
-      "analysis_zh": "round the clock 是固定时间表达，表示昼夜不停地运作；美式还常写 around the clock。almost 与23小时的具体数字相互呼应，说明每天仍有一小时未开放。此处是表语短语，不需要连字符；作名词前定语时通常写 round-the-clock。",
-      "why_zh": "23小时对应 almost round the clock。",
+      "hint_zh": "锁价或限制敞口的合约指价格对冲。",
+      "why_zh": "锁价或限制敞口的合约指价格对冲。",
       "imitation": {
-        "background_zh": "假设工厂设备监控",
-        "sentence_en": "Technicians monitored the production line round the clock during the trial.",
-        "translation_zh": "试产期间技术人员全天候监控制造产线。"
+        "background_zh": "进口采购预算会",
+        "sentence_en": "Currency hedging can reduce uncertainty about next year's import costs.",
+        "translation_zh": "汇率对冲可降低明年进口成本的不确定性。"
       },
       "context": {
-        "en": "American stock exchanges moved to a trading schedule that is almost round the clock, operating for 23 hours on five days each week.",
-        "zh": "美国证券交易所转向近乎全天候的交易安排，每周五天，每天交易23小时。"
+        "en": "Fuel price hedging can protect some carriers from increases temporarily, using contracts that lock in prices or limit exposure.",
+        "zh": "一些航司用锁定价格或限制风险敞口的合约进行燃油价格对冲，可以暂时缓冲涨价。"
       }
     },
     {
-      "id": "2026-12-07-markets-frictions",
-      "date": "2026-12-07",
+      "id": "2026-12-08-aviation-aggregate",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "frictions",
-      "meaning_zh": "摩擦；阻碍",
-      "example": "The reform aims to remove trading frictions for investors in Asia who previously faced inconvenient market hours.",
-      "cloze": "The reform aims to remove trading ______ for investors in Asia who previously faced inconvenient market hours.",
-      "answer": "frictions",
+      "expression": "aggregate",
+      "meaning_zh": "合计的",
+      "example": "The forecast puts the industry's aggregate fuel bill at $438 billion for 2027, a total spanning the carriers it covers.",
+      "analysis_zh": "aggregate 作形容词指把多个组成部分相加所得的总量。a total spanning the carriers 与前文形成同位补充，排除了平均成本和单家航司的数值；同词也可作动词，表示把若干数据汇总。",
+      "cloze": "The forecast puts the industry's ______ fuel bill at $438 billion for 2027, a total spanning the carriers it covers.",
+      "answer": "aggregate",
       "accepted": [
-        "barriers",
-        "obstacles",
-        "constraints",
-        "impediments"
+        "total",
+        "combined",
+        "overall",
+        "collective"
       ],
-      "hint_zh": "摩擦；阻碍",
-      "analysis_zh": "trading frictions 指降低交易便利性的成本或制度障碍，包括时差及交易时段限制。复数形式可以涵盖多种阻碍。barriers 更像明确门槛，frictions 也可描述轻微但持续的交易不便。aims to 表示改革目标，不能据此认定障碍已经消失。",
-      "why_zh": "不便的交易时段是 trading frictions 的具体表现。",
+      "hint_zh": "a total 给出合计而非平均的逻辑。",
+      "why_zh": "a total 给出合计而非平均的逻辑。",
       "imitation": {
-        "background_zh": "假设优化跨境订单",
-        "sentence_en": "A unified ordering system could reduce transaction frictions between partners.",
-        "translation_zh": "统一下单系统可以减少合作伙伴之间的交易摩擦。"
+        "background_zh": "汇总区域预算",
+        "sentence_en": "The aggregate cost of the three trials exceeded our budget.",
+        "translation_zh": "三次试产的总成本超过了预算。"
       },
       "context": {
-        "en": "The reform aims to remove trading frictions for investors in Asia who previously faced inconvenient market hours.",
-        "zh": "改革旨在减少亚洲投资者的交易障碍，他们此前面对不便的市场交易时段。"
+        "en": "The forecast puts the industry's aggregate fuel bill at $438 billion for 2027, a total spanning the carriers it covers.",
+        "zh": "这一预测把2027年行业燃油支出总额估为4,380亿美元，涵盖统计范围内的所有航司。"
       }
     },
     {
-      "id": "2026-12-07-markets-lost",
-      "date": "2026-12-07",
+      "id": "2026-12-08-brazil-fiscal",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "lost",
-      "meaning_zh": "流失的",
-      "example": "By opening the Monday session at 9pm on Sunday in New York, exchanges hope to win back business lost to alternative trading venues.",
-      "cloze": "By opening the Monday session at 9pm on Sunday in New York, exchanges hope to win back business ______ to alternative trading venues.",
-      "answer": "lost",
+      "expression": "fiscal",
+      "meaning_zh": "财政的",
+      "example": "Brazil's new fiscal package addresses both taxation and public spending as the government tries to improve its budget position.",
+      "analysis_zh": "fiscal 在此涉及政府税收、开支及债务；taxation and public spending 是决定性线索。不要与 monetary 混淆，后者通常涉及利率、货币供应或央行操作；financial 的范围更泛，不突出公共预算。",
+      "cloze": "Brazil's new ______ package addresses both taxation and public spending as the government tries to improve its budget position.",
+      "answer": "fiscal",
       "accepted": [
-        "ceded"
+        "budgetary"
       ],
-      "hint_zh": "流失的",
-      "analysis_zh": "business lost to competitors 是过去分词作后置定语，等于 business that was lost to competitors。to 引出夺走业务的竞争方，win back 表示重新获取此前失去的业务。ceded 强调让出份额，lost 更中性。hope to 表示商业目标，不能当成市场份额已经恢复。",
-      "why_zh": "win back 暗示此前流失，lost to 表明流向。",
+      "hint_zh": "税收和公共支出共同指向财政方案。",
+      "why_zh": "税收和公共支出共同指向财政方案。",
       "imitation": {
-        "background_zh": "假设市场拓展",
-        "sentence_en": "The distributor hopes to recover sales lost to cheaper competitors.",
-        "translation_zh": "经销商希望恢复被低价竞争对手夺走的销售额。"
+        "background_zh": "研读国别报告",
+        "sentence_en": "The fiscal plan sets limits on new government spending.",
+        "translation_zh": "该财政计划对政府新增支出设定了上限。"
       },
       "context": {
-        "en": "By opening the Monday session at 9pm on Sunday in New York, exchanges hope to win back business lost to alternative trading venues.",
-        "zh": "通过在纽约当地周日晚九点开启周一交易时段，交易所希望夺回流向其他交易场所的业务。"
+        "en": "Brazil's new fiscal package addresses both taxation and public spending as the government tries to improve its budget position.",
+        "zh": "巴西的新财政方案涉及税收和公共支出，政府希望借此改善预算状况。"
       }
     },
     {
-      "id": "2026-12-07-ukraine-unannounced",
-      "date": "2026-12-07",
+      "id": "2026-12-08-brazil-levy",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "unannounced",
-      "meaning_zh": "事先未公布的",
-      "example": "Volodymyr Zelensky made an unannounced visit to Britain, arriving at a military airbase for talks with the defence secretary.",
-      "cloze": "Volodymyr Zelensky made an ______ visit to Britain, arriving at a military airbase for talks with the defence secretary.",
-      "answer": "unannounced",
+      "expression": "levy",
+      "meaning_zh": "征费",
+      "example": "One proposal is a new levy on large technology companies, an extra charge imposed by the state.",
+      "analysis_zh": "levy 可作名词，指政府或有权机构征收的税款或费用，常用 a levy on 某类产品或机构。句末用 an extra charge 给出解释；charge 也可以是商家收取的费用，levy 则在这段新闻中指公共征收。",
+      "cloze": "One proposal is a new ______ on large technology companies, an extra charge imposed by the state.",
+      "answer": "levy",
       "accepted": [
-        "unexpected",
-        "unscheduled"
+        "tax",
+        "charge",
+        "assessment"
       ],
-      "hint_zh": "事先未公布的",
-      "analysis_zh": "an unannounced visit 指未事先向公众公布的访问，强调消息发布方式。unexpected 强调出乎预料，unscheduled 则暗示不在原先日程内。三个词都能表达报道中的突然访问，但不能推断双方没有提前协调。冠词 an 要求后接元音音素开头的形容词。",
-      "why_zh": "突然到访是 unannounced visit 的语境线索。",
+      "hint_zh": "on 加被征收对象，extra charge 说明词义。",
+      "why_zh": "on 加被征收对象，extra charge 说明词义。",
       "imitation": {
-        "background_zh": "假设工厂现场审查",
-        "sentence_en": "The quality inspector paid an unannounced visit to the warehouse.",
-        "translation_zh": "质量检查员在未事先通知的情况下到访仓库。"
+        "background_zh": "关税影响测算",
+        "sentence_en": "A levy on single-use packaging would raise costs for some exporters.",
+        "translation_zh": "对一次性包装征费会增加部分出口商的成本。"
       },
       "context": {
-        "en": "Volodymyr Zelensky made an unannounced visit to Britain, arriving at a military airbase for talks with the defence secretary.",
-        "zh": "泽连斯基突然访问英国，抵达军事空军基地与国防大臣会谈。"
+        "en": "One proposal is a new levy on large technology companies, an extra charge imposed by the state.",
+        "zh": "其中一项提案是向大型科技公司征收新的税费，即由政府加征的一笔费用。"
       }
     },
     {
-      "id": "2026-12-07-ukraine-manifestation",
-      "date": "2026-12-07",
+      "id": "2026-12-08-brazil-receipts",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "manifestation",
-      "meaning_zh": "具体体现",
-      "example": "The airbase is being used for pilot training, a practical manifestation of Britain's military support for Ukraine.",
-      "cloze": "The airbase is being used for pilot training, a practical ______ of Britain's military support for Ukraine.",
-      "answer": "manifestation",
+      "expression": "receipts",
+      "meaning_zh": "实收收入",
+      "example": "Additional tax receipts would bring more cash into the treasury, but investors still have to judge whether the plan can slow the growth of debt.",
+      "analysis_zh": "tax receipts 在财政语境表示政府实际收到的税款，常以复数出现。treasury 及 bring more cash into 指收入流向；这不是消费者结账后的纸质收据，也不意味着立法一通过就已筹得相应款项。",
+      "cloze": "Additional tax ______ would bring more cash into the treasury, but investors still have to judge whether the plan can slow the growth of debt.",
+      "answer": "receipts",
       "accepted": [
-        "demonstration",
-        "expression",
-        "illustration",
-        "example"
+        "revenues",
+        "revenue",
+        "proceeds",
+        "collections"
       ],
-      "hint_zh": "具体体现",
-      "analysis_zh": "a manifestation of 表示某个抽象现象的具体表现，pilot training 是可见的实际活动，support 是抽象政策。demonstration 强调展示或证明，manifestation 强调通过实际行为表现出来。is being used 是进行时被动语态，说明基地目前承担这一用途。",
-      "why_zh": "实际培训活动体现抽象的军事支持。",
+      "hint_zh": "国库收到的是税收进款，不是收据。",
+      "why_zh": "国库收到的是税收进款，不是收据。",
       "imitation": {
-        "background_zh": "假设讨论供应商合作",
-        "sentence_en": "The shared testing facility is a practical manifestation of the partnership.",
-        "translation_zh": "共享检测设施是合作关系的具体体现。"
+        "background_zh": "准备月度财务汇报",
+        "sentence_en": "Tax receipts fell short of the finance ministry's forecast.",
+        "translation_zh": "税收收入低于财政部的预测。"
       },
       "context": {
-        "en": "The airbase is being used for pilot training, a practical manifestation of Britain's military support for Ukraine.",
-        "zh": "该空军基地正用于飞行员培训，这是英国对乌克兰军事支持的具体体现。"
+        "en": "Additional tax receipts would bring more cash into the treasury, but investors still have to judge whether the plan can slow the growth of debt.",
+        "zh": "新增税收收入会给国库带来更多资金，但投资者仍需判断方案能否减缓债务增长。"
       }
     },
     {
-      "id": "2026-12-07-ukraine-forefront",
-      "date": "2026-12-07",
+      "id": "2026-12-08-rights-unauthorised",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "forefront",
-      "meaning_zh": "最受关注的位置",
-      "example": "His planned meetings at Westminster and Downing Street are intended to keep Ukraine's concerns at the forefront of British political debate.",
-      "cloze": "His planned meetings at Westminster and Downing Street are intended to keep Ukraine's concerns at the ______ of British political debate.",
-      "answer": "forefront",
+      "expression": "unauthorised",
+      "meaning_zh": "未经授权的",
+      "example": "The newspaper says the chatbot developer made unauthorised use of its work, without asking for or obtaining the publisher's permission.",
+      "analysis_zh": "unauthorised 指没有得到权利人或主管方许可，后半句 without asking for or obtaining permission 直接给出语义线索。它描述当事人所称的授权状态，不等于法院已经判定违法；authorized 则与这条线索相反。",
+      "cloze": "The newspaper says the chatbot developer made ______ use of its work, without asking for or obtaining the publisher's permission.",
+      "answer": "unauthorised",
       "accepted": [
-        "centre",
-        "center",
-        "heart"
+        "unauthorized",
+        "unlicensed",
+        "unapproved"
       ],
-      "hint_zh": "最受关注的位置",
-      "analysis_zh": "at the forefront of a debate 表示处于讨论的最前沿或最受关注的位置，forefront 常与 innovation、policy 等名词搭配。centre 或 heart 更突出核心位置。intended to 描述此行目标，依据是总统希望乌克兰继续受到倾听和支持，并不保证会谈产生新承诺。",
-      "why_zh": "keep ... at the forefront of 表示持续维持议题的关注度。",
+      "hint_zh": "没有请求或取得许可，指未经授权。",
+      "why_zh": "没有请求或取得许可，指未经授权。",
       "imitation": {
-        "background_zh": "假设项目风险管理",
-        "sentence_en": "The review kept supply continuity at the forefront of management discussions.",
-        "translation_zh": "评审使供应连续性始终处于管理层讨论的核心。"
+        "background_zh": "企业图片素材审核",
+        "sentence_en": "The guide prohibits unauthorised use of client photographs.",
+        "translation_zh": "这份指南禁止擅自使用客户照片。"
       },
       "context": {
-        "en": "His planned meetings at Westminster and Downing Street are intended to keep Ukraine's concerns at the forefront of British political debate.",
-        "zh": "他计划在威斯敏斯特及唐宁街举行会谈，旨在使乌克兰的关切继续处于英国政治讨论的核心位置。"
+        "en": "The newspaper says the chatbot developer made unauthorised use of its work, without asking for or obtaining the publisher's permission.",
+        "zh": "报社称，聊天机器人的开发方未征询或取得许可就使用其作品。"
       }
     },
     {
-      "id": "2026-12-07-nvidia-unregistered",
-      "date": "2026-12-07",
+      "id": "2026-12-08-rights-corpus",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "unregistered",
-      "meaning_zh": "未经登记的",
-      "example": "CBS reported that investigators were examining whether Alice Huang had acted as an unregistered foreign agent when lobbying for a foreign organisation.",
-      "cloze": "CBS reported that investigators were examining whether Alice Huang had acted as an ______ foreign agent when lobbying for a foreign organisation.",
-      "answer": "unregistered",
-      "accepted": [],
-      "hint_zh": "未经登记的",
-      "analysis_zh": "unregistered foreign agent 指未履行适用登记义务的外国代理人，un 前缀表示缺少注册状态。whether 和 reported 共同限定为媒体报道的调查问题，尚未形成违法认定。registered 是相反状态，不符合调查未登记的核心线索；未经登记也不自动等于间谍罪成立。",
-      "why_zh": "调查重点是可能未履行登记义务。",
-      "imitation": {
-        "background_zh": "假设经销资质审核",
-        "sentence_en": "The compliance team identified an unregistered intermediary in the sales channel.",
-        "translation_zh": "合规团队发现销售渠道中有一个未经登记的中介。"
-      },
-      "context": {
-        "en": "CBS reported that investigators were examining whether Alice Huang had acted as an unregistered foreign agent when lobbying for a foreign organisation.",
-        "zh": "哥伦比亚广播公司报道称，调查人员正在审查黄艾丽丝为外国组织开展游说时是否属于未经登记的外国代理人。"
-      }
-    },
-    {
-      "id": "2026-12-07-nvidia-substantiate",
-      "date": "2026-12-07",
-      "type": "word",
-      "expression": "substantiate",
-      "meaning_zh": "证实；提供依据",
-      "example": "The attorney-general said prosecutors had found nothing to substantiate a criminal accusation against Nvidia's chief executive.",
-      "cloze": "The attorney-general said prosecutors had found nothing to ______ a criminal accusation against Nvidia's chief executive.",
-      "answer": "substantiate",
+      "expression": "corpus",
+      "meaning_zh": "语料库",
+      "example": "According to the claim, the articles formed part of the training corpus, a body of texts fed into the system.",
+      "analysis_zh": "corpus 指为研究、训练或分析汇集的一批文本，常见搭配有 training corpus 或 language corpus。逗号后的 a body of texts 把意义限定为文本集合；model 是训练的对象或结果，不是输入的语料本身。",
+      "cloze": "According to the claim, the articles formed part of the training ______, a body of texts fed into the system.",
+      "answer": "corpus",
       "accepted": [
-        "support",
-        "corroborate",
-        "establish",
-        "justify"
+        "dataset",
+        "collection",
+        "set"
       ],
-      "hint_zh": "证实；提供依据",
-      "analysis_zh": "substantiate an accusation 指用事实或证据支持指控，常用于法律及调查报告。nothing to 后接不定式原形，强调目前没有发现支持指控的材料。support 较广泛，substantiate 强调提供实质依据；没有发现证据不等于证明任何潜在违法行为绝无可能。",
-      "why_zh": "nothing to 与刑事指控形成证据不足的逻辑。",
+      "hint_zh": "a body of texts 为语料库提供了同位释义。",
+      "why_zh": "a body of texts 为语料库提供了同位释义。",
       "imitation": {
-        "background_zh": "假设处理审计争议",
-        "sentence_en": "The reviewer requested documents to substantiate the cost claim.",
-        "translation_zh": "审核人员要求提供文件来证实成本申报。"
+        "background_zh": "准备英文写作工具",
+        "sentence_en": "The small corpus contains anonymised customer feedback.",
+        "translation_zh": "这个小型语料库包含经过匿名处理的客户反馈。"
       },
       "context": {
-        "en": "The attorney-general said prosecutors had found nothing to substantiate a criminal accusation against Nvidia's chief executive.",
-        "zh": "美国司法部长称，检方没有找到能够证实针对英伟达首席执行官刑事指控的材料。"
+        "en": "According to the claim, the articles formed part of the training corpus, a body of texts fed into the system.",
+        "zh": "按原告主张，这些文章成为训练语料库的一部分，即输入系统的成套文本。"
       }
     },
     {
-      "id": "2026-12-07-nvidia-preclude",
-      "date": "2026-12-07",
+      "id": "2026-12-08-rights-infringement",
+      "date": "2026-12-08",
       "type": "word",
-      "expression": "preclude",
-      "meaning_zh": "排除",
-      "example": "That statement does not preclude the possibility of separate export-control breaches, which remain under investigation.",
-      "cloze": "That statement does not ______ the possibility of separate export-control breaches, which remain under investigation.",
-      "answer": "preclude",
+      "expression": "infringement",
+      "meaning_zh": "侵权",
+      "example": "The case alleges copyright infringement; whether copying in this instance breached the publisher's rights is for the court to decide.",
+      "analysis_zh": "copyright infringement 是表示侵犯著作权的固定法律搭配，常跟 alleged 或 sue for 连用。分号后把争议具体化为复制是否侵犯权利。alleges 只说明提起主张，不表示案件已赢，也不能用作法院结论。",
+      "cloze": "The case alleges copyright ______; whether copying in this instance breached the publisher's rights is for the court to decide.",
+      "answer": "infringement",
       "accepted": [
-        "exclude",
-        "eliminate",
-        "negate"
+        "violation",
+        "breach"
       ],
-      "hint_zh": "排除",
-      "analysis_zh": "preclude the possibility of 表示排除某种可能性，preclude 也可接动名词表示阻止某事发生。does not 后用动词原形，后面的 remain under investigation 是不能排除的明确线索。exclude 更常用于排除范围，preclude 在正式论证中强调某结果未被逻辑排除。",
-      "why_zh": "调查继续，故现有表态不能排除其他违规可能。",
+      "hint_zh": "语境把版权争议明确指向未经裁判的侵权指控。",
+      "why_zh": "语境把版权争议明确指向未经裁判的侵权指控。",
       "imitation": {
-        "background_zh": "假设分析产品稳定性异常",
-        "sentence_en": "A passing initial test does not preclude the possibility of long-term degradation.",
-        "translation_zh": "初始测试合格并不能排除长期降解的可能性。"
+        "background_zh": "广告发布前的版权审查",
+        "sentence_en": "The agency reviewed the campaign for possible copyright infringement.",
+        "translation_zh": "代理机构检查了这项宣传活动是否可能侵犯著作权。"
       },
       "context": {
-        "en": "That statement does not preclude the possibility of separate export-control breaches, which remain under investigation.",
-        "zh": "该表态并未排除另有出口管制违规行为的可能性，相关事项仍在调查。"
-      }
-    },
-    {
-      "id": "2026-12-07-gambia-cap",
-      "date": "2026-12-07",
-      "type": "word",
-      "expression": "cap",
-      "meaning_zh": "上限",
-      "example": "Adama Barrow won a third presidential term in the Gambia, where there is no constitutional cap on how many terms a president may serve.",
-      "cloze": "Adama Barrow won a third presidential term in the Gambia, where there is no constitutional ______ on how many terms a president may serve.",
-      "answer": "cap",
-      "accepted": [
-        "limit",
-        "restriction",
-        "ceiling"
-      ],
-      "hint_zh": "上限",
-      "analysis_zh": "a cap on a number 表示对数量设置最高限额，常见于预算、任期及价格政策。on 后接被限制的事项，此处是 how many 引导的名词性从句。limit 更通用，ceiling 强调最高界线。no 明确说明现行制度没有此上限。",
-      "why_zh": "how many terms 指向数量上限，搭配 cap on。",
-      "imitation": {
-        "background_zh": "假设制定项目预算",
-        "sentence_en": "The board imposed a cap on discretionary spending.",
-        "translation_zh": "董事会为可自由支配的支出设置了上限。"
-      },
-      "context": {
-        "en": "Adama Barrow won a third presidential term in the Gambia, where there is no constitutional cap on how many terms a president may serve.",
-        "zh": "阿达马·巴罗赢得冈比亚总统第三个任期，该国宪法未限制总统可以担任多少届。"
-      }
-    },
-    {
-      "id": "2026-12-07-gambia-rule",
-      "date": "2026-12-07",
-      "type": "word",
-      "expression": "rule",
-      "meaning_zh": "统治时期",
-      "example": "He first won power in 2016, bringing to an end the 22-year rule of Yahya Jammeh.",
-      "cloze": "He first won power in 2016, bringing to an end the 22-year ______ of Yahya Jammeh.",
-      "answer": "rule",
-      "accepted": [
-        "reign",
-        "regime"
-      ],
-      "hint_zh": "统治时期",
-      "analysis_zh": "the rule of a leader 表示其掌权统治期间，22-year 是复合形容词，year 使用单数。reign 原多用于君主，也可比喻长期统治；regime 侧重政权或统治体制。bring to an end 是使某段时期终结的固定结构，注意介词 to。",
-      "why_zh": "22-year 和人物姓名共同限定此前统治时期。",
-      "imitation": {
-        "background_zh": "假设阅读历史材料",
-        "sentence_en": "The election brought an end to decades of military rule.",
-        "translation_zh": "这场选举结束了数十年的军事统治。"
-      },
-      "context": {
-        "en": "He first won power in 2016, bringing to an end the 22-year rule of Yahya Jammeh.",
-        "zh": "他于2016年首次赢得选举，结束了叶海亚·贾梅长达22年的统治。"
-      }
-    },
-    {
-      "id": "2026-12-07-gambia-nothing",
-      "date": "2026-12-07",
-      "type": "word",
-      "expression": "nothing",
-      "meaning_zh": "未取得成果",
-      "example": "Although Barrow had campaigned for presidential term limits, his two attempts to get them through parliament came to nothing.",
-      "cloze": "Although Barrow had campaigned for presidential term limits, his two attempts to get them through parliament came to ______.",
-      "answer": "nothing",
-      "accepted": [
-        "naught",
-        "nought"
-      ],
-      "hint_zh": "未取得成果",
-      "analysis_zh": "come to nothing 表示计划或努力最终未产生预期成果，是完整惯用结构。naught 或 nought 可作较少见的书面替换。Although 引出承诺，后半句交代两次尝试失败的反差。不能用 nowhere 直接替换，因为 come to nowhere 不属于这一固定表达。",
-      "why_zh": "前有改革承诺，后有两次未成功，考查 come to nothing。",
-      "imitation": {
-        "background_zh": "假设跨部门方案评审",
-        "sentence_en": "The initial negotiations came to nothing because neither side could agree on payment terms.",
-        "translation_zh": "由于双方无法就付款条件达成一致，最初的谈判未取得成果。"
-      },
-      "context": {
-        "en": "Although Barrow had campaigned for presidential term limits, his two attempts to get them through parliament came to nothing.",
-        "zh": "尽管巴罗曾竞选承诺推动总统任期限制，但两次推动议会通过的尝试均告失败。"
-      }
-    },
-    {
-      "id": "2026-12-07-tiger-bait",
-      "date": "2026-12-07",
-      "type": "word",
-      "expression": "bait",
-      "meaning_zh": "诱饵",
-      "example": "Forest officials in Tamil Nadu used goats and blood as bait in an effort to draw an escaped tiger back towards a zoo.",
-      "cloze": "Forest officials in Tamil Nadu used goats and blood as ______ in an effort to draw an escaped tiger back towards a zoo.",
-      "answer": "bait",
-      "accepted": [
-        "lures",
-        "attractants"
-      ],
-      "hint_zh": "诱饵",
-      "analysis_zh": "use something as bait 指用某物作诱饵以吸引目标，bait 在此通常为不可数名词，也可比喻吸引人的条件。lures 或 attractants 是复数可数替代。in an effort to 表明这是搜寻措施的目的，不能据此认定老虎已经被诱回。",
-      "why_zh": "draw ... back 与诱捕措施明确对应 bait。",
-      "imitation": {
-        "background_zh": "假设观察钓鱼活动",
-        "sentence_en": "The anglers used worms as bait.",
-        "translation_zh": "钓鱼者使用蚯蚓作为鱼饵。"
-      },
-      "context": {
-        "en": "Forest officials in Tamil Nadu used goats and blood as bait in an effort to draw an escaped tiger back towards a zoo.",
-        "zh": "泰米尔纳德邦林业人员使用山羊和血液作为诱饵，试图将逃脱的老虎引回动物园附近。"
-      }
-    },
-    {
-      "id": "2026-12-07-tiger-enclosure",
-      "date": "2026-12-07",
-      "type": "word",
-      "expression": "enclosure",
-      "meaning_zh": "围栏；圈养空间",
-      "example": "Military personnel and drones joined the search for T37, which had broken out of its enclosure on Saturday.",
-      "cloze": "Military personnel and drones joined the search for T37, which had broken out of its ______ on Saturday.",
-      "answer": "enclosure",
-      "accepted": [
-        "cage",
-        "pen"
-      ],
-      "hint_zh": "围栏；圈养空间",
-      "analysis_zh": "break out of an enclosure 表示从限制活动的围栏或圈养空间逃脱，enclosure 指有边界的封闭区域，不限定材质。cage 更具体指笼子，pen 多指牲畜围栏。had broken out 用过去完成时说明逃脱发生于搜寻之前。",
-      "why_zh": "broken out of 和动物园背景限定圈养空间。",
-      "imitation": {
-        "background_zh": "假设参观野生动物园",
-        "sentence_en": "Visitors watched the animals from outside the enclosure.",
-        "translation_zh": "游客在围栏外观察动物。"
-      },
-      "context": {
-        "en": "Military personnel and drones joined the search for T37, which had broken out of its enclosure on Saturday.",
-        "zh": "军方人员和无人机参与搜寻T37，这只老虎于周六逃出了圈养空间。"
-      }
-    },
-    {
-      "id": "2026-12-07-tiger-captivity",
-      "date": "2026-12-07",
-      "type": "word",
-      "expression": "captivity",
-      "meaning_zh": "圈养状态",
-      "example": "The tiger had been taken into captivity in September following reports that it had killed two people in the state.",
-      "cloze": "The tiger had been taken into ______ in September following reports that it had killed two people in the state.",
-      "answer": "captivity",
-      "accepted": [],
-      "hint_zh": "圈养状态",
-      "analysis_zh": "take an animal into captivity 表示使野生动物进入受人类控制的圈养状态，captivity 是不可数名词，常搭配 in captivity。custody 多用于人员或法律监管，不如 captivity 适合野生动物。following reports that 保留致死事件的消息归因，避免写成亲自核实的事实。",
-      "why_zh": "野生动物被送入动物园，适合 into captivity。",
-      "imitation": {
-        "background_zh": "假设阅读动物保护报道",
-        "sentence_en": "The injured bird was kept in captivity until it recovered.",
-        "translation_zh": "受伤的鸟被暂时圈养直至康复。"
-      },
-      "context": {
-        "en": "The tiger had been taken into captivity in September following reports that it had killed two people in the state.",
-        "zh": "据报道该老虎曾在该邦造成两人死亡，随后于九月被圈养。"
+        "en": "The case alleges copyright infringement; whether copying in this instance breached the publisher's rights is for the court to decide.",
+        "zh": "这起案件提出了侵犯著作权的指控；本案中的复制是否侵犯出版商的权利将由法院判断。"
       }
     }
   ],
   "passages": [
     {
-      "id": "2026-12-07-israel",
-      "date": "2026-12-07",
-      "title": "Eisenkot approaches a crucial parliamentary vote",
-      "body": "Gadi Eisenkot announced that he was ready to take the {{2026-12-07-israel-reins}} of a new Israeli government. The former general and his allies hold only 48 of 120 seats, so their ability to govern is {{2026-12-07-israel-conditional}} on winning further parliamentary backing. He has a week to win a confidence vote that could end Netanyahu's long {{2026-12-07-israel-tenure}} as prime minister, although he has not identified his additional supporters."
+      "id": "2026-12-08-funding",
+      "date": "2026-12-08",
+      "title": "A US Spending Deadline",
+      "body": "The warning turns on whether Congress can pass a funding bill this week. If lawmakers cannot agree on new {{2026-12-08-funding-appropriations}} to fund federal agencies, President Donald Trump has threatened to stop aid to Ukraine. He has also raised the possibility of bringing back troops currently {{2026-12-08-funding-stationed}} overseas, rather than sending out new units. Any {{2026-12-08-funding-drawdown}} in the overseas force would mean fewer personnel on the ground, but the announcement sets out a possibility, not a completed move."
     },
     {
-      "id": "2026-12-07-gaza",
-      "date": "2026-12-07",
-      "title": "Israel reports a strike in Gaza City",
-      "body": "Israel said a military commander of Hamas had been killed in a strike, but the group offered no independent {{2026-12-07-gaza-corroboration}} of that account. Palestinian media put the death {{2026-12-07-gaza-toll}} at four after the attack on a residential building. Netanyahu's remarks about holding Hamas's leaders to account were a {{2026-12-07-gaza-warning}} of further action, rather than an announcement that all had been killed."
+      "id": "2026-12-08-nvidia",
+      "date": "2026-12-08",
+      "title": "Inside a Congressional Inquiry",
+      "body": "The interview was made public after the questioning took place behind closed doors. As Nvidia's general {{2026-12-08-nvidia-counsel}}, Tim Teter was questioned about who oversaw the chipmaker's compliance with American export rules. Teter said final accountability fell outside his {{2026-12-08-nvidia-remit}}, the formal scope of duties assigned to him. That account {{2026-12-08-nvidia-contradicted}} the chief executive's earlier description of who was in charge; the conflicting accounts alone do not establish a violation."
     },
     {
-      "id": "2026-12-07-markets",
-      "date": "2026-12-07",
-      "title": "US exchanges extend the trading day",
-      "body": "American stock exchanges moved to a trading schedule that is almost round the {{2026-12-07-markets-clock}}, operating for 23 hours on five days each week. The reform aims to remove trading {{2026-12-07-markets-frictions}} for investors in Asia who previously faced inconvenient market hours. By opening the Monday session at 9pm on Sunday in New York, exchanges hope to win back business {{2026-12-07-markets-lost}} to alternative trading venues."
+      "id": "2026-12-08-tesla",
+      "date": "2026-12-08",
+      "title": "Two Companies Walk Away",
+      "body": "Without agreement on those terms, the potential combination will not go ahead. The discussions between Tesla and SpaceX ended in {{2026-12-08-tesla-deadlock}}: neither side would accept the other's proposed terms. A dispute over what the businesses were worth, in other words their financial {{2026-12-08-tesla-appraisal}}, was among the sticking points. Elon Musk was {{2026-12-08-tesla-excluded}} from formal bargaining, though he continued to promote the transaction from outside the negotiating process."
     },
     {
-      "id": "2026-12-07-ukraine",
-      "date": "2026-12-07",
-      "title": "Zelensky travels to Britain for talks",
-      "body": "Volodymyr Zelensky made an {{2026-12-07-ukraine-unannounced}} visit to Britain, arriving at a military airbase for talks with the defence secretary. The airbase is being used for pilot training, a practical {{2026-12-07-ukraine-manifestation}} of Britain's military support for Ukraine. His planned meetings at Westminster and Downing Street are intended to keep Ukraine's concerns at the {{2026-12-07-ukraine-forefront}} of British political debate."
+      "id": "2026-12-08-uk",
+      "date": "2026-12-08",
+      "title": "A Vote on Relations with Brussels",
+      "body": "The House of Commons agreed to give the European Partnership Bill a second reading. The bill envisages some rules being implemented through {{2026-12-08-uk-delegated}} legislation, under powers passed down from Parliament to ministers. One aim is to {{2026-12-08-uk-harmonise}} food rules with the European Union so that differing standards cause fewer obstacles to trade. The vote allows detailed examination to begin; it does not {{2026-12-08-uk-enact}} the proposal or give it the force of law."
     },
     {
-      "id": "2026-12-07-nvidia",
-      "date": "2026-12-07",
-      "title": "US authorities examine foreign lobbying allegations",
-      "body": "CBS reported that investigators were examining whether Alice Huang had acted as an {{2026-12-07-nvidia-unregistered}} foreign agent when lobbying for a foreign organisation. The attorney-general said prosecutors had found nothing to {{2026-12-07-nvidia-substantiate}} a criminal accusation against Nvidia's chief executive. That statement does not {{2026-12-07-nvidia-preclude}} the possibility of separate export-control breaches, which remain under investigation."
+      "id": "2026-12-08-aviation",
+      "date": "2026-12-08",
+      "title": "Cost Pressure at Airlines",
+      "body": "The industry group puts collective airline profit at $13.9 billion next year, even as it expects passenger numbers to rise. Revenue could rise, but operating costs are expected to {{2026-12-08-aviation-outpace}} it in percentage growth, narrowing the profit margin. Fuel price {{2026-12-08-aviation-hedging}} can protect some carriers from increases temporarily, using contracts that lock in prices or limit exposure. The forecast puts the industry's {{2026-12-08-aviation-aggregate}} fuel bill at $438 billion for 2027, a total spanning the carriers it covers."
     },
     {
-      "id": "2026-12-07-gambia",
-      "date": "2026-12-07",
-      "title": "Barrow wins another presidential election",
-      "body": "Adama Barrow won a third presidential term in the Gambia, where there is no constitutional {{2026-12-07-gambia-cap}} on how many terms a president may serve. He first won power in 2016, bringing to an end the 22-year {{2026-12-07-gambia-rule}} of Yahya Jammeh. Although Barrow had campaigned for presidential term limits, his two attempts to get them through parliament came to {{2026-12-07-gambia-nothing}}."
+      "id": "2026-12-08-brazil",
+      "date": "2026-12-08",
+      "title": "A New Plan in Brasília",
+      "body": "The package also considers measures involving banks, alongside proposals on government expenditure. Brazil's new {{2026-12-08-brazil-fiscal}} package addresses both taxation and public spending as the government tries to improve its budget position. One proposal is a new {{2026-12-08-brazil-levy}} on large technology companies, an extra charge imposed by the state. Additional tax {{2026-12-08-brazil-receipts}} would bring more cash into the treasury, but investors still have to judge whether the plan can slow the growth of debt."
     },
     {
-      "id": "2026-12-07-tiger",
-      "date": "2026-12-07",
-      "title": "Search continues for a tiger in Tamil Nadu",
-      "body": "Forest officials in Tamil Nadu used goats and blood as {{2026-12-07-tiger-bait}} in an effort to draw an escaped tiger back towards a zoo. Military personnel and drones joined the search for T37, which had broken out of its {{2026-12-07-tiger-enclosure}} on Saturday. The tiger had been taken into {{2026-12-07-tiger-captivity}} in September following reports that it had killed two people in the state."
+      "id": "2026-12-08-rights",
+      "date": "2026-12-08",
+      "title": "A Publisher Takes Grok to Court",
+      "body": "The New York Times brought the suit against SpaceX's artificial-intelligence unit, which develops Grok. The newspaper says the chatbot developer made {{2026-12-08-rights-unauthorised}} use of its work, without asking for or obtaining the publisher's permission. According to the claim, the articles formed part of the training {{2026-12-08-rights-corpus}}, a body of texts fed into the system. The case alleges copyright {{2026-12-08-rights-infringement}}; whether copying in this instance breached the publisher's rights is for the court to decide."
     }
   ]
 }
