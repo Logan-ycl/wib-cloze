@@ -2,6 +2,514 @@
   "schema_version": 3,
   "items": [
     {
+      "id": "2026-12-11-israel-confidence",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "confidence",
+      "meaning_zh": "信任（议会对政府的正式支持）",
+      "example": "A parliamentary confidence vote gave Gadi Eisenkot the backing he needed to take office.",
+      "analysis_zh": "在议会报道中，confidence 修饰 vote，问的是政府有没有足够支持继续执政；相反的制度用语是 vote of no confidence。 后面的 take office 指向执政资格，而非个人信心。",
+      "cloze": "A parliamentary ______ vote gave Gadi Eisenkot the backing he needed to take office.",
+      "answer": "confidence",
+      "accepted": [],
+      "hint_zh": "后面的 take office 指向执政资格，而非个人信心。",
+      "why_zh": "后面的 take office 指向执政资格，而非个人信心。",
+      "imitation": {
+        "background_zh": "预测新内阁能否上任",
+        "sentence_en": "The new cabinet faces a confidence vote on Monday.",
+        "translation_zh": "新内阁将于周一面对信任投票。"
+      },
+      "context": {
+        "en": "A parliamentary confidence vote gave Gadi Eisenkot the backing he needed to take office.",
+        "zh": "议会的信任投票让加迪·艾森科特获得了就任所需的支持。"
+      }
+    },
+    {
+      "id": "2026-12-11-israel-toppled",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "toppled",
+      "meaning_zh": "使下台",
+      "example": "The result toppled a leader who had held the job for nearly nineteen years across several terms.",
+      "analysis_zh": "topple 的字面义是使直立的物体倒下，政治用法则明确说领导者失去权位。challenge 只意味着发起挑战，不给出结果。 主语是已经出炉的投票结果，宾语是原掌权者。",
+      "cloze": "The result ______ a leader who had held the job for nearly nineteen years across several terms.",
+      "answer": "toppled",
+      "accepted": [
+        "ousted"
+      ],
+      "hint_zh": "主语是已经出炉的投票结果，宾语是原掌权者。",
+      "why_zh": "主语是已经出炉的投票结果，宾语是原掌权者。",
+      "imitation": {
+        "background_zh": "讨论股东投票的结果",
+        "sentence_en": "The revolt toppled the company's longtime chair.",
+        "translation_zh": "股东的反对行动使任职多年的董事长下台。"
+      },
+      "context": {
+        "en": "The result toppled a leader who had held the job for nearly nineteen years across several terms.",
+        "zh": "这一结果使一名累计执政约十九年的领导人失去职位。"
+      }
+    },
+    {
+      "id": "2026-12-11-israel-extended",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "extended",
+      "meaning_zh": "正式发出（邀请）",
+      "example": "Washington signalled a willingness to work with the new government when the US president extended an invitation to visit.",
+      "analysis_zh": "extend 与 invitation 搭配意思是发出邀请，而不是延长访问；如果说延长访问，作直接宾语的通常是 visit 本身。 to visit 交代邀请的内容，别把它当成被延长的事情。",
+      "cloze": "Washington signalled a willingness to work with the new government when the US president ______ an invitation to visit.",
+      "answer": "extended",
+      "accepted": [
+        "issued"
+      ],
+      "hint_zh": "to visit 交代邀请的内容，别把它当成被延长的事情。",
+      "why_zh": "to visit 交代邀请的内容，别把它当成被延长的事情。",
+      "imitation": {
+        "background_zh": "邀请海外供应商来厂",
+        "sentence_en": "We extended an invitation to the supplier's quality team.",
+        "translation_zh": "我们向供应商质量团队发出了邀请。"
+      },
+      "context": {
+        "en": "Washington signalled a willingness to work with the new government when the US president extended an invitation to visit.",
+        "zh": "美国总统发出访问邀请，表明华盛顿愿意与新政府合作。"
+      }
+    },
+    {
+      "id": "2026-12-11-chips-smuggling",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "smuggling",
+      "meaning_zh": "走私",
+      "example": "Nvidia says retaining control of rented chips could help curb smuggling by making illicit cross-border transfers harder to hide.",
+      "analysis_zh": "smuggling 是不可数名词，作 curb 的宾语。和普通的 shipping 相比，它不单是运输，而是强调未经许可、隐蔽跨境的行为。 抓住 illicit 和 cross-border 两个限制。",
+      "cloze": "Nvidia says retaining control of rented chips could help curb ______ by making illicit cross-border transfers harder to hide.",
+      "answer": "smuggling",
+      "accepted": [],
+      "hint_zh": "抓住 illicit 和 cross-border 两个限制。",
+      "why_zh": "抓住 illicit 和 cross-border 两个限制。",
+      "imitation": {
+        "background_zh": "讨论昂贵货物留痕的用处",
+        "sentence_en": "Better records can make it harder to conceal smuggling.",
+        "translation_zh": "更完善的记录可以让走私更难掩盖。"
+      },
+      "context": {
+        "en": "Nvidia says retaining control of rented chips could help curb smuggling by making illicit cross-border transfers harder to hide.",
+        "zh": "英伟达称，保留对出租芯片的控制有助于遏制走私，因为会让非法跨境转移更难掩藏。"
+      }
+    },
+    {
+      "id": "2026-12-11-chips-testified",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "testified",
+      "meaning_zh": "作证；在听证会上陈述",
+      "example": "The company's chief executive testified before lawmakers, making an on-the-record statement about the proposal.",
+      "analysis_zh": "testify before 可接听取证词的议会机构或人员。相比 spoke，它强调发言属于正式证词，而不是随意交换意见。 before lawmakers 与 on-the-record 一起锁定正式听证语境。",
+      "cloze": "The company's chief executive ______ before lawmakers, making an on-the-record statement about the proposal.",
+      "answer": "testified",
+      "accepted": [],
+      "hint_zh": "before lawmakers 与 on-the-record 一起锁定正式听证语境。",
+      "why_zh": "before lawmakers 与 on-the-record 一起锁定正式听证语境。",
+      "imitation": {
+        "background_zh": "转述一次听证会",
+        "sentence_en": "The director testified before the committee about the delays.",
+        "translation_zh": "主管在委员会面前就延误作证。"
+      },
+      "context": {
+        "en": "The company's chief executive testified before lawmakers, making an on-the-record statement about the proposal.",
+        "zh": "公司首席执行官在议员面前作证，正式说明了该方案。"
+      }
+    },
+    {
+      "id": "2026-12-11-chips-reckons",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "reckons",
+      "meaning_zh": "估计；认为",
+      "example": "The company reckons that owning the equipment will leave it better able to track where the chips go.",
+      "analysis_zh": "reckon that 引出的内容是根据现有判断作出的估计，不表示已经验证。它在英式报道中较常见，语气比 assert 平和，也不像 know 那样表示确定。 这一句是公司的预判，不是已经实现的效果。",
+      "cloze": "The company ______ that owning the equipment will leave it better able to track where the chips go.",
+      "answer": "reckons",
+      "accepted": [
+        "thinks",
+        "believes"
+      ],
+      "hint_zh": "这一句是公司的预判，不是已经实现的效果。",
+      "why_zh": "这一句是公司的预判，不是已经实现的效果。",
+      "imitation": {
+        "background_zh": "估算产线就绪时间",
+        "sentence_en": "Our planner reckons that the new line will be ready by June.",
+        "translation_zh": "我们的计划员估计，新产线到六月就能就绪。"
+      },
+      "context": {
+        "en": "The company reckons that owning the equipment will leave it better able to track where the chips go.",
+        "zh": "该公司认为，保留设备所有权能让它更好地跟踪芯片的去向。"
+      }
+    },
+    {
+      "id": "2026-12-11-markets-basket",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "basket",
+      "meaning_zh": "一篮子；用于综合比较的一组资产",
+      "example": "The dollar climbed against a basket of major currencies, an aggregate benchmark rather than a single exchange rate.",
+      "analysis_zh": "basket of currencies 是金融搭配，指一组用于综合比较的货币。pair 通常只有两种货币，不能表达这个基准的组合性质。 后面的 aggregate benchmark 把货币组合与单一汇率区分开。",
+      "cloze": "The dollar climbed against a ______ of major currencies, an aggregate benchmark rather than a single exchange rate.",
+      "answer": "basket",
+      "accepted": [],
+      "hint_zh": "后面的 aggregate benchmark 把货币组合与单一汇率区分开。",
+      "why_zh": "后面的 aggregate benchmark 把货币组合与单一汇率区分开。",
+      "imitation": {
+        "background_zh": "和同事说明美元观察指标",
+        "sentence_en": "We track the dollar against a basket of currencies rather than the euro alone.",
+        "translation_zh": "我们跟踪美元相对于一篮子货币的变化，而不是只看欧元。"
+      },
+      "context": {
+        "en": "The dollar climbed against a basket of major currencies, an aggregate benchmark rather than a single exchange rate.",
+        "zh": "美元相对于一篮子主要货币走强；这里比较的是综合基准，而非单一汇率。"
+      }
+    },
+    {
+      "id": "2026-12-11-markets-stubborn",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "stubborn",
+      "meaning_zh": "顽固的；迟迟不缓解的",
+      "example": "The central bank raised rates because inflation proved stubborn, staying high despite attempts to cool it.",
+      "analysis_zh": "stubborn 描写问题难以消退，强调此前的措施未奏效。steady 只说相对稳定，high 则只是说明水位高，不包含克服起来有阻力的含义。 读到 despite 后面的降温措施，才能判断为什么不是单纯的 high。",
+      "cloze": "The central bank raised rates because inflation proved ______, staying high despite attempts to cool it.",
+      "answer": "stubborn",
+      "accepted": [
+        "persistent"
+      ],
+      "hint_zh": "读到 despite 后面的降温措施，才能判断为什么不是单纯的 high。",
+      "why_zh": "读到 despite 后面的降温措施，才能判断为什么不是单纯的 high。",
+      "imitation": {
+        "background_zh": "讨论迟迟不降的退货率",
+        "sentence_en": "Returns proved stubborn even after we changed the packaging.",
+        "translation_zh": "即使换了包装，退货问题还是迟迟未见改善。"
+      },
+      "context": {
+        "en": "The central bank raised rates because inflation proved stubborn, staying high despite attempts to cool it.",
+        "zh": "由于此前的降温尝试未能让通胀回落，央行加息。"
+      }
+    },
+    {
+      "id": "2026-12-11-markets-strengthening",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "strengthening",
+      "meaning_zh": "走强；增强",
+      "example": "That strengthening of the dollar did not extend to technology shares, which fell instead.",
+      "analysis_zh": "strengthening 是表示变化过程的名词。后接 of the dollar 说明发生变化的是美元；strength 也能表示强势，却不一定说明价格确实往上走。 先用 instead 确认两个市场方向相反，再判断词义。",
+      "cloze": "That ______ of the dollar did not extend to technology shares, which fell instead.",
+      "answer": "strengthening",
+      "accepted": [
+        "appreciation"
+      ],
+      "hint_zh": "先用 instead 确认两个市场方向相反，再判断词义。",
+      "why_zh": "先用 instead 确认两个市场方向相反，再判断词义。",
+      "imitation": {
+        "background_zh": "向同事说明汇率和销售未必同步",
+        "sentence_en": "The strengthening of the local currency did not lift sales.",
+        "translation_zh": "本币走强并没有推高销量。"
+      },
+      "context": {
+        "en": "That strengthening of the dollar did not extend to technology shares, which fell instead.",
+        "zh": "美元走强并未带动科技股，后者反而下跌。"
+      }
+    },
+    {
+      "id": "2026-12-11-uk-gains",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "gains",
+      "meaning_zh": "增长；增量",
+      "example": "Small gains in production and construction could not make up for a decline in services.",
+      "analysis_zh": "gains 在此指统计上的正增量，不是利润。make up for a decline 需要正负两个方向的变化；填 losses 虽有同样的复数形式，却不能表达抵消。 要用后半句的 decline 反推空格的方向。",
+      "cloze": "Small ______ in production and construction could not make up for a decline in services.",
+      "answer": "gains",
+      "accepted": [
+        "increases"
+      ],
+      "hint_zh": "要用后半句的 decline 反推空格的方向。",
+      "why_zh": "要用后半句的 decline 反推空格的方向。",
+      "imitation": {
+        "background_zh": "解释两条产品线为什么未填平销售缺口",
+        "sentence_en": "Small gains in two product lines could not make up for the loss of a big order.",
+        "translation_zh": "两条产品线的小幅增长没有弥补失去一个大订单的影响。"
+      },
+      "context": {
+        "en": "Small gains in production and construction could not make up for a decline in services.",
+        "zh": "生产和建筑业的小幅增长不足以弥补服务业的下滑。"
+      }
+    },
+    {
+      "id": "2026-12-11-uk-dip",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "dip",
+      "meaning_zh": "小幅下滑；短时回落",
+      "example": "The small dip in services was enough to leave the overall economy flat that month.",
+      "analysis_zh": "dip 强调幅度不大，有时也暗示回落是暂时的。collapse 会让读者以为服务业严重崩跌，与 small 以及总体仅仅持平的语气不合。 从 small 和 flat 判断跌幅措辞的力度。",
+      "cloze": "The small ______ in services was enough to leave the overall economy flat that month.",
+      "answer": "dip",
+      "accepted": [
+        "decline",
+        "drop"
+      ],
+      "hint_zh": "从 small 和 flat 判断跌幅措辞的力度。",
+      "why_zh": "从 small 和 flat 判断跌幅措辞的力度。",
+      "imitation": {
+        "background_zh": "说明节前排产的小波动",
+        "sentence_en": "There was a brief dip in output before the holiday rush.",
+        "translation_zh": "节日旺季到来前，产量一度小幅下滑。"
+      },
+      "context": {
+        "en": "The small dip in services was enough to leave the overall economy flat that month.",
+        "zh": "服务业虽只小幅下滑，当月整体经济却因此没有增长。"
+      }
+    },
+    {
+      "id": "2026-12-11-uk-booming",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "booming",
+      "meaning_zh": "蓬勃发展的；高速扩张的",
+      "example": "The longer view was brighter, thanks in part to a booming AI sector expanding at a rapid pace.",
+      "analysis_zh": "booming 在此作前置形容词，强调行业扩张旺盛。emerging 指行业处于新兴阶段，不必然意味着活动繁荣或增长很快。 at a rapid pace 给出的是速度线索，而不是行业年龄。",
+      "cloze": "The longer view was brighter, thanks in part to a ______ AI sector expanding at a rapid pace.",
+      "answer": "booming",
+      "accepted": [
+        "thriving"
+      ],
+      "hint_zh": "at a rapid pace 给出的是速度线索，而不是行业年龄。",
+      "why_zh": "at a rapid pace 给出的是速度线索，而不是行业年龄。",
+      "imitation": {
+        "background_zh": "介绍一个带动就业的新产业",
+        "sentence_en": "A booming battery industry brought new jobs to the region.",
+        "translation_zh": "蓬勃发展的电池行业给当地带来了新岗位。"
+      },
+      "context": {
+        "en": "The longer view was brighter, thanks in part to a booming AI sector expanding at a rapid pace.",
+        "zh": "拉长时间看情况更好，部分得益于快速扩张的人工智能行业。"
+      }
+    },
+    {
+      "id": "2026-12-11-ukraine-brutal",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "brutal",
+      "meaning_zh": "残酷的；猛烈的",
+      "example": "Ukraine's president called the strikes in Zaporizhia brutal, underscoring the severity of the violence.",
+      "analysis_zh": "brutal 不只交代强度，还传达对残酷暴力的评价。call something 加形容词是在给事件定性。intense 主要说明激烈程度，不必然带有谴责。 underscoring the severity 说明这不是中性的程度描述。",
+      "cloze": "Ukraine's president called the strikes in Zaporizhia ______, underscoring the severity of the violence.",
+      "answer": "brutal",
+      "accepted": [],
+      "hint_zh": "underscoring the severity 说明这不是中性的程度描述。",
+      "why_zh": "underscoring the severity 说明这不是中性的程度描述。",
+      "imitation": {
+        "background_zh": "评论球队赛季开局",
+        "sentence_en": "It was a brutal start to the season, with three losses in a week.",
+        "translation_zh": "赛季开局相当残酷，一周内就输了三场。"
+      },
+      "context": {
+        "en": "Ukraine's president called the strikes in Zaporizhia brutal, underscoring the severity of the violence.",
+        "zh": "乌克兰总统称扎波罗热遭受的袭击残酷，强调了暴力的严重性。"
+      }
+    },
+    {
+      "id": "2026-12-11-ukraine-reportedly",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "reportedly",
+      "meaning_zh": "据报道",
+      "example": "People were reportedly killed or injured in the Kyiv region, but the account did not establish a final toll.",
+      "analysis_zh": "reportedly 给整个陈述注明消息来自已有报道，不代表写作者亲自核实。apparently 也可以来自外部迹象或推断，不必有明确的消息报道。 后半句限制了核实程度，因此前半句需要交代消息来源。",
+      "cloze": "People were ______ killed or injured in the Kyiv region, but the account did not establish a final toll.",
+      "answer": "reportedly",
+      "accepted": [],
+      "hint_zh": "后半句限制了核实程度，因此前半句需要交代消息来源。",
+      "why_zh": "后半句限制了核实程度，因此前半句需要交代消息来源。",
+      "imitation": {
+        "background_zh": "转述一条没有正式确认的出货消息",
+        "sentence_en": "The replacement parts were reportedly dispatched on Tuesday.",
+        "translation_zh": "据报替换件已于周二发出。"
+      },
+      "context": {
+        "en": "People were reportedly killed or injured in the Kyiv region, but the account did not establish a final toll.",
+        "zh": "据报道，基辅地区有人伤亡，但该报道并未核实最终伤亡情况。"
+      }
+    },
+    {
+      "id": "2026-12-11-ukraine-sprawling",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "sprawling",
+      "meaning_zh": "覆盖广、较为散漫的",
+      "example": "At a sprawling press conference that ranged across many subjects, Russia's president also addressed European countries in threatening terms.",
+      "analysis_zh": "sprawling 可形容向各处扩张的城市，也可比喻会议或演说内容铺得很开。lengthy 只说耗时长，并不代表涉及的话题多。 ranged across many subjects 关注议题范围，而不是会议时长。",
+      "cloze": "At a ______ press conference that ranged across many subjects, Russia's president also addressed European countries in threatening terms.",
+      "answer": "sprawling",
+      "accepted": [],
+      "hint_zh": "ranged across many subjects 关注议题范围，而不是会议时长。",
+      "why_zh": "ranged across many subjects 关注议题范围，而不是会议时长。",
+      "imitation": {
+        "background_zh": "把一次发散的讨论收束到决策",
+        "sentence_en": "We turned the sprawling agenda into three decisions.",
+        "translation_zh": "我们把庞杂的议程整理成了三项待决事项。"
+      },
+      "context": {
+        "en": "At a sprawling press conference that ranged across many subjects, Russia's president also addressed European countries in threatening terms.",
+        "zh": "俄罗斯总统还在一场议题广泛的记者会上对欧洲国家发表了带威胁意味的言论。"
+      }
+    },
+    {
+      "id": "2026-12-11-ai-autonomous",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "autonomous",
+      "meaning_zh": "自主进行的",
+      "example": "Anthropic raised its risk assessment for autonomous AI research, meaning work models can carry out without continuous human guidance.",
+      "analysis_zh": "autonomous 强调不依赖持续人为指挥。automatic 则常用于按预设步骤运行的流程，比如邮件定时发出；按规则执行不等于能自己开展研究。 用 without continuous human guidance 区分自主与自动。",
+      "cloze": "Anthropic raised its risk assessment for ______ AI research, meaning work models can carry out without continuous human guidance.",
+      "answer": "autonomous",
+      "accepted": [],
+      "hint_zh": "用 without continuous human guidance 区分自主与自动。",
+      "why_zh": "用 without continuous human guidance 区分自主与自动。",
+      "imitation": {
+        "background_zh": "介绍能自行规划路线的仓库设备",
+        "sentence_en": "We are testing autonomous carts that choose their own routes.",
+        "translation_zh": "我们在试用能自行选择路线的自主搬运车。"
+      },
+      "context": {
+        "en": "Anthropic raised its risk assessment for autonomous AI research, meaning work models can carry out without continuous human guidance.",
+        "zh": "Anthropic 上调了对自主式人工智能研究的风险评估；这里指模型无需人类持续指导就能开展的工作。"
+      }
+    },
+    {
+      "id": "2026-12-11-ai-grasp",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "grasp",
+      "meaning_zh": "理解；领会",
+      "example": "Its chief executive questioned whether some industry leaders fully grasp how complex the systems are.",
+      "analysis_zh": "grasp 本义是用手抓住，抽象用法指领会关键含义。这里接 how 引出的嵌入式疑问，不用疑问句倒装。notice 只是注意到，不必真正理解。 fully 和 how complex 提示本题考理解程度。",
+      "cloze": "Its chief executive questioned whether some industry leaders fully ______ how complex the systems are.",
+      "answer": "grasp",
+      "accepted": [
+        "understand",
+        "comprehend"
+      ],
+      "hint_zh": "fully 和 how complex 提示本题考理解程度。",
+      "why_zh": "fully 和 how complex 提示本题考理解程度。",
+      "imitation": {
+        "background_zh": "解释生产计划变动的连锁影响",
+        "sentence_en": "Everyone needs to grasp why this delay affects two later milestones.",
+        "translation_zh": "每个人都需要明白，为什么这次延迟会影响后面两个节点。"
+      },
+      "context": {
+        "en": "Its chief executive questioned whether some industry leaders fully grasp how complex the systems are.",
+        "zh": "该公司首席执行官质疑一些行业领袖是否充分理解这些系统的复杂程度。"
+      }
+    },
+    {
+      "id": "2026-12-11-ai-unpredictability",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "unpredictability",
+      "meaning_zh": "不可预测性",
+      "example": "The issue is not just complexity but unpredictability: success on one task does not tell us how the model will behave on the next.",
+      "analysis_zh": "not just A but B 使两个抽象名词并列。冒号后的外推困难强调行为本身难以预测；uncertainty 可以只是观察者还没掌握足够信息。 冒号后的解释说明为什么一次成功不等于次次一样。",
+      "cloze": "The issue is not just complexity but ______: success on one task does not tell us how the model will behave on the next.",
+      "answer": "unpredictability",
+      "accepted": [],
+      "hint_zh": "冒号后的解释说明为什么一次成功不等于次次一样。",
+      "why_zh": "冒号后的解释说明为什么一次成功不等于次次一样。",
+      "imitation": {
+        "background_zh": "解释为什么跨境运输要留缓冲",
+        "sentence_en": "The unpredictability of shipping times makes a small buffer useful.",
+        "translation_zh": "运输时间难以预测，留一点缓冲就很有用。"
+      },
+      "context": {
+        "en": "The issue is not just complexity but unpredictability: success on one task does not tell us how the model will behave on the next.",
+        "zh": "问题不仅是复杂性，还有不可预测性：模型做好一项任务并不能说明它下一项会怎么表现。"
+      }
+    },
+    {
+      "id": "2026-12-11-music-foremost",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "foremost",
+      "meaning_zh": "最杰出的；居于前列的",
+      "example": "Don McLean ranked among the foremost American singer-songwriters of his generation, not merely among the best-selling.",
+      "analysis_zh": "foremost 表示在一个领域居于重要位置。among the foremost 说的是位居顶尖群体之中，而非一定排名第一；earliest 则是时间概念。 not merely among the best-selling 把艺术地位和销量区分开。",
+      "cloze": "Don McLean ranked among the ______ American singer-songwriters of his generation, not merely among the best-selling.",
+      "answer": "foremost",
+      "accepted": [
+        "leading"
+      ],
+      "hint_zh": "not merely among the best-selling 把艺术地位和销量区分开。",
+      "why_zh": "not merely among the best-selling 把艺术地位和销量区分开。",
+      "imitation": {
+        "background_zh": "介绍一位行业专家",
+        "sentence_en": "She is among the foremost experts in medical supply chains.",
+        "translation_zh": "她是医疗供应链领域最杰出的专家之一。"
+      },
+      "context": {
+        "en": "Don McLean ranked among the foremost American singer-songwriters of his generation, not merely among the best-selling.",
+        "zh": "唐·麦克莱恩是同代美国最杰出的唱作人之一，不只是销量出众。"
+      }
+    },
+    {
+      "id": "2026-12-11-music-eulogy",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "eulogy",
+      "meaning_zh": "悼词；对逝去事物的追忆",
+      "example": "Some listeners have heard his signature song as a eulogy for a lost American dream, as though it were mourning an ideal.",
+      "analysis_zh": "eulogy 本来多用于追悼逝者的讲话，也可以比喻对消逝事物的追忆。celebration 只需要赞美对象，并不必然意味着对象已经不复存在。 lost 和 mourning 共同说明这不是单纯的赞美。",
+      "cloze": "Some listeners have heard his signature song as a ______ for a lost American dream, as though it were mourning an ideal.",
+      "answer": "eulogy",
+      "accepted": [
+        "lament"
+      ],
+      "hint_zh": "lost 和 mourning 共同说明这不是单纯的赞美。",
+      "why_zh": "lost 和 mourning 共同说明这不是单纯的赞美。",
+      "imitation": {
+        "background_zh": "谈一部拍老城区的纪录片",
+        "sentence_en": "The film feels like a eulogy for a neighbourhood that no longer exists.",
+        "translation_zh": "这部片子像是在悼念一个已不复存在的街区。"
+      },
+      "context": {
+        "en": "Some listeners have heard his signature song as a eulogy for a lost American dream, as though it were mourning an ideal.",
+        "zh": "有些听众把他的代表作理解成对逝去美国梦的悼念，仿佛它在哀悼一种理想。"
+      }
+    },
+    {
+      "id": "2026-12-11-music-inducted",
+      "date": "2026-12-11",
+      "type": "word",
+      "expression": "inducted",
+      "meaning_zh": "使入选；正式吸收",
+      "example": "He was officially inducted into the Songwriters Hall of Fame in 2004, gaining a formal place in the institution.",
+      "analysis_zh": "be inducted into 常用来表达正式入会、就任或入选名人堂。nominated for 只表示被提名，未必最终拿到身份；这里的正式席位说明归属已确定。 into 与后半句的正式席位一起锁定“已正式进入”。",
+      "cloze": "He was officially ______ into the Songwriters Hall of Fame in 2004, gaining a formal place in the institution.",
+      "answer": "inducted",
+      "accepted": [],
+      "hint_zh": "into 与后半句的正式席位一起锁定“已正式进入”。",
+      "why_zh": "into 与后半句的正式席位一起锁定“已正式进入”。",
+      "imitation": {
+        "background_zh": "报道前队长入选校队名人堂",
+        "sentence_en": "The former captain was inducted into the school's hall of fame.",
+        "translation_zh": "前队长正式入选了学校的名人堂。"
+      },
+      "context": {
+        "en": "He was officially inducted into the Songwriters Hall of Fame in 2004, gaining a formal place in the institution.",
+        "zh": "他于2004年正式入选词曲作者名人堂，成为名人堂的一员。"
+      }
+    },
+    {
       "id": "2026-12-10-disclosure-filed",
       "date": "2026-12-10",
       "type": "word",
@@ -15204,6 +15712,48 @@
     }
   ],
   "passages": [
+    {
+      "id": "2026-12-11-israel",
+      "date": "2026-12-11",
+      "title": "A change of government in Israel",
+      "body": "A parliamentary {{2026-12-11-israel-confidence}} vote gave Gadi Eisenkot the backing he needed to take office. The result {{2026-12-11-israel-toppled}} a leader who had held the job for nearly nineteen years across several terms. Washington signalled a willingness to work with the new government when the US president {{2026-12-11-israel-extended}} an invitation to visit."
+    },
+    {
+      "id": "2026-12-11-chips",
+      "date": "2026-12-11",
+      "title": "A different way to supply chips",
+      "body": "Nvidia says retaining control of rented chips could help curb {{2026-12-11-chips-smuggling}} by making illicit cross-border transfers harder to hide. The company's chief executive {{2026-12-11-chips-testified}} before lawmakers, making an on-the-record statement about the proposal. The company {{2026-12-11-chips-reckons}} that owning the equipment will leave it better able to track where the chips go."
+    },
+    {
+      "id": "2026-12-11-markets",
+      "date": "2026-12-11",
+      "title": "The dollar and technology stocks",
+      "body": "The dollar climbed against a {{2026-12-11-markets-basket}} of major currencies, an aggregate benchmark rather than a single exchange rate. The central bank raised rates because inflation proved {{2026-12-11-markets-stubborn}}, staying high despite attempts to cool it. That {{2026-12-11-markets-strengthening}} of the dollar did not extend to technology shares, which fell instead."
+    },
+    {
+      "id": "2026-12-11-uk",
+      "date": "2026-12-11",
+      "title": "Britain's uneven October figures",
+      "body": "Small {{2026-12-11-uk-gains}} in production and construction could not make up for a decline in services. The small {{2026-12-11-uk-dip}} in services was enough to leave the overall economy flat that month. The longer view was brighter, thanks in part to a {{2026-12-11-uk-booming}} AI sector expanding at a rapid pace."
+    },
+    {
+      "id": "2026-12-11-ukraine",
+      "date": "2026-12-11",
+      "title": "Reports from Ukrainian cities",
+      "body": "Ukraine's president called the strikes in Zaporizhia {{2026-12-11-ukraine-brutal}}, underscoring the severity of the violence. People were {{2026-12-11-ukraine-reportedly}} killed or injured in the Kyiv region, but the account did not establish a final toll. At a {{2026-12-11-ukraine-sprawling}} press conference that ranged across many subjects, Russia's president also addressed European countries in threatening terms."
+    },
+    {
+      "id": "2026-12-11-ai",
+      "date": "2026-12-11",
+      "title": "A revised research risk assessment",
+      "body": "Anthropic raised its risk assessment for {{2026-12-11-ai-autonomous}} AI research, meaning work models can carry out without continuous human guidance. Its chief executive questioned whether some industry leaders fully {{2026-12-11-ai-grasp}} how complex the systems are. The issue is not just complexity but {{2026-12-11-ai-unpredictability}}: success on one task does not tell us how the model will behave on the next."
+    },
+    {
+      "id": "2026-12-11-music",
+      "date": "2026-12-11",
+      "title": "Remembering Don McLean",
+      "body": "Don McLean ranked among the {{2026-12-11-music-foremost}} American singer-songwriters of his generation, not merely among the best-selling. Some listeners have heard his signature song as a {{2026-12-11-music-eulogy}} for a lost American dream, as though it were mourning an ideal. He was officially {{2026-12-11-music-inducted}} into the Songwriters Hall of Fame in 2004, gaining a formal place in the institution."
+    },
     {
       "id": "2026-12-10-disclosure",
       "date": "2026-12-10",
