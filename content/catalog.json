@@ -2,6 +2,519 @@
   "schema_version": 3,
   "items": [
     {
+      "id": "2026-12-10-disclosure-filed",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "filed",
+      "meaning_zh": "向监管机构正式报送",
+      "example": "Nvidia filed its quarterly report with the US securities regulator after the original deadline.",
+      "analysis_zh": "注意 with 后面接收件机关，报告是直接宾语。这里侧重将文件正式纳入监管记录，普通的 send 只表示传送，不必然意味着完成了规定的报送程序。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "Nvidia ______ its quarterly report with the US securities regulator after the original deadline.",
+      "answer": "filed",
+      "accepted": [],
+      "hint_zh": "从语境判断：向监管机构正式报送",
+      "why_zh": "注意 with 后面接收件机关，报告是直接宾语。",
+      "imitation": {
+        "background_zh": "交付前确认单证",
+        "sentence_en": "Has the broker filed the export declaration with customs?",
+        "translation_zh": "报关行已经向海关申报出口了吗？"
+      },
+      "context": {
+        "en": "Nvidia filed its quarterly report with the US securities regulator after the original deadline.",
+        "zh": "英伟达错过原定期限后，向美国证券监管机构正式报送了季度报告。"
+      }
+    },
+    {
+      "id": "2026-12-10-disclosure-furore",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "furore",
+      "meaning_zh": "公开争议引发的强烈反响",
+      "example": "The disclosures came amid a public furore over the company's dealings with Megaspeed.",
+      "analysis_zh": "amid 表示事情发生在一场风波之中，over 引出争议焦点。这个词比普通 discussion 强，指外界情绪明显的反应，而不等于已经有调查结论。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "The disclosures came amid a public ______ over the company's dealings with Megaspeed.",
+      "answer": "furore",
+      "accepted": [
+        "furor",
+        "uproar"
+      ],
+      "hint_zh": "从语境判断：公开争议引发的强烈反响",
+      "why_zh": "amid 表示事情发生在一场风波之中，over 引出争议焦点。",
+      "imitation": {
+        "background_zh": "经营分析会上讨论新规",
+        "sentence_en": "The proposal caused a furore over how overtime would be measured.",
+        "translation_zh": "提案引发了对加班计量方式的强烈争议。"
+      },
+      "context": {
+        "en": "The disclosures came amid a public furore over the company's dealings with Megaspeed.",
+        "zh": "披露发生时，该公司与 Megaspeed 的往来正引起强烈的公开争议。"
+      }
+    },
+    {
+      "id": "2026-12-10-disclosure-investigating",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "investigating",
+      "meaning_zh": "正在调查，尚无结论",
+      "example": "The filing says agencies are still investigating the matter, so it cannot be read as a finding of wrongdoing.",
+      "analysis_zh": "are still 加现在分词，把这个动作锚定在持续进行的阶段；后半句排除把调查过程读成结论。Checking 偏一般核查，这里更接近正式调查。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "The filing says agencies are still ______ the matter, so it cannot be read as a finding of wrongdoing.",
+      "answer": "investigating",
+      "accepted": [
+        "examining"
+      ],
+      "hint_zh": "从语境判断：正在调查，尚无结论",
+      "why_zh": "are still 加现在分词，把这个动作锚定在持续进行的阶段；后半句排除把调查过程读成结论。",
+      "imitation": {
+        "background_zh": "处理包装投诉",
+        "sentence_en": "The quality team is investigating whether the leak began in transit.",
+        "translation_zh": "质量团队正在调查泄漏是否始于运输途中。"
+      },
+      "context": {
+        "en": "The filing says agencies are still investigating the matter, so it cannot be read as a finding of wrongdoing.",
+        "zh": "文件称有关机构仍在调查，因此不能把这当作认定违法。"
+      }
+    },
+    {
+      "id": "2026-12-10-rates-benchmark",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "benchmark",
+      "meaning_zh": "作为参照的基准",
+      "example": "The Fed adjusted its benchmark interest rate, a reference for borrowing conditions rather than the rate on every loan.",
+      "analysis_zh": "破折式解释已经给出它的相对作用：为其他利率提供参照。用在名词前修饰 interest rate；和 average 不同，它不是把所有贷款成本平均出来。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "The Fed adjusted its ______ interest rate, a reference for borrowing conditions rather than the rate on every loan.",
+      "answer": "benchmark",
+      "accepted": [
+        "reference"
+      ],
+      "hint_zh": "从语境判断：作为参照的基准",
+      "why_zh": "破折式解释已经给出它的相对作用：为其他利率提供参照。",
+      "imitation": {
+        "background_zh": "看项目交付表现",
+        "sentence_en": "We used the pilot line as a benchmark for the next phase.",
+        "translation_zh": "我们用试产线的表现作为下一阶段的衡量基准。"
+      },
+      "context": {
+        "en": "The Fed adjusted its benchmark interest rate, a reference for borrowing conditions rather than the rate on every loan.",
+        "zh": "美联储调整了基准利率。它是借贷环境的参照，不是每笔贷款的利率。"
+      }
+    },
+    {
+      "id": "2026-12-10-rates-points",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "points",
+      "meaning_zh": "两个百分数相减的单位",
+      "example": "A move from 4.00% to 4.25% is an increase of 0.25 percentage points, not a relative increase of 0.25%.",
+      "analysis_zh": "percentage 后面接 points 才是在直接相减两个以百分数表示的比率。后面的 not 明确排除相对增幅；这种写法也常见于良率和准时交付报告。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "A move from 4.00% to 4.25% is an increase of 0.25 percentage ______, not a relative increase of 0.25%.",
+      "answer": "points",
+      "accepted": [],
+      "hint_zh": "从语境判断：两个百分数相减的单位",
+      "why_zh": "percentage 后面接 points 才是在直接相减两个以百分数表示的比率。",
+      "imitation": {
+        "background_zh": "复盘准时率",
+        "sentence_en": "On-time delivery rose by two percentage points to 97%.",
+        "translation_zh": "准时交付率上升了两个百分点，达到97%。"
+      },
+      "context": {
+        "en": "A move from 4.00% to 4.25% is an increase of 0.25 percentage points, not a relative increase of 0.25%.",
+        "zh": "从4.00%变到4.25%是增加0.25个百分点，并非相对增加0.25%。"
+      }
+    },
+    {
+      "id": "2026-12-10-rates-timely",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "timely",
+      "meaning_zh": "及时的，不至于拖太久",
+      "example": "Policymakers framed the move as helping secure a timely return to their inflation target, without naming a date.",
+      "analysis_zh": "这里填的是修饰 return 的形容词，并且从 without naming a date 可知，重点是及时而非承诺某一天；它与按固定截止日期完成的 punctual 用法并不相同。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "Policymakers framed the move as helping secure a ______ return to their inflation target, without naming a date.",
+      "answer": "timely",
+      "accepted": [
+        "prompt"
+      ],
+      "hint_zh": "从语境判断：及时的，不至于拖太久",
+      "why_zh": "这里填的是修饰 return 的形容词，并且从 without naming a date 可知，重点是及时而非承诺某一天；它与按固定截止日期完成的 punctual 用法并不相同。",
+      "imitation": {
+        "background_zh": "催项目节点资料",
+        "sentence_en": "A timely reply would help us lock in the trial date.",
+        "translation_zh": "及时回复有助于我们敲定试产日期。"
+      },
+      "context": {
+        "en": "Policymakers framed the move as helping secure a timely return to their inflation target, without naming a date.",
+        "zh": "决策者认为该举措有助于及时回到通胀目标，但没有给出具体日期。"
+      }
+    },
+    {
+      "id": "2026-12-10-vote-allied",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "allied",
+      "meaning_zh": "此前与某方结盟",
+      "example": "The party had previously been allied with Benjamin Netanyahu but agreed to back Gadi Eisenkot's governing bid.",
+      "analysis_zh": "been 和 with 提示状态搭配，but 标记政治支持方向发生变化。别把这个词理解成两方政见完全相同：立场或策略在一段时间内一致就可能结盟。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "The party had previously been ______ with Benjamin Netanyahu but agreed to back Gadi Eisenkot's governing bid.",
+      "answer": "allied",
+      "accepted": [
+        "aligned"
+      ],
+      "hint_zh": "从语境判断：此前与某方结盟",
+      "why_zh": "been 和 with 提示状态搭配，but 标记政治支持方向发生变化。",
+      "imitation": {
+        "background_zh": "推进跨部门试点",
+        "sentence_en": "The two departments were allied on the pilot, even though they disagreed about the rollout.",
+        "translation_zh": "两部门在试点上站在同一边，尽管对推广方式有分歧。"
+      },
+      "context": {
+        "en": "The party had previously been allied with Benjamin Netanyahu but agreed to back Gadi Eisenkot's governing bid.",
+        "zh": "该党此前与内塔尼亚胡结盟，但同意支持艾森科特组阁。"
+      }
+    },
+    {
+      "id": "2026-12-10-vote-majority",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "majority",
+      "meaning_zh": "表决中赞成多于反对",
+      "example": "A simple majority refers here to the votes cast, so 54 seats alone could not settle the outcome.",
+      "analysis_zh": "simple 和 votes cast 是两个关键提示：这里的门槛取决于投出的票，不是直接对全部席位取一半以上。它解释了之后弃权为什么会影响结果。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "A simple ______ refers here to the votes cast, so 54 seats alone could not settle the outcome.",
+      "answer": "majority",
+      "accepted": [],
+      "hint_zh": "从语境判断：表决中赞成多于反对",
+      "why_zh": "simple 和 votes cast 是两个关键提示：这里的门槛取决于投出的票，不是直接对全部席位取一半以上。",
+      "imitation": {
+        "background_zh": "委员会表决",
+        "sentence_en": "The motion passed by a simple majority of those voting.",
+        "translation_zh": "提案获得投票者的简单多数支持并通过。"
+      },
+      "context": {
+        "en": "A simple majority refers here to the votes cast, so 54 seats alone could not settle the outcome.",
+        "zh": "这里的简单多数取决于实际投票，所以仅凭54个席位不能确定结果。"
+      }
+    },
+    {
+      "id": "2026-12-10-vote-abstain",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "abstain",
+      "meaning_zh": "弃权，不投赞成或反对票",
+      "example": "If members abstain, their choice contributes neither a yes nor a no to the confidence vote.",
+      "analysis_zh": "neither a yes nor a no 给出了行为定义。与 vote against 不同，弃权不形成反对票；单词本身也不等于缺席，人在场也可以选择不表态。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "If members ______, their choice contributes neither a yes nor a no to the confidence vote.",
+      "answer": "abstain",
+      "accepted": [],
+      "hint_zh": "从语境判断：弃权，不投赞成或反对票",
+      "why_zh": "neither a yes nor a no 给出了行为定义。",
+      "imitation": {
+        "background_zh": "小组投票",
+        "sentence_en": "Two members chose to abstain because they had not reviewed the evidence.",
+        "translation_zh": "有两名成员没看过证据，因此选择弃权。"
+      },
+      "context": {
+        "en": "If members abstain, their choice contributes neither a yes nor a no to the confidence vote.",
+        "zh": "议员如果弃权，信任投票里就既不因此增加赞成票，也不增加反对票。"
+      }
+    },
+    {
+      "id": "2026-12-10-diplomacy-unlikely",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "unlikely",
+      "meaning_zh": "可能性不高，但并非不可能",
+      "example": "Marco Rubio judged a quick agreement unlikely, although he did not rule one out completely.",
+      "analysis_zh": "judged 后可用形容词描述宾语的状态，although 则限制判断的强度。它既不同于 impossible，也不只是表示时间没排好；这里评估的是实现概率。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "Marco Rubio judged a quick agreement ______, although he did not rule one out completely.",
+      "answer": "unlikely",
+      "accepted": [
+        "improbable"
+      ],
+      "hint_zh": "从语境判断：可能性不高，但并非不可能",
+      "why_zh": "judged 后可用形容词描述宾语的状态，although 则限制判断的强度。",
+      "imitation": {
+        "background_zh": "判断库存延期风险",
+        "sentence_en": "A same-day replacement is unlikely, but we have not ruled it out.",
+        "translation_zh": "当天换货的可能性不高，但还没有完全排除。"
+      },
+      "context": {
+        "en": "Marco Rubio judged a quick agreement unlikely, although he did not rule one out completely.",
+        "zh": "鲁比奥认为短期达成协议的可能性不高，但没有完全排除。"
+      }
+    },
+    {
+      "id": "2026-12-10-diplomacy-imminent",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "imminent",
+      "meaning_zh": "即将发生，时间上迫近",
+      "example": "He did not describe a peace agreement as imminent, meaning it was not expected any day now.",
+      "analysis_zh": "as 后接形容词，any day now 给出时间线索。这个词说的是事情离发生有多近，而 possible 只谈能不能发生；两者的判断不在同一个维度。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "He did not describe a peace agreement as ______, meaning it was not expected any day now.",
+      "answer": "imminent",
+      "accepted": [],
+      "hint_zh": "从语境判断：即将发生，时间上迫近",
+      "why_zh": "as 后接形容词，any day now 给出时间线索。",
+      "imitation": {
+        "background_zh": "供应节点风险提示",
+        "sentence_en": "A stockout is not imminent, but we should review cover next week.",
+        "translation_zh": "缺货并非迫在眉睫，但下周应复核库存覆盖。"
+      },
+      "context": {
+        "en": "He did not describe a peace agreement as imminent, meaning it was not expected any day now.",
+        "zh": "他没有把和平协议描述为即将达成，也就是不能预期这几天就能达成。"
+      }
+    },
+    {
+      "id": "2026-12-10-diplomacy-confirmed",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "confirmed",
+      "meaning_zh": "公开确认一项事实",
+      "example": "The attorney-general separately confirmed that the FBI director had visited Russia, putting the trip on the record.",
+      "analysis_zh": "that 从句是被明确证实的内容，putting the trip on the record 指公开留下正式说法。相比 said，前者强调使已有消息得到确认；与 proposed 行程仍待定不同。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "The attorney-general separately ______ that the FBI director had visited Russia, putting the trip on the record.",
+      "answer": "confirmed",
+      "accepted": [
+        "verified"
+      ],
+      "hint_zh": "从语境判断：公开确认一项事实",
+      "why_zh": "that 从句是被明确证实的内容，putting the trip on the record 指公开留下正式说法。",
+      "imitation": {
+        "background_zh": "确认来访安排",
+        "sentence_en": "The project lead confirmed that the visitors had cleared registration.",
+        "translation_zh": "项目负责人证实来访人员已经完成登记。"
+      },
+      "context": {
+        "en": "The attorney-general separately confirmed that the FBI director had visited Russia, putting the trip on the record.",
+        "zh": "美国司法部长另行确认联邦调查局局长访问了俄罗斯，使行程得到公开证实。"
+      }
+    },
+    {
+      "id": "2026-12-10-payments-pilot",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "pilot",
+      "meaning_zh": "正式推广前的小范围试点",
+      "example": "A limited pilot would test the digital euro before any broader rollout.",
+      "analysis_zh": "limited 和 before any broader rollout 给出规模与次序：先在受控范围测试，才谈推广。这里作名词，不是飞行员，也不是只把技术拿出来演示一下。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "A limited ______ would test the digital euro before any broader rollout.",
+      "answer": "pilot",
+      "accepted": [
+        "trial"
+      ],
+      "hint_zh": "从语境判断：正式推广前的小范围试点",
+      "why_zh": "limited 和 before any broader rollout 给出规模与次序：先在受控范围测试，才谈推广。",
+      "imitation": {
+        "background_zh": "导入包装流程",
+        "sentence_en": "We will run a pilot before adopting the new packaging workflow.",
+        "translation_zh": "采用新的包装流程前，我们会先试点。"
+      },
+      "context": {
+        "en": "A limited pilot would test the digital euro before any broader rollout.",
+        "zh": "在任何更广的推行开始前，数字欧元将先接受小范围试点检验。"
+      }
+    },
+    {
+      "id": "2026-12-10-payments-sovereignty",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "sovereignty",
+      "meaning_zh": "自主掌控能力",
+      "example": "European officials presented the project as a way to strengthen financial sovereignty by giving the euro area more control over payments.",
+      "analysis_zh": "by 后面解释了抽象词的具体含义：本地区能控制更多支付环节。这里不只说安全性更强，也不是说各成员国将放弃或获得某项正式国家权限。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "European officials presented the project as a way to strengthen financial ______ by giving the euro area more control over payments.",
+      "answer": "sovereignty",
+      "accepted": [
+        "autonomy"
+      ],
+      "hint_zh": "从语境判断：自主掌控能力",
+      "why_zh": "by 后面解释了抽象词的具体含义：本地区能控制更多支付环节。",
+      "imitation": {
+        "background_zh": "评估仓储信息系统",
+        "sentence_en": "Local hosting may strengthen data sovereignty for the regional operation.",
+        "translation_zh": "本地托管可能加强区域业务对数据的自主掌控。"
+      },
+      "context": {
+        "en": "European officials presented the project as a way to strengthen financial sovereignty by giving the euro area more control over payments.",
+        "zh": "欧洲官员认为该项目能让欧元区更好掌控支付，从而增强金融自主。"
+      }
+    },
+    {
+      "id": "2026-12-10-payments-stem",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "stem",
+      "meaning_zh": "遏制，阻住进一步发展",
+      "example": "The stated aim was to stem reliance on payment systems based outside the euro area.",
+      "analysis_zh": "to 后面用动词原形，reliance 是要抑制的对象。这个动词只表示设法阻住势头，不等于彻底摆脱依赖；也别与固定搭配 stem from 表示源自混淆。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "The stated aim was to ______ reliance on payment systems based outside the euro area.",
+      "answer": "stem",
+      "accepted": [
+        "curb"
+      ],
+      "hint_zh": "从语境判断：遏制，阻住进一步发展",
+      "why_zh": "to 后面用动词原形，reliance 是要抑制的对象。",
+      "imitation": {
+        "background_zh": "压减重复加急",
+        "sentence_en": "A clearer cutoff could help stem the rise in rush orders.",
+        "translation_zh": "更清晰的截单时间有助于遏制加急订单增长。"
+      },
+      "context": {
+        "en": "The stated aim was to stem reliance on payment systems based outside the euro area.",
+        "zh": "其公开目标是遏制对欧元区之外支付系统的依赖。"
+      }
+    },
+    {
+      "id": "2026-12-10-safety-intervene",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "intervene",
+      "meaning_zh": "主动介入以避免情况升级",
+      "example": "OpenAI said it would intervene when a conversation raised serious safety concerns, rather than simply observe it.",
+      "analysis_zh": "rather than simply observe 将主动介入和观察分开。would 后面要用动词原形；这里并不特指处罚或封号，重点在于采取行动改变正在发展的情况。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "OpenAI said it would ______ when a conversation raised serious safety concerns, rather than simply observe it.",
+      "answer": "intervene",
+      "accepted": [
+        "act"
+      ],
+      "hint_zh": "从语境判断：主动介入以避免情况升级",
+      "why_zh": "rather than simply observe 将主动介入和观察分开。",
+      "imitation": {
+        "background_zh": "协调试产冲突",
+        "sentence_en": "The project manager may need to intervene if both teams book the same line.",
+        "translation_zh": "如果两个团队都预约同一条线，项目经理可能需要介入。"
+      },
+      "context": {
+        "en": "OpenAI said it would intervene when a conversation raised serious safety concerns, rather than simply observe it.",
+        "zh": "OpenAI表示，当对话引发严重安全疑虑时，它会介入，而不是只观察。"
+      }
+    },
+    {
+      "id": "2026-12-10-safety-earlier",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "earlier",
+      "meaning_zh": "比此前更早，提前到前一阶段",
+      "example": "The proposed response would come earlier in the conversation, before concerns had escalated.",
+      "analysis_zh": "before 从句给出比较方向，用来强调提前，而不是提高处罚强度或增设更多程序。这里是副词修饰 come；它不保证所有对话都在同一固定时间触发。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "The proposed response would come ______ in the conversation, before concerns had escalated.",
+      "answer": "earlier",
+      "accepted": [
+        "sooner"
+      ],
+      "hint_zh": "从语境判断：比此前更早，提前到前一阶段",
+      "why_zh": "before 从句给出比较方向，用来强调提前，而不是提高处罚强度或增设更多程序。",
+      "imitation": {
+        "background_zh": "调整出货沟通",
+        "sentence_en": "Please flag any shortfall earlier in the planning cycle.",
+        "translation_zh": "如有缺口，请在计划周期更早的时候提出。"
+      },
+      "context": {
+        "en": "The proposed response would come earlier in the conversation, before concerns had escalated.",
+        "zh": "拟议的措施会更早介入对话，在疑虑升级之前采取行动。"
+      }
+    },
+    {
+      "id": "2026-12-10-safety-filing",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "filing",
+      "meaning_zh": "提交给法院的文书",
+      "example": "A separate court filing contains a claim about the chatbot, not a finding by a judge.",
+      "analysis_zh": "court 作定语，后面的 contains 表明这里需要能载有文字的名词。not a finding 划清当事人主张和司法结论；起诉文件并不由于进入法院记录就自动证明所述事实。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "A separate court ______ contains a claim about the chatbot, not a finding by a judge.",
+      "answer": "filing",
+      "accepted": [
+        "submission"
+      ],
+      "hint_zh": "从语境判断：提交给法院的文书",
+      "why_zh": "court 作定语，后面的 contains 表明这里需要能载有文字的名词。",
+      "imitation": {
+        "background_zh": "读诉讼消息",
+        "sentence_en": "The filing sets out the claimant's allegations, not the court's decision.",
+        "translation_zh": "提交的文书列出了原告的指称，并非法院的判决。"
+      },
+      "context": {
+        "en": "A separate court filing contains a claim about the chatbot, not a finding by a judge.",
+        "zh": "另有一份法院文书载有对聊天机器人的一项指称，不是法官的认定。"
+      }
+    },
+    {
+      "id": "2026-12-10-auction-sensation",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "sensation",
+      "meaning_zh": "引起轰动的人或物",
+      "example": "Long before the sale, the black dress caused a sensation when Princess Diana appeared in it in public.",
+      "analysis_zh": "caused a 后要用可数名词，这里的重点是公众反应之强，远超一般的 attention。消息先讲亮相带来的轰动，再谈多年后的价格，两件事的时间不同。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "Long before the sale, the black dress caused a ______ when Princess Diana appeared in it in public.",
+      "answer": "sensation",
+      "accepted": [],
+      "hint_zh": "从语境判断：引起轰动的人或物",
+      "why_zh": "caused a 后要用可数名词，这里的重点是公众反应之强，远超一般的 attention。",
+      "imitation": {
+        "background_zh": "谈一场篮球比赛",
+        "sentence_en": "The rookie caused a sensation with his first playoff appearance.",
+        "translation_zh": "这名新秀首次在季后赛登场就引起了轰动。"
+      },
+      "context": {
+        "en": "Long before the sale, the black dress caused a sensation when Princess Diana appeared in it in public.",
+        "zh": "早在这次成交之前，戴安娜王妃公开穿着这条黑裙时就引起轰动。"
+      }
+    },
+    {
+      "id": "2026-12-10-auction-garment",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "garment",
+      "meaning_zh": "一件衣服，正式用语",
+      "example": "The price set an auction record for a fashion garment, not for every kind of collectible.",
+      "analysis_zh": "a fashion 后需要一个可数的单件衣物名词。clothing 泛指衣服而不能直接接 a，dress 可以指拍品，但文中要表达的是更广的服装品类纪录。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "The price set an auction record for a fashion ______, not for every kind of collectible.",
+      "answer": "garment",
+      "accepted": [],
+      "hint_zh": "从语境判断：一件衣服，正式用语",
+      "why_zh": "a fashion 后需要一个可数的单件衣物名词。",
+      "imitation": {
+        "background_zh": "安排样衣检测",
+        "sentence_en": "Each garment is inspected before it goes on display.",
+        "translation_zh": "每件服装在展出以前都要检查。"
+      },
+      "context": {
+        "en": "The price set an auction record for a fashion garment, not for every kind of collectible.",
+        "zh": "这个成交价刷新的是时装单件的拍卖纪录，不是所有收藏品的纪录。"
+      }
+    },
+    {
+      "id": "2026-12-10-auction-surpassed",
+      "date": "2026-12-10",
+      "type": "word",
+      "expression": "surpassed",
+      "meaning_zh": "超过既有纪录",
+      "example": "The final sum surpassed the previous mark associated with a gown worn by Marilyn Monroe.",
+      "analysis_zh": "the previous mark 指已存在的基准，final sum 是超过基准的新金额。动词须用过去时且可直接带宾语；这里并不暗示拍品质量或历史价值已经有客观排序。先用完整句的语法和逻辑判断，再核对原文所用的词。",
+      "cloze": "The final sum ______ the previous mark associated with a gown worn by Marilyn Monroe.",
+      "answer": "surpassed",
+      "accepted": [
+        "exceeded",
+        "beat"
+      ],
+      "hint_zh": "从语境判断：超过既有纪录",
+      "why_zh": "the previous mark 指已存在的基准，final sum 是超过基准的新金额。",
+      "imitation": {
+        "background_zh": "汇报季度交付",
+        "sentence_en": "The team surpassed its delivery target without adding a shift.",
+        "translation_zh": "团队在没有加班次的情况下超过了交付目标。"
+      },
+      "context": {
+        "en": "The final sum surpassed the previous mark associated with a gown worn by Marilyn Monroe.",
+        "zh": "最终成交金额超过了玛丽莲·梦露曾穿过的一条礼服所创下的此前纪录。"
+      }
+    },
+    {
       "id": "2026-12-09-charges-unsealed",
       "date": "2026-12-09",
       "type": "word",
@@ -14691,6 +15204,48 @@
     }
   ],
   "passages": [
+    {
+      "id": "2026-12-10-disclosure",
+      "date": "2026-12-10",
+      "title": "A report reaches the regulator",
+      "body": "Nvidia {{2026-12-10-disclosure-filed}} its quarterly report with the US securities regulator after the original deadline.\n\nThe disclosures came amid a public {{2026-12-10-disclosure-furore}} over the company's dealings with Megaspeed.\n\nThe filing says agencies are still {{2026-12-10-disclosure-investigating}} the matter, so it cannot be read as a finding of wrongdoing."
+    },
+    {
+      "id": "2026-12-10-rates",
+      "date": "2026-12-10",
+      "title": "A move by the Federal Reserve",
+      "body": "The Fed adjusted its {{2026-12-10-rates-benchmark}} interest rate, a reference for borrowing conditions rather than the rate on every loan.\n\nA move from 4.00% to 4.25% is an increase of 0.25 percentage {{2026-12-10-rates-points}}, not a relative increase of 0.25%.\n\nPolicymakers framed the move as helping secure a {{2026-12-10-rates-timely}} return to their inflation target, without naming a date."
+    },
+    {
+      "id": "2026-12-10-vote",
+      "date": "2026-12-10",
+      "title": "The arithmetic of a confidence vote",
+      "body": "The party had previously been {{2026-12-10-vote-allied}} with Benjamin Netanyahu but agreed to back Gadi Eisenkot's governing bid.\n\nA simple {{2026-12-10-vote-majority}} refers here to the votes cast, so 54 seats alone could not settle the outcome.\n\nIf members {{2026-12-10-vote-abstain}}, their choice contributes neither a yes nor a no to the confidence vote."
+    },
+    {
+      "id": "2026-12-10-diplomacy",
+      "date": "2026-12-10",
+      "title": "A cautious assessment of talks",
+      "body": "Marco Rubio judged a quick agreement {{2026-12-10-diplomacy-unlikely}}, although he did not rule one out completely.\n\nHe did not describe a peace agreement as {{2026-12-10-diplomacy-imminent}}, meaning it was not expected any day now.\n\nThe attorney-general separately {{2026-12-10-diplomacy-confirmed}} that the FBI director had visited Russia, putting the trip on the record."
+    },
+    {
+      "id": "2026-12-10-payments",
+      "date": "2026-12-10",
+      "title": "A proposal for European payments",
+      "body": "A limited {{2026-12-10-payments-pilot}} would test the digital euro before any broader rollout.\n\nEuropean officials presented the project as a way to strengthen financial {{2026-12-10-payments-sovereignty}} by giving the euro area more control over payments.\n\nThe stated aim was to {{2026-12-10-payments-stem}} reliance on payment systems based outside the euro area."
+    },
+    {
+      "id": "2026-12-10-safety",
+      "date": "2026-12-10",
+      "title": "Two statements, different status",
+      "body": "OpenAI said it would {{2026-12-10-safety-intervene}} when a conversation raised serious safety concerns, rather than simply observe it.\n\nThe proposed response would come {{2026-12-10-safety-earlier}} in the conversation, before concerns had escalated.\n\nA separate court {{2026-12-10-safety-filing}} contains a claim about the chatbot, not a finding by a judge."
+    },
+    {
+      "id": "2026-12-10-auction",
+      "date": "2026-12-10",
+      "title": "A dress enters the auction record books",
+      "body": "Long before the sale, the black dress caused a {{2026-12-10-auction-sensation}} when Princess Diana appeared in it in public.\n\nThe price set an auction record for a fashion {{2026-12-10-auction-garment}}, not for every kind of collectible.\n\nThe final sum {{2026-12-10-auction-surpassed}} the previous mark associated with a gown worn by Marilyn Monroe."
+    },
     {
       "id": "2026-12-09-charges",
       "date": "2026-12-09",
