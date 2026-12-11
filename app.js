@@ -168,7 +168,7 @@ function nav(next){
 }
 function renderPassage(p){
  let n=0;
- return p.body.split(/\n\s*\n/).map(par=>{
+ return [p.body.replace(/\s*\r?\n\s*/g,' ').trim()].map(par=>{
   const parts=par.split(/(\{\{[^}]+\}\})/g);
   const content=parts.map(part=>{
    if(!part.startsWith('{{')||!part.endsWith('}}'))return E(part);
