@@ -2,6 +2,512 @@
   "schema_version": 3,
   "items": [
     {
+      "id": "2026-12-12-budget-stopgap",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "stopgap",
+      "meaning_zh": "权宜的；临时过渡的",
+      "example": "The Senate passed a stopgap measure to keep federal agencies operating until a longer-term decision could be made.",
+      "analysis_zh": "stopgap 指为了避免眼下出现空档而采取的临时办法，常修饰 measure 或 funding。short-term 只说明时间短，不一定是用来填补另一个方案迟迟未定留下的缺口。 从 until a longer-term decision could be made 判断这是用来过渡的措施。",
+      "cloze": "The Senate passed a ______ measure to keep federal agencies operating until a longer-term decision could be made.",
+      "answer": "stopgap",
+      "accepted": [
+        "temporary",
+        "interim"
+      ],
+      "hint_zh": "从 until a longer-term decision could be made 判断这是用来过渡的措施。",
+      "why_zh": "区分临时过渡方案和正式长期拨款。",
+      "imitation": {
+        "background_zh": "正式供应商未到货时安排过渡采购",
+        "sentence_en": "We arranged a stopgap shipment to keep the line running.",
+        "translation_zh": "我们安排了一批过渡货源，让产线继续运转。"
+      },
+      "context": {
+        "en": "The Senate passed a stopgap measure to keep federal agencies operating until a longer-term decision could be made.",
+        "zh": "参议院通过一项临时措施，让联邦机构在更长期的决定作出前继续运转。"
+      }
+    },
+    {
+      "id": "2026-12-12-budget-averting",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "averting",
+      "meaning_zh": "避免；防止（坏事发生）",
+      "example": "Both parties backed the bill, thereby averting an imminent shutdown.",
+      "analysis_zh": "avert 常以危机、灾难等本来可能发生的坏事为宾语。thereby 后的现在分词写明前一动作带来的结果；delay 只说推迟，并不意味着这次停摆已避免。 thereby 表明是结果，imminent 表示停摆原本就在眼前。",
+      "cloze": "Both parties backed the bill, thereby ______ an imminent shutdown.",
+      "answer": "averting",
+      "accepted": [
+        "preventing"
+      ],
+      "hint_zh": "thereby 表明是结果，imminent 表示停摆原本就在眼前。",
+      "why_zh": "用结果分词描述成功避免的状况。",
+      "imitation": {
+        "background_zh": "临时调整排产避免缺货",
+        "sentence_en": "We moved the order forward, thereby averting a stockout.",
+        "translation_zh": "我们提前安排了这笔订单，从而避免了缺货。"
+      },
+      "context": {
+        "en": "Both parties backed the bill, thereby averting an imminent shutdown.",
+        "zh": "两党支持这项法案，从而避免了迫在眉睫的停摆。"
+      }
+    },
+    {
+      "id": "2026-12-12-budget-extends",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "extends",
+      "meaning_zh": "延长；把期限延至",
+      "example": "The measure extends most federal funding through March 19, setting a new deadline for a lasting agreement.",
+      "analysis_zh": "extends 在这里调整既有拨款的有效期。through March 19 表示覆盖3月19日这一日；increase 则容易被理解为扩大拨款金额，句子并未说金额增长。 日期及 new deadline 都指向时间延长，而非预算增加。",
+      "cloze": "The measure ______ most federal funding through March 19, setting a new deadline for a lasting agreement.",
+      "answer": "extends",
+      "accepted": [],
+      "hint_zh": "日期及 new deadline 都指向时间延长，而非预算增加。",
+      "why_zh": "区分延长期限与增加预算金额。",
+      "imitation": {
+        "background_zh": "更新供应商报价有效期",
+        "sentence_en": "The amendment extends the price guarantee through June 30.",
+        "translation_zh": "这份修订将价格保证延长至6月30日。"
+      },
+      "context": {
+        "en": "The measure extends most federal funding through March 19, setting a new deadline for a lasting agreement.",
+        "zh": "该措施把联邦政府大部分拨款延至3月19日，为达成更长久的协议设定了新的期限。"
+      }
+    },
+    {
+      "id": "2026-12-12-ukraine-truces",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "truces",
+      "meaning_zh": "休战；暂时停火（复数）",
+      "example": "Ukraine's president welcomed the proposed truces but stopped short of confirming that his country had formally agreed to them.",
+      "analysis_zh": "truces 指交战方暂时停止交战的安排。proposed 和 stopped short of 指出安排仍未获双方确认；peace treaties 指正式的和平条约，范围和期限都比这里大。 them 和不止一项拟议安排对应，因此用复数。",
+      "cloze": "Ukraine's president welcomed the proposed ______ but stopped short of confirming that his country had formally agreed to them.",
+      "answer": "truces",
+      "accepted": [
+        "ceasefires"
+      ],
+      "hint_zh": "them 和不止一项拟议安排对应，因此用复数。",
+      "why_zh": "用复数标出多段暂时停火。",
+      "imitation": {
+        "background_zh": "概述两项暂停交战的协议",
+        "sentence_en": "Both sides observed brief truces during the talks.",
+        "translation_zh": "双方在谈判期间短暂停过几次火。"
+      },
+      "context": {
+        "en": "Ukraine's president welcomed the proposed truces but stopped short of confirming that his country had formally agreed to them.",
+        "zh": "乌克兰总统对拟议的停火表示支持，但没有确认乌方已正式同意。"
+      }
+    },
+    {
+      "id": "2026-12-12-ukraine-backing",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "backing",
+      "meaning_zh": "支持；声援",
+      "example": "The proposal had Washington's backing, giving it the support of a third government.",
+      "analysis_zh": "have someone's backing 表示已获支持。这里的支持是外交立场，句子并未涉及出钱；funding 虽也可能是 backing 的表现方式，却比本文事实具体得多。 第三国公开支持，与提供拨款或充当担保人不是一回事。",
+      "cloze": "The proposal had Washington's ______, giving it the support of a third government.",
+      "answer": "backing",
+      "accepted": [
+        "support"
+      ],
+      "hint_zh": "第三国公开支持，与提供拨款或充当担保人不是一回事。",
+      "why_zh": "区分外交支持与资金支持。",
+      "imitation": {
+        "background_zh": "争取管理层支持调整补货规则",
+        "sentence_en": "The proposal has management's backing.",
+        "translation_zh": "这项提议得到了管理层支持。"
+      },
+      "context": {
+        "en": "The proposal had Washington's backing, giving it the support of a third government.",
+        "zh": "提议得到了华盛顿支持，也就有了第三国政府的支持。"
+      }
+    },
+    {
+      "id": "2026-12-12-ukraine-separately",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "separately",
+      "meaning_zh": "分别地；单独地",
+      "example": "The US president spoke to the two leaders separately rather than speaking with both on the same call.",
+      "analysis_zh": "separately 修饰 spoke，表明两次对话各自进行。privately 说明对话不公开，但即使是闭门会谈也可以同时有两方参加，不能代替这里的分别通话。 rather than 后面的 same call 明确指出对比维度。",
+      "cloze": "The US president spoke to the two leaders ______ rather than speaking with both on the same call.",
+      "answer": "separately",
+      "accepted": [
+        "individually"
+      ],
+      "hint_zh": "rather than 后面的 same call 明确指出对比维度。",
+      "why_zh": "区分分别通话与联合通话。",
+      "imitation": {
+        "background_zh": "会前先分别了解两个供应商的想法",
+        "sentence_en": "I spoke to the two suppliers separately before the joint call.",
+        "translation_zh": "联席电话会前，我分别和两家供应商聊了聊。"
+      },
+      "context": {
+        "en": "The US president spoke to the two leaders separately rather than speaking with both on the same call.",
+        "zh": "美国总统分别同两位领导人通话，没有让双方参加同一通电话。"
+      }
+    },
+    {
+      "id": "2026-12-12-serbia-outskirts",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "outskirts",
+      "meaning_zh": "市郊；外围地带",
+      "example": "The affected town lies on the outskirts of Belgrade, beyond the city centre.",
+      "analysis_zh": "outskirts 几乎总用复数，典型搭配是 on the outskirts of，指城镇的外围。suburbs 也指市郊居住区，但更常用 in the suburbs，直接放入这个 on 结构不够自然。 on the 和 of Belgrade 把词义与固定搭配一起锁定。",
+      "cloze": "The affected town lies on the ______ of Belgrade, beyond the city centre.",
+      "answer": "outskirts",
+      "accepted": [],
+      "hint_zh": "on the 和 of Belgrade 把词义与固定搭配一起锁定。",
+      "why_zh": "用固定介词定位城市外围。",
+      "imitation": {
+        "background_zh": "描述靠近城市边缘的仓库",
+        "sentence_en": "The new warehouse is on the outskirts of Shenzhen.",
+        "translation_zh": "新仓库位于深圳市郊。"
+      },
+      "context": {
+        "en": "The affected town lies on the outskirts of Belgrade, beyond the city centre.",
+        "zh": "受影响的城镇位于贝尔格莱德的外围，远离市中心。"
+      }
+    },
+    {
+      "id": "2026-12-12-serbia-escaped",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "escaped",
+      "meaning_zh": "免于；躲过",
+      "example": "A local official said that very few houses had escaped damage.",
+      "analysis_zh": "escape 可直接跟 damage，表示没有受到损坏。句中主语是房屋，不涉及逃跑；sustained damage 虽然也是自然搭配，却意味着遭到损坏，与原意完全相反。 very few 说明幸免的房屋不多，别把它误读成只有少数房屋受损。",
+      "cloze": "A local official said that very few houses had ______ damage.",
+      "answer": "escaped",
+      "accepted": [
+        "avoided"
+      ],
+      "hint_zh": "very few 说明幸免的房屋不多，别把它误读成只有少数房屋受损。",
+      "why_zh": "用主动动词表达幸免，对比损坏语义。",
+      "imitation": {
+        "background_zh": "说明哪些包装在运输中幸免",
+        "sentence_en": "Only two cartons escaped damage during transport.",
+        "translation_zh": "运输中只有两箱货没有受损。"
+      },
+      "context": {
+        "en": "A local official said that very few houses had escaped damage.",
+        "zh": "当地官员说，只有很少的房屋没有受到损坏。"
+      }
+    },
+    {
+      "id": "2026-12-12-serbia-warned",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "warned",
+      "meaning_zh": "警告；提醒防范危险",
+      "example": "Residents were warned not to drink tap water after the incident.",
+      "analysis_zh": "warn someone not to do something 表示提醒对方不要做可能有风险的事。recommend 则偏普通建议，而且一般不用 recommend someone not to do 这个结构。 not to drink 是警告的具体内容，居民是被提醒的人。",
+      "cloze": "Residents were ______ not to drink tap water after the incident.",
+      "answer": "warned",
+      "accepted": [
+        "advised"
+      ],
+      "hint_zh": "not to drink 是警告的具体内容，居民是被提醒的人。",
+      "why_zh": "练习 warn 的被动结构与不定式。",
+      "imitation": {
+        "background_zh": "复述突发供水通知",
+        "sentence_en": "Residents were warned not to use the water until testing was complete.",
+        "translation_zh": "居民接到警告，在检测完成前不要用水。"
+      },
+      "context": {
+        "en": "Residents were warned not to drink tap water after the incident.",
+        "zh": "事故后，当地居民接到警告，不要饮用自来水。"
+      }
+    },
+    {
+      "id": "2026-12-12-enforcement-detain",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "detain",
+      "meaning_zh": "拘留；扣留",
+      "example": "Israel's new government said it would let security forces detain Jewish extremists in the West Bank by holding them in custody.",
+      "analysis_zh": "detain 强调限制一个人的自由并将其扣留，可能发生在正式指控之前。convict 指法院判定有罪，需要一个司法结论，本句只谈恢复拘留权限。 holding them in custody 解释的是扣留人身，并未宣告有罪。",
+      "cloze": "Israel's new government said it would let security forces ______ Jewish extremists in the West Bank by holding them in custody.",
+      "answer": "detain",
+      "accepted": [],
+      "hint_zh": "holding them in custody 解释的是扣留人身，并未宣告有罪。",
+      "why_zh": "区分限制人身自由与正式定罪。",
+      "imitation": {
+        "background_zh": "说明执法和判决的区别",
+        "sentence_en": "Officers can detain a suspect without deciding guilt.",
+        "translation_zh": "执法人员可以拘留嫌疑人，但不能由此判定有罪。"
+      },
+      "context": {
+        "en": "Israel's new government said it would let security forces detain Jewish extremists in the West Bank by holding them in custody.",
+        "zh": "以色列新政府表示，将允许安全部队在约旦河西岸拘留犹太极端分子。"
+      }
+    },
+    {
+      "id": "2026-12-12-enforcement-occupied",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "occupied",
+      "meaning_zh": "被占领的",
+      "example": "The policy was announced for the occupied West Bank, referring to territory under military occupation.",
+      "analysis_zh": "occupied 在地缘政治语境中描述某地处于军事占领状态。它也能形容座位有人或房间在使用，但此处修饰领土，不能理解成热闹拥挤或居民很多。 territory under military occupation 明确给出了本题所需的领土含义。",
+      "cloze": "The policy was announced for the ______ West Bank, referring to territory under military occupation.",
+      "answer": "occupied",
+      "accepted": [],
+      "hint_zh": "territory under military occupation 明确给出了本题所需的领土含义。",
+      "why_zh": "辨认 occupied 在地缘报道中的语义。",
+      "imitation": {
+        "background_zh": "翻译一篇讨论领土状态的新闻",
+        "sentence_en": "The report described daily life in the occupied territory.",
+        "translation_zh": "报道描述了被占领土上的日常生活。"
+      },
+      "context": {
+        "en": "The policy was announced for the occupied West Bank, referring to territory under military occupation.",
+        "zh": "这项政策是针对被占领的约旦河西岸宣布的，此处指处于军事占领之下的领土。"
+      }
+    },
+    {
+      "id": "2026-12-12-enforcement-charges",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "charges",
+      "meaning_zh": "指控；控罪（复数）",
+      "example": "The mechanism can allow someone to be held without formal criminal charges being filed against them.",
+      "analysis_zh": "charges 可以指费用，也可以指刑事指控。criminal 和 filed against them 两处线索说明这是法律语义，主语被拘留也不等于已经被起诉或定罪。 formal criminal 和 filed against 是区分「收费」与「指控」的关键。",
+      "cloze": "The mechanism can allow someone to be held without formal criminal ______ being filed against them.",
+      "answer": "charges",
+      "accepted": [],
+      "hint_zh": "formal criminal 和 filed against 是区分「收费」与「指控」的关键。",
+      "why_zh": "用刑事搭配排除常见的收费义。",
+      "imitation": {
+        "background_zh": "概述一则案件的程序进展",
+        "sentence_en": "Prosecutors have not filed charges against the former director.",
+        "translation_zh": "检方尚未对前主管提出指控。"
+      },
+      "context": {
+        "en": "The mechanism can allow someone to be held without formal criminal charges being filed against them.",
+        "zh": "依照这一机制，当事人可能在尚未被正式提出刑事指控的情况下遭到拘留。"
+      }
+    },
+    {
+      "id": "2026-12-12-oil-barrel",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "barrel",
+      "meaning_zh": "桶（原油报价单位）",
+      "example": "Brent traded below 85 dollars per barrel, the standard unit in this oil quote.",
+      "analysis_zh": "barrel 在大宗商品报道中是原油报价单位，per barrel 表示每桶多少钱。gallon 也是体积单位，但和原油市场的报价惯例不同，不能沿用这里的数字。 per 后面需要一个行业单位，而不是另一种货币或品种。",
+      "cloze": "Brent traded below 85 dollars per ______, the standard unit in this oil quote.",
+      "answer": "barrel",
+      "accepted": [],
+      "hint_zh": "per 后面需要一个行业单位，而不是另一种货币或品种。",
+      "why_zh": "识别原油市场的常用计价单位。",
+      "imitation": {
+        "background_zh": "向同事说明油价报价的口径",
+        "sentence_en": "The contract tracks the price of oil per barrel.",
+        "translation_zh": "这份合同追踪原油的每桶价格。"
+      },
+      "context": {
+        "en": "Brent traded below 85 dollars per barrel, the standard unit in this oil quote.",
+        "zh": "布伦特原油一度跌破每桶85美元，报价单位是桶。"
+      }
+    },
+    {
+      "id": "2026-12-12-oil-briefly",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "briefly",
+      "meaning_zh": "短暂地；一度",
+      "example": "The price slipped below that threshold only briefly, rather than staying there for an extended period.",
+      "analysis_zh": "briefly 修饰 slipped below，说明低于门槛的状态持续不久。slightly 说幅度小，即使跌幅很小也可能持续数天；它回答的不是这里的时长问题。 rather than staying there 明确对比短暂与持续。",
+      "cloze": "The price slipped below that threshold only ______, rather than staying there for an extended period.",
+      "answer": "briefly",
+      "accepted": [
+        "momentarily"
+      ],
+      "hint_zh": "rather than staying there 明确对比短暂与持续。",
+      "why_zh": "区分持续时间短和跌幅小。",
+      "imitation": {
+        "background_zh": "解释采购价格没有长期低于预算",
+        "sentence_en": "The quoted price briefly fell below our target.",
+        "translation_zh": "报价曾短暂低于我们的目标价。"
+      },
+      "context": {
+        "en": "The price slipped below that threshold only briefly, rather than staying there for an extended period.",
+        "zh": "价格只是短暂低于该门槛，并未长时间留在下方。"
+      }
+    },
+    {
+      "id": "2026-12-12-oil-upbeat",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "upbeat",
+      "meaning_zh": "乐观的；积极的",
+      "example": "Traders sounded more upbeat about the outlook as they weighed the latest political developments.",
+      "analysis_zh": "upbeat 可形容对前景持积极态度，经常和 about 搭配。relieved 强调担忧解除的情绪，却未必意味着预计前景改善；这里讨论的主要是对后续的看法。 about the outlook 提示考的是预期的情绪方向。",
+      "cloze": "Traders sounded more ______ about the outlook as they weighed the latest political developments.",
+      "answer": "upbeat",
+      "accepted": [
+        "optimistic",
+        "positive"
+      ],
+      "hint_zh": "about the outlook 提示考的是预期的情绪方向。",
+      "why_zh": "用形容词表达对未来的正面预期。",
+      "imitation": {
+        "background_zh": "会议后转述团队对下一阶段的态度",
+        "sentence_en": "The team sounded upbeat about the pilot after the quality review.",
+        "translation_zh": "质量评审后，团队对试产前景显得很乐观。"
+      },
+      "context": {
+        "en": "Traders sounded more upbeat about the outlook as they weighed the latest political developments.",
+        "zh": "交易员评估最新政治进展时，对后续前景显得更乐观。"
+      }
+    },
+    {
+      "id": "2026-12-12-milwaukee-scene",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "scene",
+      "meaning_zh": "事发现场",
+      "example": "Officers investigating the scene in Milwaukee were looking at the location where the violence happened.",
+      "analysis_zh": "the scene 在新闻中经常指事件发生的具体地点，the scene of the incident 是常见表达。view 是看到的景象或个人看法；这里不是在讨论视觉画面。 用 where the violence happened 判断是地点，不是观点或画面。",
+      "cloze": "Officers investigating the ______ in Milwaukee were looking at the location where the violence happened.",
+      "answer": "scene",
+      "accepted": [],
+      "hint_zh": "用 where the violence happened 判断是地点，不是观点或画面。",
+      "why_zh": "练习现场这一常见报道用法。",
+      "imitation": {
+        "background_zh": "转述一起普通交通事故的处理",
+        "sentence_en": "Police took statements at the scene of the crash.",
+        "translation_zh": "警员在车祸现场记录了证词。"
+      },
+      "context": {
+        "en": "Officers investigating the scene in Milwaukee were looking at the location where the violence happened.",
+        "zh": "调查密尔沃基事发现场的警员正在查看发生暴力事件的地点。"
+      }
+    },
+    {
+      "id": "2026-12-12-milwaukee-targeted",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "targeted",
+      "meaning_zh": "有明确针对对象的",
+      "example": "The police chief described the violence as a targeted attack, saying it was directed at a specific religious group rather than random.",
+      "analysis_zh": "targeted 在这里是过去分词作前置定语，强调对象是被选定的。deliberate 说明行为是有意的，但有意做某事不代表针对某一个群体，后半句补足了这个区别。 directed at a specific group 与 random 直接构成对比。",
+      "cloze": "The police chief described the violence as a ______ attack, saying it was directed at a specific religious group rather than random.",
+      "answer": "targeted",
+      "accepted": [],
+      "hint_zh": "directed at a specific group 与 random 直接构成对比。",
+      "why_zh": "区分有意与有特定对象的区别。",
+      "imitation": {
+        "background_zh": "解释团队为什么只抽查一个风险环节",
+        "sentence_en": "We launched a targeted review of packaging defects.",
+        "translation_zh": "我们对包装缺陷开展了一轮有针对性的审查。"
+      },
+      "context": {
+        "en": "The police chief described the violence as a targeted attack, saying it was directed at a specific religious group rather than random.",
+        "zh": "警察局长称这起暴力是针对特定宗教群体的袭击，并非随机事件。"
+      }
+    },
+    {
+      "id": "2026-12-12-milwaukee-community",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "community",
+      "meaning_zh": "群体；社区成员",
+      "example": "Police said the violence was directed against the local Muslim community as a group, not merely against a building.",
+      "analysis_zh": "community 指有共同信仰、身份或生活环境的人，在这里中心是人。mosque 指礼拜场所，不能承接 as a group，也会和后半句明确排除建筑的意思发生冲突。 as a group 说明对象是一群人，不是场所。",
+      "cloze": "Police said the violence was directed against the local Muslim ______ as a group, not merely against a building.",
+      "answer": "community",
+      "accepted": [],
+      "hint_zh": "as a group 说明对象是一群人，不是场所。",
+      "why_zh": "区分共同身份的人群和地理场所。",
+      "imitation": {
+        "background_zh": "向同事介绍社区活动的参与方",
+        "sentence_en": "The local cycling community organised a weekend ride.",
+        "translation_zh": "当地骑行爱好者组织了一次周末骑行。"
+      },
+      "context": {
+        "en": "Police said the violence was directed against the local Muslim community as a group, not merely against a building.",
+        "zh": "警方称，袭击针对的是当地穆斯林群体，不只是某座建筑。"
+      }
+    },
+    {
+      "id": "2026-12-12-boxing-anticipated",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "anticipated",
+      "meaning_zh": "备受期待的",
+      "example": "Joshua's bout with Fury was highly anticipated, drawing attention well before either boxer entered the ring.",
+      "analysis_zh": "anticipated 作形容词强调某件事在发生前就被期待。celebrated 一般形容已经享有声誉的事物，语义重心不在等待它发生；well before 正好点出了时间关系。 highly 和 well before 一起提示「事前期待」。",
+      "cloze": "Joshua's bout with Fury was highly ______, drawing attention well before either boxer entered the ring.",
+      "answer": "anticipated",
+      "accepted": [],
+      "hint_zh": "highly 和 well before 一起提示「事前期待」。",
+      "why_zh": "表达事件发生前的高度期待。",
+      "imitation": {
+        "background_zh": "描述一场球迷等了很久的比赛",
+        "sentence_en": "The highly anticipated rematch sold out in minutes.",
+        "translation_zh": "这场备受期待的重赛几分钟就卖光了票。"
+      },
+      "context": {
+        "en": "Joshua's bout with Fury was highly anticipated, drawing attention well before either boxer entered the ring.",
+        "zh": "约书亚与富里的比赛备受期待，在两位拳手登台前就受到关注。"
+      }
+    },
+    {
+      "id": "2026-12-12-boxing-contest",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "contest",
+      "meaning_zh": "较量；比赛",
+      "example": "Their contest drew a full house in Cardiff, though some spectators found the fight less gripping than they had hoped.",
+      "analysis_zh": "contest 在这里是名词，指赛场上的对抗。context 指语境或背景；后文 the fight 复指的正是这场拳赛，说明空格不是赛前形势或观众预期。 their 和后面复指的 the fight 把空格限定在赛事本身。",
+      "cloze": "Their ______ drew a full house in Cardiff, though some spectators found the fight less gripping than they had hoped.",
+      "answer": "contest",
+      "accepted": [
+        "bout",
+        "match"
+      ],
+      "hint_zh": "their 和后面复指的 the fight 把空格限定在赛事本身。",
+      "why_zh": "用后文的同指名词识别前文含义。",
+      "imitation": {
+        "background_zh": "评价一场比分一直很接近的比赛",
+        "sentence_en": "The contest stayed close until the final minute.",
+        "translation_zh": "这场较量直到最后一分钟仍难分高下。"
+      },
+      "context": {
+        "en": "Their contest drew a full house in Cardiff, though some spectators found the fight less gripping than they had hoped.",
+        "zh": "两人在加的夫的较量座无虚席，不过有些观众觉得比赛没有期待中精彩。"
+      }
+    },
+    {
+      "id": "2026-12-12-boxing-prime",
+      "date": "2026-12-12",
+      "type": "word",
+      "expression": "prime",
+      "meaning_zh": "巅峰期；全盛时期",
+      "example": "Both boxers were widely considered past their prime, with their peak years behind them.",
+      "analysis_zh": "past one's prime 是固定表达，指体能或能力最强的阶段已经结束。retirement 表示退役或退休，运动员可以早已过了全盛期却仍在参赛，两者不能等同。 peak years behind them 相当于对固定表达的直接解释。",
+      "cloze": "Both boxers were widely considered past their ______, with their peak years behind them.",
+      "answer": "prime",
+      "accepted": [],
+      "hint_zh": "peak years behind them 相当于对固定表达的直接解释。",
+      "why_zh": "掌握形容巅峰已过的固定搭配。",
+      "imitation": {
+        "background_zh": "评论老将近年的竞技状态",
+        "sentence_en": "Some thought the veteran was past his prime.",
+        "translation_zh": "有人认为这名老将已过巅峰期。"
+      },
+      "context": {
+        "en": "Both boxers were widely considered past their prime, with their peak years behind them.",
+        "zh": "人们普遍认为两位拳手都已过巅峰期，最强的岁月已经在身后。"
+      }
+    },
+    {
       "id": "2026-12-11-israel-confidence",
       "date": "2026-12-11",
       "type": "word",
@@ -15712,6 +16218,48 @@
     }
   ],
   "passages": [
+    {
+      "id": "2026-12-12-budget",
+      "date": "2026-12-12",
+      "title": "Federal agencies avoid a funding lapse",
+      "body": "The Senate passed a {{2026-12-12-budget-stopgap}} measure to keep federal agencies operating until a longer-term decision could be made. Both parties backed the bill, thereby {{2026-12-12-budget-averting}} an imminent shutdown. The measure {{2026-12-12-budget-extends}} most federal funding through March 19, setting a new deadline for a lasting agreement."
+    },
+    {
+      "id": "2026-12-12-ukraine",
+      "date": "2026-12-12",
+      "title": "Proposed pauses in the fighting",
+      "body": "Ukraine's president welcomed the proposed {{2026-12-12-ukraine-truces}} but stopped short of confirming that his country had formally agreed to them. The proposal had Washington's {{2026-12-12-ukraine-backing}}, giving it the support of a third government. The US president spoke to the two leaders {{2026-12-12-ukraine-separately}} rather than speaking with both on the same call."
+    },
+    {
+      "id": "2026-12-12-serbia",
+      "date": "2026-12-12",
+      "title": "Damage near the Serbian capital",
+      "body": "The affected town lies on the {{2026-12-12-serbia-outskirts}} of Belgrade, beyond the city centre. A local official said that very few houses had {{2026-12-12-serbia-escaped}} damage. Residents were {{2026-12-12-serbia-warned}} not to drink tap water after the incident."
+    },
+    {
+      "id": "2026-12-12-enforcement",
+      "date": "2026-12-12",
+      "title": "A change in West Bank enforcement",
+      "body": "Israel's new government said it would let security forces {{2026-12-12-enforcement-detain}} Jewish extremists in the West Bank by holding them in custody. The policy was announced for the {{2026-12-12-enforcement-occupied}} West Bank, referring to territory under military occupation. The mechanism can allow someone to be held without formal criminal {{2026-12-12-enforcement-charges}} being filed against them."
+    },
+    {
+      "id": "2026-12-12-oil",
+      "date": "2026-12-12",
+      "title": "Oil prices move lower",
+      "body": "Brent traded below 85 dollars per {{2026-12-12-oil-barrel}}, the standard unit in this oil quote. The price slipped below that threshold only {{2026-12-12-oil-briefly}}, rather than staying there for an extended period. Traders sounded more {{2026-12-12-oil-upbeat}} about the outlook as they weighed the latest political developments."
+    },
+    {
+      "id": "2026-12-12-milwaukee",
+      "date": "2026-12-12",
+      "title": "Police respond to a Milwaukee attack",
+      "body": "Officers investigating the {{2026-12-12-milwaukee-scene}} in Milwaukee were looking at the location where the violence happened. The police chief described the violence as a {{2026-12-12-milwaukee-targeted}} attack, saying it was directed at a specific religious group rather than random. Police said the violence was directed against the local Muslim {{2026-12-12-milwaukee-community}} as a group, not merely against a building."
+    },
+    {
+      "id": "2026-12-12-boxing",
+      "date": "2026-12-12",
+      "title": "Two heavyweights meet in Cardiff",
+      "body": "Joshua's bout with Fury was highly {{2026-12-12-boxing-anticipated}}, drawing attention well before either boxer entered the ring. Their {{2026-12-12-boxing-contest}} drew a full house in Cardiff, though some spectators found the fight less gripping than they had hoped. Both boxers were widely considered past their {{2026-12-12-boxing-prime}}, with their peak years behind them."
+    },
     {
       "id": "2026-12-11-israel",
       "date": "2026-12-11",
