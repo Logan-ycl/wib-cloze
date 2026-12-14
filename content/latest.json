@@ -1,565 +1,553 @@
 {
   "schema_version": 3,
   "edition": {
-    "date": "2026-12-12",
-    "title": "The World in Brief｜2026-12-12",
-    "summary_zh": "美国临时拨款、乌克兰停火提议、塞尔维亚事故、约旦河西岸政策、国际油价、密尔沃基事件与重量级拳赛。",
+    "date": "2026-12-14",
+    "title": "The World in Brief｜2026-12-14",
+    "summary_zh": "欧以关系、英国对俄制裁、塞尔维亚工厂事故、人工智能监管、甘肃地震、北海油田交易与加拿大前总理保罗·马丁。",
     "source_url": "https://www.economist.com/the-world-in-brief",
     "source_label": "The Economist · 订阅邮件学习版",
     "source_mode": "gmail",
     "is_demo": false,
-    "generated_at": "2026-12-12T22:56:20.081Z"
+    "generated_at": "2026-12-14T22:59:59.716Z"
   },
   "items": [
     {
-      "id": "2026-12-12-budget-stopgap",
-      "date": "2026-12-12",
+      "id": "2026-12-14-diplomacy-reset",
+      "date": "2026-12-14",
       "type": "word",
-      "expression": "stopgap",
-      "meaning_zh": "权宜的；临时过渡的",
-      "example": "The Senate passed a stopgap measure to keep federal agencies operating until a longer-term decision could be made.",
-      "analysis_zh": "stopgap 指为了避免眼下出现空档而采取的临时办法，常修饰 measure 或 funding。short-term 只说明时间短，不一定是用来填补另一个方案迟迟未定留下的缺口。 从 until a longer-term decision could be made 判断这是用来过渡的措施。",
-      "cloze": "The Senate passed a ______ measure to keep federal agencies operating until a longer-term decision could be made.",
-      "answer": "stopgap",
+      "expression": "reset",
+      "meaning_zh": "重置；重新调整",
+      "example": "Brussels signalled that it was prepared to reset its relationship with Israel after the election.",
+      "analysis_zh": "reset a relationship 指重新设定交往的方式与起点，不必把原有关系全部推翻。prepared to 后接动词原形。restore 侧重恢复原有状态，不能体现选举后可能调整相处方式这一点。",
+      "cloze": "Brussels signalled that it was prepared to ______ its relationship with Israel after the election.",
+      "answer": "reset",
+      "accepted": [],
+      "hint_zh": "选举之后要重新设定关系。",
+      "why_zh": "语境线索：选举之后要重新设定关系。",
+      "imitation": {
+        "background_zh": "换了项目负责人，双方愿意重新明确沟通规则。",
+        "sentence_en": "Both teams agreed to reset their working relationship.",
+        "translation_zh": "双方同意重新调整合作方式。"
+      },
+      "context": {
+        "en": "Brussels signalled that it was prepared to reset its relationship with Israel after the election.",
+        "zh": "选举之后，布鲁塞尔释放信号，愿意重新调整与以色列的关系。"
+      }
+    },
+    {
+      "id": "2026-12-14-diplomacy-desire",
+      "date": "2026-12-14",
+      "type": "word",
+      "expression": "desire",
+      "meaning_zh": "愿望；意愿",
+      "example": "The Commission read the election result as evidence of a public desire for change.",
+      "analysis_zh": "a desire for 是表示愿望的名词搭配，for 引出所期望的事物。此处是欧方从投票结果解读出的意愿；demand 语气更强，容易写成选民已经提出了明确要求。",
+      "cloze": "The Commission read the election result as evidence of a public ______ for change.",
+      "answer": "desire",
       "accepted": [
-        "temporary",
-        "interim"
+        "wish"
       ],
-      "hint_zh": "从 until a longer-term decision could be made 判断这是用来过渡的措施。",
-      "why_zh": "区分临时过渡方案和正式长期拨款。",
+      "hint_zh": "for change 引出选民希望发生的事。",
+      "why_zh": "语境线索：for change 引出选民希望发生的事。",
       "imitation": {
-        "background_zh": "正式供应商未到货时安排过渡采购",
-        "sentence_en": "We arranged a stopgap shipment to keep the line running.",
-        "translation_zh": "我们安排了一批过渡货源，让产线继续运转。"
+        "background_zh": "同事们普遍希望减少重复汇报。",
+        "sentence_en": "The survey showed a desire for fewer status meetings.",
+        "translation_zh": "调查显示大家希望减少进度会议。"
       },
       "context": {
-        "en": "The Senate passed a stopgap measure to keep federal agencies operating until a longer-term decision could be made.",
-        "zh": "参议院通过一项临时措施，让联邦机构在更长期的决定作出前继续运转。"
+        "en": "The Commission read the election result as evidence of a public desire for change.",
+        "zh": "欧盟委员会将选举结果视为民众希望改变的证据。"
       }
     },
     {
-      "id": "2026-12-12-budget-averting",
-      "date": "2026-12-12",
+      "id": "2026-12-14-diplomacy-regarding",
+      "date": "2026-12-14",
       "type": "word",
-      "expression": "averting",
-      "meaning_zh": "避免；防止（坏事发生）",
-      "example": "Both parties backed the bill, thereby averting an imminent shutdown.",
-      "analysis_zh": "avert 常以危机、灾难等本来可能发生的坏事为宾语。thereby 后的现在分词写明前一动作带来的结果；delay 只说推迟，并不意味着这次停摆已避免。 thereby 表明是结果，imminent 表示停摆原本就在眼前。",
-      "cloze": "Both parties backed the bill, thereby ______ an imminent shutdown.",
-      "answer": "averting",
+      "expression": "regarding",
+      "meaning_zh": "关于；涉及",
+      "example": "The new foreign minister said he would seek improvements in conditions regarding Palestinians.",
+      "analysis_zh": "regarding 作介词，后面直接接所涉及的人或事，不需要额外加 to。它限定讨论对象；despite 表让步，because of 表原因，把这两种关系塞进本句都会改变原意。",
+      "cloze": "The new foreign minister said he would seek improvements in conditions ______ Palestinians.",
+      "answer": "regarding",
+      "accepted": [],
+      "hint_zh": "空后直接接讨论所涉及的人。",
+      "why_zh": "语境线索：空后直接接讨论所涉及的人。",
+      "imitation": {
+        "background_zh": "给土耳其团队回信时明确询问的事项。",
+        "sentence_en": "I have a question regarding the delivery terms.",
+        "translation_zh": "关于交付条款，我有个问题。"
+      },
+      "context": {
+        "en": "The new foreign minister said he would seek improvements in conditions regarding Palestinians.",
+        "zh": "新任外长表示，将设法改善涉及巴勒斯坦人的状况。"
+      }
+    },
+    {
+      "id": "2026-12-14-uk-policy-sector",
+      "date": "2026-12-14",
+      "type": "word",
+      "expression": "sector",
+      "meaning_zh": "行业；领域",
+      "example": "London attributed an earlier cyber incident affecting Britain’s energy sector to a Russian intelligence unit.",
+      "analysis_zh": "energy sector 是指整个能源行业的惯常搭配，sector 可涵盖多种企业与相关基础设施。company 只指单个公司；market 更突出交易活动，本句是在界定受影响的行业范围。",
+      "cloze": "London attributed an earlier cyber incident affecting Britain’s energy ______ to a Russian intelligence unit.",
+      "answer": "sector",
+      "accepted": [],
+      "hint_zh": "影响范围是能源行业，不是单一企业。",
+      "why_zh": "语境线索：影响范围是能源行业，不是单一企业。",
+      "imitation": {
+        "background_zh": "比较医疗行业的招标和消费品的不同。",
+        "sentence_en": "Payment terms vary across the healthcare sector.",
+        "translation_zh": "医疗行业内的付款条款各有不同。"
+      },
+      "context": {
+        "en": "London attributed an earlier cyber incident affecting Britain’s energy sector to a Russian intelligence unit.",
+        "zh": "英国政府将此前一起影响英国能源行业的网络事件归因于俄罗斯的一个情报单位。"
+      }
+    },
+    {
+      "id": "2026-12-14-uk-policy-outlined",
+      "date": "2026-12-14",
+      "type": "word",
+      "expression": "outlined",
+      "meaning_zh": "概述；列出要点",
+      "example": "The prime minister outlined the government’s response without describing every detail.",
+      "analysis_zh": "outline 这里是动词，表示勾勒主要内容。without describing every detail 是范围线索；过去时对应当时的表态。finalised 指定案，并不表示把要点介绍给听众。",
+      "cloze": "The prime minister ______ the government’s response without describing every detail.",
+      "answer": "outlined",
       "accepted": [
-        "preventing"
+        "summarised",
+        "summarized"
       ],
-      "hint_zh": "thereby 表明是结果，imminent 表示停摆原本就在眼前。",
-      "why_zh": "用结果分词描述成功避免的状况。",
+      "hint_zh": "只讲主要内容，没有展开细节。",
+      "why_zh": "语境线索：只讲主要内容，没有展开细节。",
       "imitation": {
-        "background_zh": "临时调整排产避免缺货",
-        "sentence_en": "We moved the order forward, thereby averting a stockout.",
-        "translation_zh": "我们提前安排了这笔订单，从而避免了缺货。"
+        "background_zh": "开会前先把订单交付流程讲一遍。",
+        "sentence_en": "We outlined the order process before discussing exceptions.",
+        "translation_zh": "讨论例外前，我们先概述了订单流程。"
       },
       "context": {
-        "en": "Both parties backed the bill, thereby averting an imminent shutdown.",
-        "zh": "两党支持这项法案，从而避免了迫在眉睫的停摆。"
+        "en": "The prime minister outlined the government’s response without describing every detail.",
+        "zh": "首相概述了政府的回应，没有逐一说明细节。"
       }
     },
     {
-      "id": "2026-12-12-budget-extends",
-      "date": "2026-12-12",
+      "id": "2026-12-14-uk-policy-sanctions",
+      "date": "2026-12-14",
       "type": "word",
-      "expression": "extends",
-      "meaning_zh": "延长；把期限延至",
-      "example": "The measure extends most federal funding through March 19, setting a new deadline for a lasting agreement.",
-      "analysis_zh": "extends 在这里调整既有拨款的有效期。through March 19 表示覆盖3月19日这一日；increase 则容易被理解为扩大拨款金额，句子并未说金额增长。 日期及 new deadline 都指向时间延长，而非预算增加。",
-      "cloze": "The measure ______ most federal funding through March 19, setting a new deadline for a lasting agreement.",
-      "answer": "extends",
+      "expression": "sanctions",
+      "meaning_zh": "制裁措施",
+      "example": "London announced new sanctions against the unit it held responsible, a formal penalty rather than a warning.",
+      "analysis_zh": "sanctions 在外交新闻里是正式的限制或处罚措施，常用 sanctions against 表示对象。warning 只是警告，谈不上已经宣布限制；这里复数名词也呼应一组政府措施。",
+      "cloze": "London announced new ______ against the unit it held responsible, a formal penalty rather than a warning.",
+      "answer": "sanctions",
       "accepted": [],
-      "hint_zh": "日期及 new deadline 都指向时间延长，而非预算增加。",
-      "why_zh": "区分延长期限与增加预算金额。",
+      "hint_zh": "against 后是受正式限制的对象。",
+      "why_zh": "语境线索：against 后是受正式限制的对象。",
       "imitation": {
-        "background_zh": "更新供应商报价有效期",
-        "sentence_en": "The amendment extends the price guarantee through June 30.",
-        "translation_zh": "这份修订将价格保证延长至6月30日。"
+        "background_zh": "简报区分外交抗议与正式限制。",
+        "sentence_en": "The statement criticised the decision but announced no sanctions.",
+        "translation_zh": "声明批评了该决定，但没有宣布制裁。"
       },
       "context": {
-        "en": "The measure extends most federal funding through March 19, setting a new deadline for a lasting agreement.",
-        "zh": "该措施把联邦政府大部分拨款延至3月19日，为达成更长久的协议设定了新的期限。"
+        "en": "London announced new sanctions against the unit it held responsible, a formal penalty rather than a warning.",
+        "zh": "英国政府宣布对其认定应负责的单位采取新制裁，这是正式处罚，不只是警告。"
       }
     },
     {
-      "id": "2026-12-12-ukraine-truces",
-      "date": "2026-12-12",
+      "id": "2026-12-14-serbia-mourning",
+      "date": "2026-12-14",
       "type": "word",
-      "expression": "truces",
-      "meaning_zh": "休战；暂时停火（复数）",
-      "example": "Ukraine's president welcomed the proposed truces but stopped short of confirming that his country had formally agreed to them.",
-      "analysis_zh": "truces 指交战方暂时停止交战的安排。proposed 和 stopped short of 指出安排仍未获双方确认；peace treaties 指正式的和平条约，范围和期限都比这里大。 them 和不止一项拟议安排对应，因此用复数。",
-      "cloze": "Ukraine's president welcomed the proposed ______ but stopped short of confirming that his country had formally agreed to them.",
-      "answer": "truces",
+      "expression": "mourning",
+      "meaning_zh": "哀悼；悼念",
+      "example": "Serbia declared three days of national mourning after a deadly factory explosion.",
+      "analysis_zh": "national mourning 指一个国家正式悼念逝者，常与 declare a period of 搭配。sadness 指个人的悲伤情绪，不能自然表达政府正式设立的举国纪念时段。",
+      "cloze": "Serbia declared three days of national ______ after a deadly factory explosion.",
+      "answer": "mourning",
+      "accepted": [],
+      "hint_zh": "national 与全国正式纪念相呼应。",
+      "why_zh": "语境线索：national 与全国正式纪念相呼应。",
+      "imitation": {
+        "background_zh": "描述学校安排纪念活动。",
+        "sentence_en": "The town observed a day of mourning.",
+        "translation_zh": "镇上举行了一天的哀悼活动。"
+      },
+      "context": {
+        "en": "Serbia declared three days of national mourning after a deadly factory explosion.",
+        "zh": "工厂爆炸造成人员死亡后，塞尔维亚宣布全国哀悼三天。"
+      }
+    },
+    {
+      "id": "2026-12-14-serbia-premises",
+      "date": "2026-12-14",
+      "type": "word",
+      "expression": "premises",
+      "meaning_zh": "场所；经营用地及建筑",
+      "example": "Officials said safety and security measures would be tightened at industrial premises.",
+      "analysis_zh": "premises 在此通常用复数形式，指某企业或机构占用的建筑和地块，常出现在 on the premises 中。industry 指抽象行业，而 industrial premises 指可进入、管理或检查的具体场所。",
+      "cloze": "Officials said safety and security measures would be tightened at industrial ______.",
+      "answer": "premises",
       "accepted": [
-        "ceasefires"
+        "sites"
       ],
-      "hint_zh": "them 和不止一项拟议安排对应，因此用复数。",
-      "why_zh": "用复数标出多段暂时停火。",
+      "hint_zh": "industrial 后需要一个表示厂区等实体地点的名词。",
+      "why_zh": "语境线索：industrial 后需要一个表示厂区等实体地点的名词。",
       "imitation": {
-        "background_zh": "概述两项暂停交战的协议",
-        "sentence_en": "Both sides observed brief truces during the talks.",
-        "translation_zh": "双方在谈判期间短暂停过几次火。"
+        "background_zh": "提醒供应商司机现场有安全要求。",
+        "sentence_en": "Drivers must wear safety shoes on the premises.",
+        "translation_zh": "司机在厂区内必须穿安全鞋。"
       },
       "context": {
-        "en": "Ukraine's president welcomed the proposed truces but stopped short of confirming that his country had formally agreed to them.",
-        "zh": "乌克兰总统对拟议的停火表示支持，但没有确认乌方已正式同意。"
+        "en": "Officials said safety and security measures would be tightened at industrial premises.",
+        "zh": "官员表示将加强工业场所的安全和安保措施。"
       }
     },
     {
-      "id": "2026-12-12-ukraine-backing",
-      "date": "2026-12-12",
+      "id": "2026-12-14-serbia-sabotage",
+      "date": "2026-12-14",
       "type": "word",
-      "expression": "backing",
-      "meaning_zh": "支持；声援",
-      "example": "The proposal had Washington's backing, giving it the support of a third government.",
-      "analysis_zh": "have someone's backing 表示已获支持。这里的支持是外交立场，句子并未涉及出钱；funding 虽也可能是 backing 的表现方式，却比本文事实具体得多。 第三国公开支持，与提供拨款或充当担保人不是一回事。",
-      "cloze": "The proposal had Washington's ______, giving it the support of a third government.",
-      "answer": "backing",
+      "expression": "sabotage",
+      "meaning_zh": "蓄意破坏",
+      "example": "Investigators had not ruled out sabotage, but there was no confirmed finding of deliberate damage.",
+      "analysis_zh": "rule out 表示排除某种可能性，此处否定表示还未排除。sabotage 强调故意破坏，常作不可数名词；accident 暗示非故意，和 deliberate damage 给出的回指线索相反。",
+      "cloze": "Investigators had not ruled out ______, but there was no confirmed finding of deliberate damage.",
+      "answer": "sabotage",
+      "accepted": [],
+      "hint_zh": "deliberate damage 回指故意破坏的可能。",
+      "why_zh": "语境线索：deliberate damage 回指故意破坏的可能。",
+      "imitation": {
+        "background_zh": "复盘时区分设备故障和故意破坏。",
+        "sentence_en": "The report found no evidence of sabotage.",
+        "translation_zh": "报告没有发现蓄意破坏的证据。"
+      },
+      "context": {
+        "en": "Investigators had not ruled out sabotage, but there was no confirmed finding of deliberate damage.",
+        "zh": "调查尚未排除蓄意破坏，但并未确认存在人为故意破坏。"
+      }
+    },
+    {
+      "id": "2026-12-14-ai-policy-incoming",
+      "date": "2026-12-14",
+      "type": "word",
+      "expression": "incoming",
+      "meaning_zh": "即将上任的；新一届的",
+      "example": "Microsoft’s president addressed the incoming Congress, whose new members were due to take office.",
+      "analysis_zh": "incoming 放在名词前，表示即将就任或到来。新成员还未就职是时间线索。outgoing 同样能修饰 Congress，但指即将卸任的一届，时间方向正好相反。",
+      "cloze": "Microsoft’s president addressed the ______ Congress, whose new members were due to take office.",
+      "answer": "incoming",
+      "accepted": [],
+      "hint_zh": "新成员尚未正式就职。",
+      "why_zh": "语境线索：新成员尚未正式就职。",
+      "imitation": {
+        "background_zh": "准备和接任的项目经理交接。",
+        "sentence_en": "We briefed the incoming project manager on the open risks.",
+        "translation_zh": "我们向即将接任的项目经理介绍了尚未解决的风险。"
+      },
+      "context": {
+        "en": "Microsoft’s president addressed the incoming Congress, whose new members were due to take office.",
+        "zh": "微软总裁向即将上任的新一届国会发出了呼吁。"
+      }
+    },
+    {
+      "id": "2026-12-14-ai-policy-regulating",
+      "date": "2026-12-14",
+      "type": "word",
+      "expression": "regulating",
+      "meaning_zh": "制定规则约束；监管",
+      "example": "He urged lawmakers to move faster on regulating AI by setting rules for its use.",
+      "analysis_zh": "on 后面跟动名词，regulating 指设置并执行规则，不只是观察行业变化。monitoring 只表示监测；by setting rules 明确要求有制度约束，所以选监管义。",
+      "cloze": "He urged lawmakers to move faster on ______ AI by setting rules for its use.",
+      "answer": "regulating",
+      "accepted": [],
+      "hint_zh": "on 后接动名词，setting rules 指向监管。",
+      "why_zh": "语境线索：on 后接动名词，setting rules 指向监管。",
+      "imitation": {
+        "background_zh": "谈公司对人工智能工具的使用规范。",
+        "sentence_en": "The committee is working on regulating the use of AI in recruitment.",
+        "translation_zh": "委员会正在制定招聘中使用人工智能的规则。"
+      },
+      "context": {
+        "en": "He urged lawmakers to move faster on regulating AI by setting rules for its use.",
+        "zh": "他敦促议员加快制定人工智能使用规则，加强监管。"
+      }
+    },
+    {
+      "id": "2026-12-14-ai-policy-uncertain",
+      "date": "2026-12-14",
+      "type": "word",
+      "expression": "uncertain",
+      "meaning_zh": "不确定的",
+      "example": "Anthropic changed a risk label to uncertain, signalling that it could not confidently classify the risk as low.",
+      "analysis_zh": "uncertain 描述证据不足、尚不能确定，而非把风险变成已确认的高风险。changed a label to 后接评级标签；unsafe 会直接下安全结论，超过这里能够下的判断。",
+      "cloze": "Anthropic changed a risk label to ______, signalling that it could not confidently classify the risk as low.",
+      "answer": "uncertain",
       "accepted": [
-        "support"
+        "undetermined"
       ],
-      "hint_zh": "第三国公开支持，与提供拨款或充当担保人不是一回事。",
-      "why_zh": "区分外交支持与资金支持。",
+      "hint_zh": "证据不足以继续归为低风险。",
+      "why_zh": "语境线索：证据不足以继续归为低风险。",
       "imitation": {
-        "background_zh": "争取管理层支持调整补货规则",
-        "sentence_en": "The proposal has management's backing.",
-        "translation_zh": "这项提议得到了管理层支持。"
+        "background_zh": "供应商还没给书面交付承诺。",
+        "sentence_en": "The delivery date remains uncertain until the supplier replies.",
+        "translation_zh": "供应商回复前，交付日期仍不确定。"
       },
       "context": {
-        "en": "The proposal had Washington's backing, giving it the support of a third government.",
-        "zh": "提议得到了华盛顿支持，也就有了第三国政府的支持。"
+        "en": "Anthropic changed a risk label to uncertain, signalling that it could not confidently classify the risk as low.",
+        "zh": "Anthropic 将风险标签改为不确定，表示不能有把握地把这项风险归为低风险。"
       }
     },
     {
-      "id": "2026-12-12-ukraine-separately",
-      "date": "2026-12-12",
+      "id": "2026-12-14-gansu-rubble",
+      "date": "2026-12-14",
       "type": "word",
-      "expression": "separately",
-      "meaning_zh": "分别地；单独地",
-      "example": "The US president spoke to the two leaders separately rather than speaking with both on the same call.",
-      "analysis_zh": "separately 修饰 spoke，表明两次对话各自进行。privately 说明对话不公开，但即使是闭门会谈也可以同时有两方参加，不能代替这里的分别通话。 rather than 后面的 same call 明确指出对比维度。",
-      "cloze": "The US president spoke to the two leaders ______ rather than speaking with both on the same call.",
-      "answer": "separately",
+      "expression": "rubble",
+      "meaning_zh": "（建筑坍塌后的）瓦砾",
+      "example": "Crews searched through the rubble of buildings damaged by the earthquake.",
+      "analysis_zh": "rubble 通常是不可数名词，指建筑受损后散落成堆的砖石，常与 search through 连用。dust 只指尘土，wreckage 又常指车辆等毁损残骸；buildings 限定了典型语境。",
+      "cloze": "Crews searched through the ______ of buildings damaged by the earthquake.",
+      "answer": "rubble",
+      "accepted": [],
+      "hint_zh": "受损建筑留下大量砖石碎块。",
+      "why_zh": "语境线索：受损建筑留下大量砖石碎块。",
+      "imitation": {
+        "background_zh": "描述旧建筑拆除后的现场。",
+        "sentence_en": "The crew cleared the rubble from the entrance.",
+        "translation_zh": "工人把入口处的瓦砾清走了。"
+      },
+      "context": {
+        "en": "Crews searched through the rubble of buildings damaged by the earthquake.",
+        "zh": "救援人员在地震受损建筑的瓦砾里搜寻。"
+      }
+    },
+    {
+      "id": "2026-12-14-gansu-rural",
+      "date": "2026-12-14",
+      "type": "word",
+      "expression": "rural",
+      "meaning_zh": "农村的；乡村地区的",
+      "example": "The search extended to rural communities in the countryside, away from the larger towns.",
+      "analysis_zh": "rural 修饰社区或地区，指出其地处乡村。in the countryside 提供同义线索。remote 只表示偏远，有的乡村靠近城镇，不一定偏远；urban 则指城市地区。",
+      "cloze": "The search extended to ______ communities in the countryside, away from the larger towns.",
+      "answer": "rural",
+      "accepted": [],
+      "hint_zh": "in the countryside 是同义线索。",
+      "why_zh": "语境线索：in the countryside 是同义线索。",
+      "imitation": {
+        "background_zh": "谈基层医院的物流。",
+        "sentence_en": "The new route reaches three rural clinics.",
+        "translation_zh": "新线路覆盖三家乡村诊所。"
+      },
+      "context": {
+        "en": "The search extended to rural communities in the countryside, away from the larger towns.",
+        "zh": "搜救范围扩大到远离较大城镇的乡村社区。"
+      }
+    },
+    {
+      "id": "2026-12-14-gansu-survivors",
+      "date": "2026-12-14",
+      "type": "word",
+      "expression": "survivors",
+      "meaning_zh": "幸存者",
+      "example": "Heavy snow and freezing temperatures added to the difficulties facing survivors who had lived through the quake.",
+      "analysis_zh": "survivors 指活着度过致命事件的人，后面的 lived through 从句明确这个范围。rescuers 侧重实施救援的角色，不能用来指所有需要在严寒中得到帮助的幸存者。",
+      "cloze": "Heavy snow and freezing temperatures added to the difficulties facing ______ who had lived through the quake.",
+      "answer": "survivors",
+      "accepted": [],
+      "hint_zh": "后面的从句说明这些人经历地震而活了下来。",
+      "why_zh": "语境线索：后面的从句说明这些人经历地震而活了下来。",
+      "imitation": {
+        "background_zh": "讲灾后社区援助的对象。",
+        "sentence_en": "Volunteers arranged temporary shelter for survivors.",
+        "translation_zh": "志愿者为幸存者安排了临时住所。"
+      },
+      "context": {
+        "en": "Heavy snow and freezing temperatures added to the difficulties facing survivors who had lived through the quake.",
+        "zh": "大雪和严寒加剧了地震幸存者面临的困难。"
+      }
+    },
+    {
+      "id": "2026-12-14-north-sea-assets",
+      "date": "2026-12-14",
+      "type": "word",
+      "expression": "assets",
+      "meaning_zh": "资产",
+      "example": "BP sold North Sea oil assets, including producing interests rather than just the oil already extracted.",
+      "analysis_zh": "oil assets 可包括具有经济价值的油田权益和相关业务，不只指油本身。这里的 interests 在交易语境是权益；inventory 侧重存货，无法概括持续生产的权益。",
+      "cloze": "BP sold North Sea oil ______, including producing interests rather than just the oil already extracted.",
+      "answer": "assets",
+      "accepted": [],
+      "hint_zh": "交易包括具有持续生产价值的权益。",
+      "why_zh": "语境线索：交易包括具有持续生产价值的权益。",
+      "imitation": {
+        "background_zh": "说清生产设备属于固定资产。",
+        "sentence_en": "The plant’s main assets include two packaging lines.",
+        "translation_zh": "工厂的主要资产包括两条包装线。"
+      },
+      "context": {
+        "en": "BP sold North Sea oil assets, including producing interests rather than just the oil already extracted.",
+        "zh": "BP 同意出售北海石油资产，包括生产权益，而不仅是已开采的石油。"
+      }
+    },
+    {
+      "id": "2026-12-14-north-sea-depending",
+      "date": "2026-12-14",
+      "type": "word",
+      "expression": "depending",
+      "meaning_zh": "取决于；视……而定",
+      "example": "The final price could reach $3.6 billion, depending on future production.",
+      "analysis_zh": "depending on 作补充条件，逗号前的 could 表示价格并非确定。固定组合是 depend on；regardless of 表示不论条件，与产量会影响最终价格的逻辑正相反。",
+      "cloze": "The final price could reach $3.6 billion, ______ on future production.",
+      "answer": "depending",
+      "accepted": [],
+      "hint_zh": "未来产量是最终价格的条件。",
+      "why_zh": "语境线索：未来产量是最终价格的条件。",
+      "imitation": {
+        "background_zh": "报价是否含国内运费仍要看贸易条款。",
+        "sentence_en": "The quote may change, depending on the delivery terms.",
+        "translation_zh": "报价可能会变，具体取决于交付条款。"
+      },
+      "context": {
+        "en": "The final price could reach $3.6 billion, depending on future production.",
+        "zh": "视未来产量而定，最终价格可能达到 36 亿美元。"
+      }
+    },
+    {
+      "id": "2026-12-14-north-sea-stake",
+      "date": "2026-12-14",
+      "type": "word",
+      "expression": "stake",
+      "meaning_zh": "股权份额；持股",
+      "example": "BP had also sold a 5% stake in a Norwegian oil company, divesting only a share of the business.",
+      "analysis_zh": "a stake in 表示持有某公司的股权或权益，百分比是强线索。contract 可以表示商业关系，但没有持股含义。此处出售的是持股比例，不能理解为 BP 卖掉整家公司。",
+      "cloze": "BP had also sold a 5% ______ in a Norwegian oil company, divesting only a share of the business.",
+      "answer": "stake",
       "accepted": [
-        "individually"
+        "share"
       ],
-      "hint_zh": "rather than 后面的 same call 明确指出对比维度。",
-      "why_zh": "区分分别通话与联合通话。",
+      "hint_zh": "a 5% 与 in the company 一起限定股权。",
+      "why_zh": "语境线索：a 5% 与 in the company 一起限定股权。",
       "imitation": {
-        "background_zh": "会前先分别了解两个供应商的想法",
-        "sentence_en": "I spoke to the two suppliers separately before the joint call.",
-        "translation_zh": "联席电话会前，我分别和两家供应商聊了聊。"
+        "background_zh": "讨论投资方少数持股。",
+        "sentence_en": "The investor acquired a small stake in the distributor.",
+        "translation_zh": "投资方买入了该经销商的一小部分股权。"
       },
       "context": {
-        "en": "The US president spoke to the two leaders separately rather than speaking with both on the same call.",
-        "zh": "美国总统分别同两位领导人通话，没有让双方参加同一通电话。"
+        "en": "BP had also sold a 5% stake in a Norwegian oil company, divesting only a share of the business.",
+        "zh": "BP 此前还出售了一家挪威石油公司 5% 的股份，只出售了该公司的一部分股权。"
       }
     },
     {
-      "id": "2026-12-12-serbia-outskirts",
-      "date": "2026-12-12",
+      "id": "2026-12-14-martin-premiership",
+      "date": "2026-12-14",
       "type": "word",
-      "expression": "outskirts",
-      "meaning_zh": "市郊；外围地带",
-      "example": "The affected town lies on the outskirts of Belgrade, beyond the city centre.",
-      "analysis_zh": "outskirts 几乎总用复数，典型搭配是 on the outskirts of，指城镇的外围。suburbs 也指市郊居住区，但更常用 in the suburbs，直接放入这个 on 结构不够自然。 on the 和 of Belgrade 把词义与固定搭配一起锁定。",
-      "cloze": "The affected town lies on the ______ of Belgrade, beyond the city centre.",
-      "answer": "outskirts",
+      "expression": "premiership",
+      "meaning_zh": "总理任期；首相任期",
+      "example": "During Martin’s premiership, his government changed Canadian law to recognise same-sex marriage.",
+      "analysis_zh": "premiership 指担任总理或首相的时期，during 后需要表示一段时间的名词。appointment 指任命那一刻或某次任用，不能自然表示立法发生在整个任期之内。",
+      "cloze": "During Martin’s ______, his government changed Canadian law to recognise same-sex marriage.",
+      "answer": "premiership",
       "accepted": [],
-      "hint_zh": "on the 和 of Belgrade 把词义与固定搭配一起锁定。",
-      "why_zh": "用固定介词定位城市外围。",
+      "hint_zh": "during 后是担任总理的整个时期。",
+      "why_zh": "语境线索：during 后是担任总理的整个时期。",
       "imitation": {
-        "background_zh": "描述靠近城市边缘的仓库",
-        "sentence_en": "The new warehouse is on the outskirts of Shenzhen.",
-        "translation_zh": "新仓库位于深圳市郊。"
+        "background_zh": "对比某总理在任时期内的政策。",
+        "sentence_en": "Several reforms were introduced during her premiership.",
+        "translation_zh": "她担任总理期间推行了多项改革。"
       },
       "context": {
-        "en": "The affected town lies on the outskirts of Belgrade, beyond the city centre.",
-        "zh": "受影响的城镇位于贝尔格莱德的外围，远离市中心。"
+        "en": "During Martin’s premiership, his government changed Canadian law to recognise same-sex marriage.",
+        "zh": "马丁任加拿大总理期间，其政府修改法律，承认同性婚姻。"
       }
     },
     {
-      "id": "2026-12-12-serbia-escaped",
-      "date": "2026-12-12",
+      "id": "2026-12-14-martin-inherited",
+      "date": "2026-12-14",
       "type": "word",
-      "expression": "escaped",
-      "meaning_zh": "免于；躲过",
-      "example": "A local official said that very few houses had escaped damage.",
-      "analysis_zh": "escape 可直接跟 damage，表示没有受到损坏。句中主语是房屋，不涉及逃跑；sustained damage 虽然也是自然搭配，却意味着遭到损坏，与原意完全相反。 very few 说明幸免的房屋不多，别把它误读成只有少数房屋受损。",
-      "cloze": "A local official said that very few houses had ______ damage.",
-      "answer": "escaped",
-      "accepted": [
-        "avoided"
-      ],
-      "hint_zh": "very few 说明幸免的房屋不多，别把它误读成只有少数房屋受损。",
-      "why_zh": "用主动动词表达幸免，对比损坏语义。",
-      "imitation": {
-        "background_zh": "说明哪些包装在运输中幸免",
-        "sentence_en": "Only two cartons escaped damage during transport.",
-        "translation_zh": "运输中只有两箱货没有受损。"
-      },
-      "context": {
-        "en": "A local official said that very few houses had escaped damage.",
-        "zh": "当地官员说，只有很少的房屋没有受到损坏。"
-      }
-    },
-    {
-      "id": "2026-12-12-serbia-warned",
-      "date": "2026-12-12",
-      "type": "word",
-      "expression": "warned",
-      "meaning_zh": "警告；提醒防范危险",
-      "example": "Residents were warned not to drink tap water after the incident.",
-      "analysis_zh": "warn someone not to do something 表示提醒对方不要做可能有风险的事。recommend 则偏普通建议，而且一般不用 recommend someone not to do 这个结构。 not to drink 是警告的具体内容，居民是被提醒的人。",
-      "cloze": "Residents were ______ not to drink tap water after the incident.",
-      "answer": "warned",
-      "accepted": [
-        "advised"
-      ],
-      "hint_zh": "not to drink 是警告的具体内容，居民是被提醒的人。",
-      "why_zh": "练习 warn 的被动结构与不定式。",
-      "imitation": {
-        "background_zh": "复述突发供水通知",
-        "sentence_en": "Residents were warned not to use the water until testing was complete.",
-        "translation_zh": "居民接到警告，在检测完成前不要用水。"
-      },
-      "context": {
-        "en": "Residents were warned not to drink tap water after the incident.",
-        "zh": "事故后，当地居民接到警告，不要饮用自来水。"
-      }
-    },
-    {
-      "id": "2026-12-12-enforcement-detain",
-      "date": "2026-12-12",
-      "type": "word",
-      "expression": "detain",
-      "meaning_zh": "拘留；扣留",
-      "example": "Israel's new government said it would let security forces detain Jewish extremists in the West Bank by holding them in custody.",
-      "analysis_zh": "detain 强调限制一个人的自由并将其扣留，可能发生在正式指控之前。convict 指法院判定有罪，需要一个司法结论，本句只谈恢复拘留权限。 holding them in custody 解释的是扣留人身，并未宣告有罪。",
-      "cloze": "Israel's new government said it would let security forces ______ Jewish extremists in the West Bank by holding them in custody.",
-      "answer": "detain",
+      "expression": "inherited",
+      "meaning_zh": "继承；接手前任留下的事",
+      "example": "A scandal Martin inherited from the previous administration overshadowed his government.",
+      "analysis_zh": "inherited from 除了继承财产，也表示接任后不得不处理前任留下的问题。from the previous administration 给出来源；created 反而会把丑闻起因归到马丁本人。",
+      "cloze": "A scandal Martin ______ from the previous administration overshadowed his government.",
+      "answer": "inherited",
       "accepted": [],
-      "hint_zh": "holding them in custody 解释的是扣留人身，并未宣告有罪。",
-      "why_zh": "区分限制人身自由与正式定罪。",
+      "hint_zh": "from the previous administration 说明问题的来源。",
+      "why_zh": "语境线索：from the previous administration 说明问题的来源。",
       "imitation": {
-        "background_zh": "说明执法和判决的区别",
-        "sentence_en": "Officers can detain a suspect without deciding guilt.",
-        "translation_zh": "执法人员可以拘留嫌疑人，但不能由此判定有罪。"
+        "background_zh": "新负责人接手前任留下的进度问题。",
+        "sentence_en": "The new lead inherited a backlog from the previous team.",
+        "translation_zh": "新负责人接手了上个团队留下的积压任务。"
       },
       "context": {
-        "en": "Israel's new government said it would let security forces detain Jewish extremists in the West Bank by holding them in custody.",
-        "zh": "以色列新政府表示，将允许安全部队在约旦河西岸拘留犹太极端分子。"
+        "en": "A scandal Martin inherited from the previous administration overshadowed his government.",
+        "zh": "前一届政府遗留下来的丑闻给马丁政府蒙上了阴影。"
       }
     },
     {
-      "id": "2026-12-12-enforcement-occupied",
-      "date": "2026-12-12",
+      "id": "2026-12-14-martin-foundation",
+      "date": "2026-12-14",
       "type": "word",
-      "expression": "occupied",
-      "meaning_zh": "被占领的",
-      "example": "The policy was announced for the occupied West Bank, referring to territory under military occupation.",
-      "analysis_zh": "occupied 在地缘政治语境中描述某地处于军事占领状态。它也能形容座位有人或房间在使用，但此处修饰领土，不能理解成热闹拥挤或居民很多。 territory under military occupation 明确给出了本题所需的领土含义。",
-      "cloze": "The policy was announced for the ______ West Bank, referring to territory under military occupation.",
-      "answer": "occupied",
+      "expression": "foundation",
+      "meaning_zh": "基金会",
+      "example": "After leaving office, Martin set up a foundation to support Indigenous youth.",
+      "analysis_zh": "set up a foundation 指建立一个长期运作的组织，常以公益为目的。这里的 support Indigenous youth 指建立机构的宗旨；物理意义的地基则用 lay a foundation 等搭配。",
+      "cloze": "After leaving office, Martin set up a ______ to support Indigenous youth.",
+      "answer": "foundation",
       "accepted": [],
-      "hint_zh": "territory under military occupation 明确给出了本题所需的领土含义。",
-      "why_zh": "辨认 occupied 在地缘报道中的语义。",
+      "hint_zh": "set up 与支持青少年表明是公益机构。",
+      "why_zh": "语境线索：set up 与支持青少年表明是公益机构。",
       "imitation": {
-        "background_zh": "翻译一篇讨论领土状态的新闻",
-        "sentence_en": "The report described daily life in the occupied territory.",
-        "translation_zh": "报道描述了被占领土上的日常生活。"
+        "background_zh": "地方公益机构为学生设立奖学金。",
+        "sentence_en": "The foundation funds scholarships for local students.",
+        "translation_zh": "这家基金会资助当地学生的奖学金。"
       },
       "context": {
-        "en": "The policy was announced for the occupied West Bank, referring to territory under military occupation.",
-        "zh": "这项政策是针对被占领的约旦河西岸宣布的，此处指处于军事占领之下的领土。"
-      }
-    },
-    {
-      "id": "2026-12-12-enforcement-charges",
-      "date": "2026-12-12",
-      "type": "word",
-      "expression": "charges",
-      "meaning_zh": "指控；控罪（复数）",
-      "example": "The mechanism can allow someone to be held without formal criminal charges being filed against them.",
-      "analysis_zh": "charges 可以指费用，也可以指刑事指控。criminal 和 filed against them 两处线索说明这是法律语义，主语被拘留也不等于已经被起诉或定罪。 formal criminal 和 filed against 是区分「收费」与「指控」的关键。",
-      "cloze": "The mechanism can allow someone to be held without formal criminal ______ being filed against them.",
-      "answer": "charges",
-      "accepted": [],
-      "hint_zh": "formal criminal 和 filed against 是区分「收费」与「指控」的关键。",
-      "why_zh": "用刑事搭配排除常见的收费义。",
-      "imitation": {
-        "background_zh": "概述一则案件的程序进展",
-        "sentence_en": "Prosecutors have not filed charges against the former director.",
-        "translation_zh": "检方尚未对前主管提出指控。"
-      },
-      "context": {
-        "en": "The mechanism can allow someone to be held without formal criminal charges being filed against them.",
-        "zh": "依照这一机制，当事人可能在尚未被正式提出刑事指控的情况下遭到拘留。"
-      }
-    },
-    {
-      "id": "2026-12-12-oil-barrel",
-      "date": "2026-12-12",
-      "type": "word",
-      "expression": "barrel",
-      "meaning_zh": "桶（原油报价单位）",
-      "example": "Brent traded below 85 dollars per barrel, the standard unit in this oil quote.",
-      "analysis_zh": "barrel 在大宗商品报道中是原油报价单位，per barrel 表示每桶多少钱。gallon 也是体积单位，但和原油市场的报价惯例不同，不能沿用这里的数字。 per 后面需要一个行业单位，而不是另一种货币或品种。",
-      "cloze": "Brent traded below 85 dollars per ______, the standard unit in this oil quote.",
-      "answer": "barrel",
-      "accepted": [],
-      "hint_zh": "per 后面需要一个行业单位，而不是另一种货币或品种。",
-      "why_zh": "识别原油市场的常用计价单位。",
-      "imitation": {
-        "background_zh": "向同事说明油价报价的口径",
-        "sentence_en": "The contract tracks the price of oil per barrel.",
-        "translation_zh": "这份合同追踪原油的每桶价格。"
-      },
-      "context": {
-        "en": "Brent traded below 85 dollars per barrel, the standard unit in this oil quote.",
-        "zh": "布伦特原油一度跌破每桶85美元，报价单位是桶。"
-      }
-    },
-    {
-      "id": "2026-12-12-oil-briefly",
-      "date": "2026-12-12",
-      "type": "word",
-      "expression": "briefly",
-      "meaning_zh": "短暂地；一度",
-      "example": "The price slipped below that threshold only briefly, rather than staying there for an extended period.",
-      "analysis_zh": "briefly 修饰 slipped below，说明低于门槛的状态持续不久。slightly 说幅度小，即使跌幅很小也可能持续数天；它回答的不是这里的时长问题。 rather than staying there 明确对比短暂与持续。",
-      "cloze": "The price slipped below that threshold only ______, rather than staying there for an extended period.",
-      "answer": "briefly",
-      "accepted": [
-        "momentarily"
-      ],
-      "hint_zh": "rather than staying there 明确对比短暂与持续。",
-      "why_zh": "区分持续时间短和跌幅小。",
-      "imitation": {
-        "background_zh": "解释采购价格没有长期低于预算",
-        "sentence_en": "The quoted price briefly fell below our target.",
-        "translation_zh": "报价曾短暂低于我们的目标价。"
-      },
-      "context": {
-        "en": "The price slipped below that threshold only briefly, rather than staying there for an extended period.",
-        "zh": "价格只是短暂低于该门槛，并未长时间留在下方。"
-      }
-    },
-    {
-      "id": "2026-12-12-oil-upbeat",
-      "date": "2026-12-12",
-      "type": "word",
-      "expression": "upbeat",
-      "meaning_zh": "乐观的；积极的",
-      "example": "Traders sounded more upbeat about the outlook as they weighed the latest political developments.",
-      "analysis_zh": "upbeat 可形容对前景持积极态度，经常和 about 搭配。relieved 强调担忧解除的情绪，却未必意味着预计前景改善；这里讨论的主要是对后续的看法。 about the outlook 提示考的是预期的情绪方向。",
-      "cloze": "Traders sounded more ______ about the outlook as they weighed the latest political developments.",
-      "answer": "upbeat",
-      "accepted": [
-        "optimistic",
-        "positive"
-      ],
-      "hint_zh": "about the outlook 提示考的是预期的情绪方向。",
-      "why_zh": "用形容词表达对未来的正面预期。",
-      "imitation": {
-        "background_zh": "会议后转述团队对下一阶段的态度",
-        "sentence_en": "The team sounded upbeat about the pilot after the quality review.",
-        "translation_zh": "质量评审后，团队对试产前景显得很乐观。"
-      },
-      "context": {
-        "en": "Traders sounded more upbeat about the outlook as they weighed the latest political developments.",
-        "zh": "交易员评估最新政治进展时，对后续前景显得更乐观。"
-      }
-    },
-    {
-      "id": "2026-12-12-milwaukee-scene",
-      "date": "2026-12-12",
-      "type": "word",
-      "expression": "scene",
-      "meaning_zh": "事发现场",
-      "example": "Officers investigating the scene in Milwaukee were looking at the location where the violence happened.",
-      "analysis_zh": "the scene 在新闻中经常指事件发生的具体地点，the scene of the incident 是常见表达。view 是看到的景象或个人看法；这里不是在讨论视觉画面。 用 where the violence happened 判断是地点，不是观点或画面。",
-      "cloze": "Officers investigating the ______ in Milwaukee were looking at the location where the violence happened.",
-      "answer": "scene",
-      "accepted": [],
-      "hint_zh": "用 where the violence happened 判断是地点，不是观点或画面。",
-      "why_zh": "练习现场这一常见报道用法。",
-      "imitation": {
-        "background_zh": "转述一起普通交通事故的处理",
-        "sentence_en": "Police took statements at the scene of the crash.",
-        "translation_zh": "警员在车祸现场记录了证词。"
-      },
-      "context": {
-        "en": "Officers investigating the scene in Milwaukee were looking at the location where the violence happened.",
-        "zh": "调查密尔沃基事发现场的警员正在查看发生暴力事件的地点。"
-      }
-    },
-    {
-      "id": "2026-12-12-milwaukee-targeted",
-      "date": "2026-12-12",
-      "type": "word",
-      "expression": "targeted",
-      "meaning_zh": "有明确针对对象的",
-      "example": "The police chief described the violence as a targeted attack, saying it was directed at a specific religious group rather than random.",
-      "analysis_zh": "targeted 在这里是过去分词作前置定语，强调对象是被选定的。deliberate 说明行为是有意的，但有意做某事不代表针对某一个群体，后半句补足了这个区别。 directed at a specific group 与 random 直接构成对比。",
-      "cloze": "The police chief described the violence as a ______ attack, saying it was directed at a specific religious group rather than random.",
-      "answer": "targeted",
-      "accepted": [],
-      "hint_zh": "directed at a specific group 与 random 直接构成对比。",
-      "why_zh": "区分有意与有特定对象的区别。",
-      "imitation": {
-        "background_zh": "解释团队为什么只抽查一个风险环节",
-        "sentence_en": "We launched a targeted review of packaging defects.",
-        "translation_zh": "我们对包装缺陷开展了一轮有针对性的审查。"
-      },
-      "context": {
-        "en": "The police chief described the violence as a targeted attack, saying it was directed at a specific religious group rather than random.",
-        "zh": "警察局长称这起暴力是针对特定宗教群体的袭击，并非随机事件。"
-      }
-    },
-    {
-      "id": "2026-12-12-milwaukee-community",
-      "date": "2026-12-12",
-      "type": "word",
-      "expression": "community",
-      "meaning_zh": "群体；社区成员",
-      "example": "Police said the violence was directed against the local Muslim community as a group, not merely against a building.",
-      "analysis_zh": "community 指有共同信仰、身份或生活环境的人，在这里中心是人。mosque 指礼拜场所，不能承接 as a group，也会和后半句明确排除建筑的意思发生冲突。 as a group 说明对象是一群人，不是场所。",
-      "cloze": "Police said the violence was directed against the local Muslim ______ as a group, not merely against a building.",
-      "answer": "community",
-      "accepted": [],
-      "hint_zh": "as a group 说明对象是一群人，不是场所。",
-      "why_zh": "区分共同身份的人群和地理场所。",
-      "imitation": {
-        "background_zh": "向同事介绍社区活动的参与方",
-        "sentence_en": "The local cycling community organised a weekend ride.",
-        "translation_zh": "当地骑行爱好者组织了一次周末骑行。"
-      },
-      "context": {
-        "en": "Police said the violence was directed against the local Muslim community as a group, not merely against a building.",
-        "zh": "警方称，袭击针对的是当地穆斯林群体，不只是某座建筑。"
-      }
-    },
-    {
-      "id": "2026-12-12-boxing-anticipated",
-      "date": "2026-12-12",
-      "type": "word",
-      "expression": "anticipated",
-      "meaning_zh": "备受期待的",
-      "example": "Joshua's bout with Fury was highly anticipated, drawing attention well before either boxer entered the ring.",
-      "analysis_zh": "anticipated 作形容词强调某件事在发生前就被期待。celebrated 一般形容已经享有声誉的事物，语义重心不在等待它发生；well before 正好点出了时间关系。 highly 和 well before 一起提示「事前期待」。",
-      "cloze": "Joshua's bout with Fury was highly ______, drawing attention well before either boxer entered the ring.",
-      "answer": "anticipated",
-      "accepted": [],
-      "hint_zh": "highly 和 well before 一起提示「事前期待」。",
-      "why_zh": "表达事件发生前的高度期待。",
-      "imitation": {
-        "background_zh": "描述一场球迷等了很久的比赛",
-        "sentence_en": "The highly anticipated rematch sold out in minutes.",
-        "translation_zh": "这场备受期待的重赛几分钟就卖光了票。"
-      },
-      "context": {
-        "en": "Joshua's bout with Fury was highly anticipated, drawing attention well before either boxer entered the ring.",
-        "zh": "约书亚与富里的比赛备受期待，在两位拳手登台前就受到关注。"
-      }
-    },
-    {
-      "id": "2026-12-12-boxing-contest",
-      "date": "2026-12-12",
-      "type": "word",
-      "expression": "contest",
-      "meaning_zh": "较量；比赛",
-      "example": "Their contest drew a full house in Cardiff, though some spectators found the fight less gripping than they had hoped.",
-      "analysis_zh": "contest 在这里是名词，指赛场上的对抗。context 指语境或背景；后文 the fight 复指的正是这场拳赛，说明空格不是赛前形势或观众预期。 their 和后面复指的 the fight 把空格限定在赛事本身。",
-      "cloze": "Their ______ drew a full house in Cardiff, though some spectators found the fight less gripping than they had hoped.",
-      "answer": "contest",
-      "accepted": [
-        "bout",
-        "match"
-      ],
-      "hint_zh": "their 和后面复指的 the fight 把空格限定在赛事本身。",
-      "why_zh": "用后文的同指名词识别前文含义。",
-      "imitation": {
-        "background_zh": "评价一场比分一直很接近的比赛",
-        "sentence_en": "The contest stayed close until the final minute.",
-        "translation_zh": "这场较量直到最后一分钟仍难分高下。"
-      },
-      "context": {
-        "en": "Their contest drew a full house in Cardiff, though some spectators found the fight less gripping than they had hoped.",
-        "zh": "两人在加的夫的较量座无虚席，不过有些观众觉得比赛没有期待中精彩。"
-      }
-    },
-    {
-      "id": "2026-12-12-boxing-prime",
-      "date": "2026-12-12",
-      "type": "word",
-      "expression": "prime",
-      "meaning_zh": "巅峰期；全盛时期",
-      "example": "Both boxers were widely considered past their prime, with their peak years behind them.",
-      "analysis_zh": "past one's prime 是固定表达，指体能或能力最强的阶段已经结束。retirement 表示退役或退休，运动员可以早已过了全盛期却仍在参赛，两者不能等同。 peak years behind them 相当于对固定表达的直接解释。",
-      "cloze": "Both boxers were widely considered past their ______, with their peak years behind them.",
-      "answer": "prime",
-      "accepted": [],
-      "hint_zh": "peak years behind them 相当于对固定表达的直接解释。",
-      "why_zh": "掌握形容巅峰已过的固定搭配。",
-      "imitation": {
-        "background_zh": "评论老将近年的竞技状态",
-        "sentence_en": "Some thought the veteran was past his prime.",
-        "translation_zh": "有人认为这名老将已过巅峰期。"
-      },
-      "context": {
-        "en": "Both boxers were widely considered past their prime, with their peak years behind them.",
-        "zh": "人们普遍认为两位拳手都已过巅峰期，最强的岁月已经在身后。"
+        "en": "After leaving office, Martin set up a foundation to support Indigenous youth.",
+        "zh": "卸任后，马丁成立了一个支持原住民青年的基金会。"
       }
     }
   ],
   "passages": [
     {
-      "id": "2026-12-12-budget",
-      "date": "2026-12-12",
-      "title": "Federal agencies avoid a funding lapse",
-      "body": "The Senate passed a {{2026-12-12-budget-stopgap}} measure to keep federal agencies operating until a longer-term decision could be made. Both parties backed the bill, thereby {{2026-12-12-budget-averting}} an imminent shutdown. The measure {{2026-12-12-budget-extends}} most federal funding through March 19, setting a new deadline for a lasting agreement."
+      "id": "2026-12-14-diplomacy",
+      "date": "2026-12-14",
+      "title": "Brussels looks to rebuild a relationship",
+      "body": "Brussels signalled that it was prepared to {{2026-12-14-diplomacy-reset}} its relationship with Israel after the election. The Commission read the election result as evidence of a public {{2026-12-14-diplomacy-desire}} for change. The new foreign minister said he would seek improvements in conditions {{2026-12-14-diplomacy-regarding}} Palestinians."
     },
     {
-      "id": "2026-12-12-ukraine",
-      "date": "2026-12-12",
-      "title": "Proposed pauses in the fighting",
-      "body": "Ukraine's president welcomed the proposed {{2026-12-12-ukraine-truces}} but stopped short of confirming that his country had formally agreed to them. The proposal had Washington's {{2026-12-12-ukraine-backing}}, giving it the support of a third government. The US president spoke to the two leaders {{2026-12-12-ukraine-separately}} rather than speaking with both on the same call."
+      "id": "2026-12-14-uk-policy",
+      "date": "2026-12-14",
+      "title": "London announces a response",
+      "body": "London attributed an earlier cyber incident affecting Britain’s energy {{2026-12-14-uk-policy-sector}} to a Russian intelligence unit. The prime minister {{2026-12-14-uk-policy-outlined}} the government’s response without describing every detail. London announced new {{2026-12-14-uk-policy-sanctions}} against the unit it held responsible, a formal penalty rather than a warning."
     },
     {
-      "id": "2026-12-12-serbia",
-      "date": "2026-12-12",
-      "title": "Damage near the Serbian capital",
-      "body": "The affected town lies on the {{2026-12-12-serbia-outskirts}} of Belgrade, beyond the city centre. A local official said that very few houses had {{2026-12-12-serbia-escaped}} damage. Residents were {{2026-12-12-serbia-warned}} not to drink tap water after the incident."
+      "id": "2026-12-14-serbia",
+      "date": "2026-12-14",
+      "title": "Serbia responds to a factory disaster",
+      "body": "Serbia declared three days of national {{2026-12-14-serbia-mourning}} after a deadly factory explosion. Officials said safety and security measures would be tightened at industrial {{2026-12-14-serbia-premises}}. Investigators had not ruled out {{2026-12-14-serbia-sabotage}}, but there was no confirmed finding of deliberate damage."
     },
     {
-      "id": "2026-12-12-enforcement",
-      "date": "2026-12-12",
-      "title": "A change in West Bank enforcement",
-      "body": "Israel's new government said it would let security forces {{2026-12-12-enforcement-detain}} Jewish extremists in the West Bank by holding them in custody. The policy was announced for the {{2026-12-12-enforcement-occupied}} West Bank, referring to territory under military occupation. The mechanism can allow someone to be held without formal criminal {{2026-12-12-enforcement-charges}} being filed against them."
+      "id": "2026-12-14-ai-policy",
+      "date": "2026-12-14",
+      "title": "A debate about oversight",
+      "body": "Microsoft’s president addressed the {{2026-12-14-ai-policy-incoming}} Congress, whose new members were due to take office. He urged lawmakers to move faster on {{2026-12-14-ai-policy-regulating}} AI by setting rules for its use. Anthropic changed a risk label to {{2026-12-14-ai-policy-uncertain}}, signalling that it could not confidently classify the risk as low."
     },
     {
-      "id": "2026-12-12-oil",
-      "date": "2026-12-12",
-      "title": "Oil prices move lower",
-      "body": "Brent traded below 85 dollars per {{2026-12-12-oil-barrel}}, the standard unit in this oil quote. The price slipped below that threshold only {{2026-12-12-oil-briefly}}, rather than staying there for an extended period. Traders sounded more {{2026-12-12-oil-upbeat}} about the outlook as they weighed the latest political developments."
+      "id": "2026-12-14-gansu",
+      "date": "2026-12-14",
+      "title": "Rescue work in north-west China",
+      "body": "Crews searched through the {{2026-12-14-gansu-rubble}} of buildings damaged by the earthquake. The search extended to {{2026-12-14-gansu-rural}} communities in the countryside, away from the larger towns. Heavy snow and freezing temperatures added to the difficulties facing {{2026-12-14-gansu-survivors}} who had lived through the quake."
     },
     {
-      "id": "2026-12-12-milwaukee",
-      "date": "2026-12-12",
-      "title": "Police respond to a Milwaukee attack",
-      "body": "Officers investigating the {{2026-12-12-milwaukee-scene}} in Milwaukee were looking at the location where the violence happened. The police chief described the violence as a {{2026-12-12-milwaukee-targeted}} attack, saying it was directed at a specific religious group rather than random. Police said the violence was directed against the local Muslim {{2026-12-12-milwaukee-community}} as a group, not merely against a building."
+      "id": "2026-12-14-north-sea",
+      "date": "2026-12-14",
+      "title": "BP sells a North Sea business",
+      "body": "BP sold North Sea oil {{2026-12-14-north-sea-assets}}, including producing interests rather than just the oil already extracted. The final price could reach $3.6 billion, {{2026-12-14-north-sea-depending}} on future production. BP had also sold a 5% {{2026-12-14-north-sea-stake}} in a Norwegian oil company, divesting only a share of the business."
     },
     {
-      "id": "2026-12-12-boxing",
-      "date": "2026-12-12",
-      "title": "Two heavyweights meet in Cardiff",
-      "body": "Joshua's bout with Fury was highly {{2026-12-12-boxing-anticipated}}, drawing attention well before either boxer entered the ring. Their {{2026-12-12-boxing-contest}} drew a full house in Cardiff, though some spectators found the fight less gripping than they had hoped. Both boxers were widely considered past their {{2026-12-12-boxing-prime}}, with their peak years behind them."
+      "id": "2026-12-14-martin",
+      "date": "2026-12-14",
+      "title": "Remembering Canada’s Paul Martin",
+      "body": "During Martin’s {{2026-12-14-martin-premiership}}, his government changed Canadian law to recognise same-sex marriage. A scandal Martin {{2026-12-14-martin-inherited}} from the previous administration overshadowed his government. After leaving office, Martin set up a {{2026-12-14-martin-foundation}} to support Indigenous youth."
     }
   ]
 }
