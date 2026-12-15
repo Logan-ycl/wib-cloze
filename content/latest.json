@@ -1,553 +1,546 @@
 {
   "schema_version": 3,
   "edition": {
-    "date": "2026-12-14",
-    "title": "The World in Brief｜2026-12-14",
-    "summary_zh": "欧以关系、英国对俄制裁、塞尔维亚工厂事故、人工智能监管、甘肃地震、北海油田交易与加拿大前总理保罗·马丁。",
+    "date": "2026-12-15",
+    "title": "The World in Brief｜2026-12-15",
+    "summary_zh": "G20峰会、甲骨文财报、中国经济数据、科米案、哥伦比亚财政与外交、英国劳动力市场、巴菲特遗嘱。",
     "source_url": "https://www.economist.com/the-world-in-brief",
     "source_label": "The Economist · 订阅邮件学习版",
     "source_mode": "gmail",
     "is_demo": false,
-    "generated_at": "2026-12-14T22:59:59.716Z"
+    "generated_at": "2026-12-15T23:05:06.370Z"
   },
   "items": [
     {
-      "id": "2026-12-14-diplomacy-reset",
-      "date": "2026-12-14",
+      "id": "2026-12-15-summit-elections",
+      "date": "2026-12-15",
       "type": "word",
-      "expression": "reset",
-      "meaning_zh": "重置；重新调整",
-      "example": "Brussels signalled that it was prepared to reset its relationship with Israel after the election.",
-      "analysis_zh": "reset a relationship 指重新设定交往的方式与起点，不必把原有关系全部推翻。prepared to 后接动词原形。restore 侧重恢复原有状态，不能体现选举后可能调整相处方式这一点。",
-      "cloze": "Brussels signalled that it was prepared to ______ its relationship with Israel after the election.",
-      "answer": "reset",
+      "expression": "elections",
+      "meaning_zh": "选举",
+      "example": "Putin told the summit that Ukraine should hold elections before any peace deal was agreed.",
+      "analysis_zh": "hold elections 指组织投票产生公职人员。主语是国家或政府时，hold 侧重举行选举这个动作；在这里复数指一项全国性政治安排，不能理解成领导人之间举行会谈。",
+      "cloze": "Putin told the summit that Ukraine should hold ______ before any peace deal was agreed.",
+      "answer": "elections",
       "accepted": [],
-      "hint_zh": "选举之后要重新设定关系。",
-      "why_zh": "语境线索：选举之后要重新设定关系。",
+      "hint_zh": "选举",
+      "why_zh": "hold elections 指组织投票产生公职人员。",
       "imitation": {
-        "background_zh": "换了项目负责人，双方愿意重新明确沟通规则。",
-        "sentence_en": "Both teams agreed to reset their working relationship.",
-        "translation_zh": "双方同意重新调整合作方式。"
+        "background_zh": "换一个具体场景练习：选举",
+        "sentence_en": "Our basketball club will hold elections for its committee next month.",
+        "translation_zh": "我们篮球俱乐部下月将举行委员会选举。"
       },
       "context": {
-        "en": "Brussels signalled that it was prepared to reset its relationship with Israel after the election.",
-        "zh": "选举之后，布鲁塞尔释放信号，愿意重新调整与以色列的关系。"
+        "en": "Putin told the summit that Ukraine should hold elections before any peace deal was agreed.",
+        "zh": "普京在峰会上表示，乌克兰应在达成和平协议前举行选举。"
       }
     },
     {
-      "id": "2026-12-14-diplomacy-desire",
-      "date": "2026-12-14",
+      "id": "2026-12-15-summit-legitimacy",
+      "date": "2026-12-15",
       "type": "word",
-      "expression": "desire",
-      "meaning_zh": "愿望；意愿",
-      "example": "The Commission read the election result as evidence of a public desire for change.",
-      "analysis_zh": "a desire for 是表示愿望的名词搭配，for 引出所期望的事物。此处是欧方从投票结果解读出的意愿；demand 语气更强，容易写成选民已经提出了明确要求。",
-      "cloze": "The Commission read the election result as evidence of a public ______ for change.",
-      "answer": "desire",
+      "expression": "legitimacy",
+      "meaning_zh": "正当性；合法地位",
+      "example": "He questioned the legitimacy of the current authorities, arguing that they needed a renewed mandate from voters.",
+      "analysis_zh": "question the legitimacy of 是质疑某一主体是否有正当的授权。这里的 mandate 指选民给予的政治授权，因而重点并非一般工作能力，也不能把一方的主张当作公认的法律事实。",
+      "cloze": "He questioned the ______ of the current authorities, arguing that they needed a renewed mandate from voters.",
+      "answer": "legitimacy",
+      "accepted": [],
+      "hint_zh": "正当性；合法地位",
+      "why_zh": "question the legitimacy of 是质疑某一主体是否有正当的授权。",
+      "imitation": {
+        "background_zh": "换一个具体场景练习：正当性；合法地位",
+        "sentence_en": "Members questioned the legitimacy of a vote held without proper notice.",
+        "translation_zh": "成员质疑一场未按规定通知的投票是否有效。"
+      },
+      "context": {
+        "en": "He questioned the legitimacy of the current authorities, arguing that they needed a renewed mandate from voters.",
+        "zh": "他质疑现任当局的合法地位，认为他们需要重新获得选民授权。"
+      }
+    },
+    {
+      "id": "2026-12-15-summit-sacrifice",
+      "date": "2026-12-15",
+      "type": "word",
+      "expression": "sacrifice",
+      "meaning_zh": "牺牲；使付出代价",
+      "example": "The German chancellor challenged the Russian leadership over how many more soldiers it was willing to sacrifice in the war.",
+      "analysis_zh": "be willing to sacrifice 后接被拿来承担代价的人或事物。句中主语是决定继续战争的领导层，因此不是士兵主动选择牺牲；日常也可用这个词说明为某个目标放弃另一项好处。",
+      "cloze": "The German chancellor challenged the Russian leadership over how many more soldiers it was willing to ______ in the war.",
+      "answer": "sacrifice",
+      "accepted": [],
+      "hint_zh": "牺牲；使付出代价",
+      "why_zh": "be willing to sacrifice 后接被拿来承担代价的人或事物。",
+      "imitation": {
+        "background_zh": "换一个具体场景练习：牺牲；使付出代价",
+        "sentence_en": "I would not sacrifice accuracy just to finish the report sooner.",
+        "translation_zh": "我不会为了早点交报告而牺牲准确性。"
+      },
+      "context": {
+        "en": "The German chancellor challenged the Russian leadership over how many more soldiers it was willing to sacrifice in the war.",
+        "zh": "德国总理质问俄方领导层还愿意让多少士兵在战争中牺牲。"
+      }
+    },
+    {
+      "id": "2026-12-15-oracle-beating",
+      "date": "2026-12-15",
+      "type": "word",
+      "expression": "beating",
+      "meaning_zh": "超过；胜过",
+      "example": "Oracle reported a 38% year-on-year rise in quarterly revenue, beating analysts' forecasts.",
+      "analysis_zh": "beat a forecast 指实际结果高于预测值，此处 beating 是分词，补充说明已公布数据和市场预期的关系。不要理解成击败某位分析师，也不要把它误当作营收同比增长这一指标本身。",
+      "cloze": "Oracle reported a 38% year-on-year rise in quarterly revenue, ______ analysts' forecasts.",
+      "answer": "beating",
+      "accepted": [],
+      "hint_zh": "超过；胜过",
+      "why_zh": "beat a forecast 指实际结果高于预测值，此处 beating 是分词，补充说明已公布数据和市场预期的关系。",
+      "imitation": {
+        "background_zh": "换一个具体场景练习：超过；胜过",
+        "sentence_en": "Our team delivered 98% of orders on time, beating the quarterly target.",
+        "translation_zh": "我们团队98%的订单按时交付，超过了季度目标。"
+      },
+      "context": {
+        "en": "Oracle reported a 38% year-on-year rise in quarterly revenue, beating analysts' forecasts.",
+        "zh": "甲骨文公布季度营收同比增长38%，超过分析师预测。"
+      }
+    },
+    {
+      "id": "2026-12-15-oracle-ahead",
+      "date": "2026-12-15",
+      "type": "word",
+      "expression": "ahead",
+      "meaning_zh": "提前；在前面",
+      "example": "It completed a data-centre project for OpenAI ahead of schedule, finishing before the target date.",
+      "analysis_zh": "ahead of schedule 是固定搭配，意思是早于已排定的时间表，而非单纯进展得快。句末再说明目标日期是参照点；反义是 behind schedule，表示比计划进度落后。",
+      "cloze": "It completed a data-centre project for OpenAI ______ of schedule, finishing before the target date.",
+      "answer": "ahead",
+      "accepted": [],
+      "hint_zh": "提前；在前面",
+      "why_zh": "ahead of schedule 是固定搭配，意思是早于已排定的时间表，而非单纯进展得快。",
+      "imitation": {
+        "background_zh": "换一个具体场景练习：提前；在前面",
+        "sentence_en": "The supplier finished the bottle trials two days ahead of schedule.",
+        "translation_zh": "供应商提前两天完成了瓶子试验。"
+      },
+      "context": {
+        "en": "It completed a data-centre project for OpenAI ahead of schedule, finishing before the target date.",
+        "zh": "公司为 OpenAI 建设的一个数据中心项目提前完工，早于目标日期。"
+      }
+    },
+    {
+      "id": "2026-12-15-oracle-modestly",
+      "date": "2026-12-15",
+      "type": "word",
+      "expression": "modestly",
+      "meaning_zh": "小幅地",
+      "example": "Net income fell by 19%, and the shares rose only modestly despite the strong sales figure.",
+      "analysis_zh": "modestly 放在 rise 后形容涨幅不大。only 限定幅度，despite 则建立营收强劲与股价涨幅有限之间的反差。在这个语境中，它不表示一个人谦逊，也不是说股价完全没动。",
+      "cloze": "Net income fell by 19%, and the shares rose only ______ despite the strong sales figure.",
+      "answer": "modestly",
+      "accepted": [],
+      "hint_zh": "小幅地",
+      "why_zh": "modestly 放在 rise 后形容涨幅不大。",
+      "imitation": {
+        "background_zh": "换一个具体场景练习：小幅地",
+        "sentence_en": "Demand increased modestly after the price cut.",
+        "translation_zh": "降价后，需求小幅增加。"
+      },
+      "context": {
+        "en": "Net income fell by 19%, and the shares rose only modestly despite the strong sales figure.",
+        "zh": "净利润下降19%，尽管营收强劲，股价也只小幅上涨。"
+      }
+    },
+    {
+      "id": "2026-12-15-china-sluggish",
+      "date": "2026-12-15",
+      "type": "word",
+      "expression": "sluggish",
+      "meaning_zh": "疲软的；缺乏动能的",
+      "example": "November retail sales rose just 0.5% year on year, a sign of sluggish consumer spending.",
+      "analysis_zh": "sluggish consumer spending 指消费支出仍在增长或运行，但力度偏弱。just 和具体的小幅增速是判断线索；sluggish 不等于 contracting，后者需要实际下降这一更强的证据。",
+      "cloze": "November retail sales rose just 0.5% year on year, a sign of ______ consumer spending.",
+      "answer": "sluggish",
+      "accepted": [],
+      "hint_zh": "疲软的；缺乏动能的",
+      "why_zh": "sluggish consumer spending 指消费支出仍在增长或运行，但力度偏弱。",
+      "imitation": {
+        "background_zh": "换一个具体场景练习：疲软的；缺乏动能的",
+        "sentence_en": "Sluggish orders made us review the replenishment plan.",
+        "translation_zh": "订单增长乏力，让我们重新审视补货计划。"
+      },
+      "context": {
+        "en": "November retail sales rose just 0.5% year on year, a sign of sluggish consumer spending.",
+        "zh": "11月零售销售同比仅增长0.5%，显示消费支出疲软。"
+      }
+    },
+    {
+      "id": "2026-12-15-china-expectations",
+      "date": "2026-12-15",
+      "type": "word",
+      "expression": "expectations",
+      "meaning_zh": "预期",
+      "example": "That increase fell short of economists' expectations; they had forecast a rise of 0.7%.",
+      "analysis_zh": "fall short of expectations 表示未达到事前预估或期望的水平。分号后的预测数字为句中 expectations 提供了参照，它与经济数据的实际增速是不同的概念，不能互相替代。",
+      "cloze": "That increase fell short of economists' ______; they had forecast a rise of 0.7%.",
+      "answer": "expectations",
+      "accepted": [],
+      "hint_zh": "预期",
+      "why_zh": "fall short of expectations 表示未达到事前预估或期望的水平。",
+      "imitation": {
+        "background_zh": "换一个具体场景练习：预期",
+        "sentence_en": "The first shipment fell short of our expectations for on-time delivery.",
+        "translation_zh": "首票发货的按时交付表现低于我们的预期。"
+      },
+      "context": {
+        "en": "That increase fell short of economists' expectations; they had forecast a rise of 0.7%.",
+        "zh": "这一增幅低于经济学家的预期；他们此前预测增长0.7%。"
+      }
+    },
+    {
+      "id": "2026-12-15-china-grim",
+      "date": "2026-12-15",
+      "type": "word",
+      "expression": "grim",
+      "meaning_zh": "严峻的；不乐观的",
+      "example": "The national statistics office described the global backdrop as grim, highlighting substantial challenges beyond China.",
+      "analysis_zh": "grim 描述前景、形势或消息时，表示令人担忧且难见乐观因素，比 difficult 语气更强。此处由 substantial challenges 提示判断基调，形容的是外部环境而不是某一数据的具体降幅。",
+      "cloze": "The national statistics office described the global backdrop as ______, highlighting substantial challenges beyond China.",
+      "answer": "grim",
+      "accepted": [],
+      "hint_zh": "严峻的；不乐观的",
+      "why_zh": "grim 描述前景、形势或消息时，表示令人担忧且难见乐观因素，比 difficult 语气更强。",
+      "imitation": {
+        "background_zh": "换一个具体场景练习：严峻的；不乐观的",
+        "sentence_en": "The initial stock report painted a grim picture for next month's supply.",
+        "translation_zh": "初步库存报告显示，下月供应形势严峻。"
+      },
+      "context": {
+        "en": "The national statistics office described the global backdrop as grim, highlighting substantial challenges beyond China.",
+        "zh": "国家统计局认为全球环境严峻，强调中国面对的外部挑战。"
+      }
+    },
+    {
+      "id": "2026-12-15-courts-charges",
+      "date": "2026-12-15",
+      "type": "word",
+      "expression": "charges",
+      "meaning_zh": "刑事指控",
+      "example": "A federal judge threw out the criminal charges against former FBI director James Comey.",
+      "analysis_zh": "criminal charges 是正式的刑事指控，常见搭配是 bring charges against someone 和 throw out charges。这里 charge 不是费用或职责；指控被驳回，也不必然等于法庭已逐项判定所指事实。",
+      "cloze": "A federal judge threw out the criminal ______ against former FBI director James Comey.",
+      "answer": "charges",
+      "accepted": [],
+      "hint_zh": "刑事指控",
+      "why_zh": "criminal charges 是正式的刑事指控，常见搭配是 bring charges against someone 和 throw out charges。",
+      "imitation": {
+        "background_zh": "换一个具体场景练习：刑事指控",
+        "sentence_en": "The court dismissed the charges before the case went to trial.",
+        "translation_zh": "案件进入审判前，法院驳回了相关指控。"
+      },
+      "context": {
+        "en": "A federal judge threw out the criminal charges against former FBI director James Comey.",
+        "zh": "一名联邦法官驳回了针对前联邦调查局局长詹姆斯·科米的刑事指控。"
+      }
+    },
+    {
+      "id": "2026-12-15-courts-leaking",
+      "date": "2026-12-15",
+      "type": "word",
+      "expression": "leaking",
+      "meaning_zh": "泄露",
+      "example": "Prosecutors had accused him of leaking classified material to a journalist in 2016.",
+      "analysis_zh": "accuse someone of 后接名词或动名词；leak material to someone 指未经授权透露材料，并指出接收方。把 leaking 放在检方指控的框架里，能保留指控和已证事实之间的区别。",
+      "cloze": "Prosecutors had accused him of ______ classified material to a journalist in 2016.",
+      "answer": "leaking",
+      "accepted": [],
+      "hint_zh": "泄露",
+      "why_zh": "accuse someone of 后接名词或动名词；leak material to someone 指未经授权透露材料，并指出接收方。",
+      "imitation": {
+        "background_zh": "换一个具体场景练习：泄露",
+        "sentence_en": "The firm investigated whether anyone had been leaking tender documents.",
+        "translation_zh": "公司调查是否有人一直在泄露招标文件。"
+      },
+      "context": {
+        "en": "Prosecutors had accused him of leaking classified material to a journalist in 2016.",
+        "zh": "检方曾指控他在2016年向一名记者泄露机密材料。"
+      }
+    },
+    {
+      "id": "2026-12-15-courts-prosecute",
+      "date": "2026-12-15",
+      "type": "word",
+      "expression": "prosecute",
+      "meaning_zh": "起诉；追究刑事责任",
+      "example": "The court ruled that the government had waited too long to prosecute him in this case.",
+      "analysis_zh": "prosecute someone 指由公共检察机关推进刑事追诉，宾语可以是被告人；与起诉索赔的 sue 不同。wait too long to 强调已超过可依法起诉的期限，不意味着法院对实体指控作出认定。",
+      "cloze": "The court ruled that the government had waited too long to ______ him in this case.",
+      "answer": "prosecute",
+      "accepted": [],
+      "hint_zh": "起诉；追究刑事责任",
+      "why_zh": "prosecute someone 指由公共检察机关推进刑事追诉，宾语可以是被告人；与起诉索赔的 sue 不同。",
+      "imitation": {
+        "background_zh": "换一个具体场景练习：起诉；追究刑事责任",
+        "sentence_en": "The authorities decided to prosecute the contractor for fraud.",
+        "translation_zh": "当局决定以欺诈罪起诉该承包商。"
+      },
+      "context": {
+        "en": "The court ruled that the government had waited too long to prosecute him in this case.",
+        "zh": "法院认定，政府在本案中等了太久才对他提起刑事诉讼。"
+      }
+    },
+    {
+      "id": "2026-12-15-colombia-cancelled",
+      "date": "2026-12-15",
+      "type": "word",
+      "expression": "cancelled",
+      "meaning_zh": "取消；撤销",
+      "example": "Colombia's president cancelled 3.2 trillion pesos of planned expenditure, scrapping it altogether rather than deferring payment.",
+      "analysis_zh": "cancel expenditure 指撤回原定支出安排；scrapping it altogether 排除了仅调整付款时间的 put off 或 postpone。cancelled 是英式拼法，canceled 是表达相同意思的美式拼法。",
+      "cloze": "Colombia's president ______ 3.2 trillion pesos of planned expenditure, scrapping it altogether rather than deferring payment.",
+      "answer": "cancelled",
       "accepted": [
-        "wish"
+        "canceled"
       ],
-      "hint_zh": "for change 引出选民希望发生的事。",
-      "why_zh": "语境线索：for change 引出选民希望发生的事。",
+      "hint_zh": "取消；撤销",
+      "why_zh": "cancel expenditure 指撤回原定支出安排；scrapping it altogether 排除了仅调整付款时间的 put off 或 postpone。",
       "imitation": {
-        "background_zh": "同事们普遍希望减少重复汇报。",
-        "sentence_en": "The survey showed a desire for fewer status meetings.",
-        "translation_zh": "调查显示大家希望减少进度会议。"
+        "background_zh": "换一个具体场景练习：取消；撤销",
+        "sentence_en": "We cancelled the order after confirming that no stock was needed.",
+        "translation_zh": "确认不需要库存后，我们取消了订单。"
       },
       "context": {
-        "en": "The Commission read the election result as evidence of a public desire for change.",
-        "zh": "欧盟委员会将选举结果视为民众希望改变的证据。"
+        "en": "Colombia's president cancelled 3.2 trillion pesos of planned expenditure, scrapping it altogether rather than deferring payment.",
+        "zh": "哥伦比亚总统取消了3.2万亿比索的计划支出，完全撤销而非延迟付款。"
       }
     },
     {
-      "id": "2026-12-14-diplomacy-regarding",
-      "date": "2026-12-14",
+      "id": "2026-12-15-colombia-debt",
+      "date": "2026-12-15",
       "type": "word",
-      "expression": "regarding",
-      "meaning_zh": "关于；涉及",
-      "example": "The new foreign minister said he would seek improvements in conditions regarding Palestinians.",
-      "analysis_zh": "regarding 作介词，后面直接接所涉及的人或事，不需要额外加 to。它限定讨论对象；despite 表让步，because of 表原因，把这两种关系塞进本句都会改变原意。",
-      "cloze": "The new foreign minister said he would seek improvements in conditions ______ Palestinians.",
-      "answer": "regarding",
+      "expression": "debt",
+      "meaning_zh": "债务",
+      "example": "The move was meant to curb public debt, which stood at roughly 60% of GDP.",
+      "analysis_zh": "public debt 指公共部门累积的债务余额，常用占 GDP 的比率比较其规模。它不同于 public deficit，后者是某个期间收入与支出的差额；削减计划开支也不代表债务立即下降。",
+      "cloze": "The move was meant to curb public ______, which stood at roughly 60% of GDP.",
+      "answer": "debt",
       "accepted": [],
-      "hint_zh": "空后直接接讨论所涉及的人。",
-      "why_zh": "语境线索：空后直接接讨论所涉及的人。",
+      "hint_zh": "债务",
+      "why_zh": "public debt 指公共部门累积的债务余额，常用占 GDP 的比率比较其规模。",
       "imitation": {
-        "background_zh": "给土耳其团队回信时明确询问的事项。",
-        "sentence_en": "I have a question regarding the delivery terms.",
-        "translation_zh": "关于交付条款，我有个问题。"
+        "background_zh": "换一个具体场景练习：债务",
+        "sentence_en": "Higher interest rates increased the cost of servicing public debt.",
+        "translation_zh": "较高的利率提高了公共债务的偿付成本。"
       },
       "context": {
-        "en": "The new foreign minister said he would seek improvements in conditions regarding Palestinians.",
-        "zh": "新任外长表示，将设法改善涉及巴勒斯坦人的状况。"
+        "en": "The move was meant to curb public debt, which stood at roughly 60% of GDP.",
+        "zh": "此举旨在遏制公共债务，债务规模当时约为国内生产总值的60%。"
       }
     },
     {
-      "id": "2026-12-14-uk-policy-sector",
-      "date": "2026-12-14",
+      "id": "2026-12-15-colombia-diplomatic",
+      "date": "2026-12-15",
       "type": "word",
-      "expression": "sector",
-      "meaning_zh": "行业；领域",
-      "example": "London attributed an earlier cyber incident affecting Britain’s energy sector to a Russian intelligence unit.",
-      "analysis_zh": "energy sector 是指整个能源行业的惯常搭配，sector 可涵盖多种企业与相关基础设施。company 只指单个公司；market 更突出交易活动，本句是在界定受影响的行业范围。",
-      "cloze": "London attributed an earlier cyber incident affecting Britain’s energy ______ to a Russian intelligence unit.",
-      "answer": "sector",
+      "expression": "diplomatic",
+      "meaning_zh": "外交的",
+      "example": "He also said Colombia would sever diplomatic ties with Cuba and Nicaragua, ending formal relations with both governments.",
+      "analysis_zh": "sever diplomatic ties 是断绝外交关系的固定搭配，比单说有分歧具体得多。句末 formal relations 说明这是政府之间正式关系的变化，不能据此推断贸易和私人往来也全部停止。",
+      "cloze": "He also said Colombia would sever ______ ties with Cuba and Nicaragua, ending formal relations with both governments.",
+      "answer": "diplomatic",
       "accepted": [],
-      "hint_zh": "影响范围是能源行业，不是单一企业。",
-      "why_zh": "语境线索：影响范围是能源行业，不是单一企业。",
+      "hint_zh": "外交的",
+      "why_zh": "sever diplomatic ties 是断绝外交关系的固定搭配，比单说有分歧具体得多。",
       "imitation": {
-        "background_zh": "比较医疗行业的招标和消费品的不同。",
-        "sentence_en": "Payment terms vary across the healthcare sector.",
-        "translation_zh": "医疗行业内的付款条款各有不同。"
+        "background_zh": "换一个具体场景练习：外交的",
+        "sentence_en": "The two countries restored diplomatic ties after years of negotiations.",
+        "translation_zh": "两国经过多年谈判后恢复了外交关系。"
       },
       "context": {
-        "en": "London attributed an earlier cyber incident affecting Britain’s energy sector to a Russian intelligence unit.",
-        "zh": "英国政府将此前一起影响英国能源行业的网络事件归因于俄罗斯的一个情报单位。"
+        "en": "He also said Colombia would sever diplomatic ties with Cuba and Nicaragua, ending formal relations with both governments.",
+        "zh": "他还说哥伦比亚将与古巴和尼加拉瓜断交，结束与两国政府的正式关系。"
       }
     },
     {
-      "id": "2026-12-14-uk-policy-outlined",
-      "date": "2026-12-14",
+      "id": "2026-12-15-britain-unemployment",
+      "date": "2026-12-15",
       "type": "word",
-      "expression": "outlined",
-      "meaning_zh": "概述；列出要点",
-      "example": "The prime minister outlined the government’s response without describing every detail.",
-      "analysis_zh": "outline 这里是动词，表示勾勒主要内容。without describing every detail 是范围线索；过去时对应当时的表态。finalised 指定案，并不表示把要点介绍给听众。",
-      "cloze": "The prime minister ______ the government’s response without describing every detail.",
-      "answer": "outlined",
+      "expression": "unemployment",
+      "meaning_zh": "失业；失业状况",
+      "example": "Britain's unemployment rate reached 4.7% in the three months to October, meaning a larger share of its labour force was out of work and seeking a job.",
+      "analysis_zh": "unemployment rate 衡量劳动力中符合失业统计定义的比例，不是全部人口中没有工作者的比例。句中 seeking a job 帮助区分失业和退休、在校等未参与劳动力市场的情况。",
+      "cloze": "Britain's ______ rate reached 4.7% in the three months to October, meaning a larger share of its labour force was out of work and seeking a job.",
+      "answer": "unemployment",
+      "accepted": [],
+      "hint_zh": "失业；失业状况",
+      "why_zh": "unemployment rate 衡量劳动力中符合失业统计定义的比例，不是全部人口中没有工作者的比例。",
+      "imitation": {
+        "background_zh": "换一个具体场景练习：失业；失业状况",
+        "sentence_en": "A higher unemployment rate can weaken demand for non-essential goods.",
+        "translation_zh": "更高的失业率可能削弱非必需品需求。"
+      },
+      "context": {
+        "en": "Britain's unemployment rate reached 4.7% in the three months to October, meaning a larger share of its labour force was out of work and seeking a job.",
+        "zh": "截至10月的三个月里，英国失业率升至4.7%，意味着劳动力中失业且在找工作的人占比提高。"
+      }
+    },
+    {
+      "id": "2026-12-15-britain-wages",
+      "date": "2026-12-15",
+      "type": "word",
+      "expression": "wages",
+      "meaning_zh": "工资；劳动报酬",
+      "example": "Regular wages, excluding bonuses, were 3.4% higher than a year earlier.",
+      "analysis_zh": "regular wages 指员工经常领取的工资，excluding bonuses 明确排除奖金。结合 were 也能确定此处需要复数；这项数字描述名义工资增长，仍需与物价变化对照才看得出购买力。",
+      "cloze": "Regular ______, excluding bonuses, were 3.4% higher than a year earlier.",
+      "answer": "wages",
       "accepted": [
-        "summarised",
-        "summarized"
+        "earnings"
       ],
-      "hint_zh": "只讲主要内容，没有展开细节。",
-      "why_zh": "语境线索：只讲主要内容，没有展开细节。",
+      "hint_zh": "工资；劳动报酬",
+      "why_zh": "regular wages 指员工经常领取的工资，excluding bonuses 明确排除奖金。",
       "imitation": {
-        "background_zh": "开会前先把订单交付流程讲一遍。",
-        "sentence_en": "We outlined the order process before discussing exceptions.",
-        "translation_zh": "讨论例外前，我们先概述了订单流程。"
+        "background_zh": "换一个具体场景练习：工资；劳动报酬",
+        "sentence_en": "Overtime can lift monthly wages without changing the basic hourly rate.",
+        "translation_zh": "加班可增加月工资，却不改变基本时薪。"
       },
       "context": {
-        "en": "The prime minister outlined the government’s response without describing every detail.",
-        "zh": "首相概述了政府的回应，没有逐一说明细节。"
+        "en": "Regular wages, excluding bonuses, were 3.4% higher than a year earlier.",
+        "zh": "不含奖金的常规工资同比增长3.4%。"
       }
     },
     {
-      "id": "2026-12-14-uk-policy-sanctions",
-      "date": "2026-12-14",
+      "id": "2026-12-15-britain-outpace",
+      "date": "2026-12-15",
       "type": "word",
-      "expression": "sanctions",
-      "meaning_zh": "制裁措施",
-      "example": "London announced new sanctions against the unit it held responsible, a formal penalty rather than a warning.",
-      "analysis_zh": "sanctions 在外交新闻里是正式的限制或处罚措施，常用 sanctions against 表示对象。warning 只是警告，谈不上已经宣布限制；这里复数名词也呼应一组政府措施。",
-      "cloze": "London announced new ______ against the unit it held responsible, a formal penalty rather than a warning.",
-      "answer": "sanctions",
+      "expression": "outpace",
+      "meaning_zh": "超过……的速度",
+      "example": "Pay growth failed to outpace inflation, so the increase did not protect workers' purchasing power.",
+      "analysis_zh": "outpace 在这里是增长速度超过另一增长速度，不能只看工资金额变大。fail to 后用动词原形；购买力这一后果提示要比较工资涨幅与物价涨幅。用在供应链也可比较需求和产能的增速。",
+      "cloze": "Pay growth failed to ______ inflation, so the increase did not protect workers' purchasing power.",
+      "answer": "outpace",
       "accepted": [],
-      "hint_zh": "against 后是受正式限制的对象。",
-      "why_zh": "语境线索：against 后是受正式限制的对象。",
+      "hint_zh": "超过……的速度",
+      "why_zh": "outpace 在这里是增长速度超过另一增长速度，不能只看工资金额变大。",
       "imitation": {
-        "background_zh": "简报区分外交抗议与正式限制。",
-        "sentence_en": "The statement criticised the decision but announced no sanctions.",
-        "translation_zh": "声明批评了该决定，但没有宣布制裁。"
+        "background_zh": "换一个具体场景练习：超过……的速度",
+        "sentence_en": "Demand could outpace capacity during the holiday season.",
+        "translation_zh": "假期期间，需求增长可能超过产能增长。"
       },
       "context": {
-        "en": "London announced new sanctions against the unit it held responsible, a formal penalty rather than a warning.",
-        "zh": "英国政府宣布对其认定应负责的单位采取新制裁，这是正式处罚，不只是警告。"
+        "en": "Pay growth failed to outpace inflation, so the increase did not protect workers' purchasing power.",
+        "zh": "工资增长未能跑赢通胀，因而没能保住员工的购买力。"
       }
     },
     {
-      "id": "2026-12-14-serbia-mourning",
-      "date": "2026-12-14",
+      "id": "2026-12-15-buffett-longtime",
+      "date": "2026-12-15",
       "type": "word",
-      "expression": "mourning",
-      "meaning_zh": "哀悼；悼念",
-      "example": "Serbia declared three days of national mourning after a deadly factory explosion.",
-      "analysis_zh": "national mourning 指一个国家正式悼念逝者，常与 declare a period of 搭配。sadness 指个人的悲伤情绪，不能自然表达政府正式设立的举国纪念时段。",
-      "cloze": "Serbia declared three days of national ______ after a deadly factory explosion.",
-      "answer": "mourning",
+      "expression": "longtime",
+      "meaning_zh": "长期的；多年的",
+      "example": "Warren Buffett's longtime assistant, who had worked with him for years, was left $3 million in his will.",
+      "analysis_zh": "longtime 常置于名词前，描述一段关系或工作已持续多年，不用于表示某人年纪大。who had worked with him for years 给出了持续时间线索，也使这种用法区别于 recently hired。",
+      "cloze": "Warren Buffett's ______ assistant, who had worked with him for years, was left $3 million in his will.",
+      "answer": "longtime",
       "accepted": [],
-      "hint_zh": "national 与全国正式纪念相呼应。",
-      "why_zh": "语境线索：national 与全国正式纪念相呼应。",
+      "hint_zh": "长期的；多年的",
+      "why_zh": "longtime 常置于名词前，描述一段关系或工作已持续多年，不用于表示某人年纪大。",
       "imitation": {
-        "background_zh": "描述学校安排纪念活动。",
-        "sentence_en": "The town observed a day of mourning.",
-        "translation_zh": "镇上举行了一天的哀悼活动。"
+        "background_zh": "换一个具体场景练习：长期的；多年的",
+        "sentence_en": "I bumped into a longtime friend on my way home.",
+        "translation_zh": "我在回家路上偶遇了一位相识多年的朋友。"
       },
       "context": {
-        "en": "Serbia declared three days of national mourning after a deadly factory explosion.",
-        "zh": "工厂爆炸造成人员死亡后，塞尔维亚宣布全国哀悼三天。"
+        "en": "Warren Buffett's longtime assistant, who had worked with him for years, was left $3 million in his will.",
+        "zh": "沃伦·巴菲特在遗嘱中留给陪伴他多年的助理300万美元。"
       }
     },
     {
-      "id": "2026-12-14-serbia-premises",
-      "date": "2026-12-14",
+      "id": "2026-12-15-buffett-employees",
+      "date": "2026-12-15",
       "type": "word",
-      "expression": "premises",
-      "meaning_zh": "场所；经营用地及建筑",
-      "example": "Officials said safety and security measures would be tightened at industrial premises.",
-      "analysis_zh": "premises 在此通常用复数形式，指某企业或机构占用的建筑和地块，常出现在 on the premises 中。industry 指抽象行业，而 industrial premises 指可进入、管理或检查的具体场所。",
-      "cloze": "Officials said safety and security measures would be tightened at industrial ______.",
-      "answer": "premises",
-      "accepted": [
-        "sites"
-      ],
-      "hint_zh": "industrial 后需要一个表示厂区等实体地点的名词。",
-      "why_zh": "语境线索：industrial 后需要一个表示厂区等实体地点的名词。",
-      "imitation": {
-        "background_zh": "提醒供应商司机现场有安全要求。",
-        "sentence_en": "Drivers must wear safety shoes on the premises.",
-        "translation_zh": "司机在厂区内必须穿安全鞋。"
-      },
-      "context": {
-        "en": "Officials said safety and security measures would be tightened at industrial premises.",
-        "zh": "官员表示将加强工业场所的安全和安保措施。"
-      }
-    },
-    {
-      "id": "2026-12-14-serbia-sabotage",
-      "date": "2026-12-14",
-      "type": "word",
-      "expression": "sabotage",
-      "meaning_zh": "蓄意破坏",
-      "example": "Investigators had not ruled out sabotage, but there was no confirmed finding of deliberate damage.",
-      "analysis_zh": "rule out 表示排除某种可能性，此处否定表示还未排除。sabotage 强调故意破坏，常作不可数名词；accident 暗示非故意，和 deliberate damage 给出的回指线索相反。",
-      "cloze": "Investigators had not ruled out ______, but there was no confirmed finding of deliberate damage.",
-      "answer": "sabotage",
+      "expression": "employees",
+      "meaning_zh": "雇员；员工",
+      "example": "Dozens of Berkshire employees, people who worked for the company, were left at least $100,000 each.",
+      "analysis_zh": "employees 是被公司雇用的人员，dozens of 后用复数。people who worked for the company 表明身份是雇员，而股东可能从未在公司任职；each 表示金额按个人计算。",
+      "cloze": "Dozens of Berkshire ______, people who worked for the company, were left at least $100,000 each.",
+      "answer": "employees",
       "accepted": [],
-      "hint_zh": "deliberate damage 回指故意破坏的可能。",
-      "why_zh": "语境线索：deliberate damage 回指故意破坏的可能。",
+      "hint_zh": "雇员；员工",
+      "why_zh": "employees 是被公司雇用的人员，dozens of 后用复数。",
       "imitation": {
-        "background_zh": "复盘时区分设备故障和故意破坏。",
-        "sentence_en": "The report found no evidence of sabotage.",
-        "translation_zh": "报告没有发现蓄意破坏的证据。"
+        "background_zh": "换一个具体场景练习：雇员；员工",
+        "sentence_en": "New employees attended a short session on the inventory system.",
+        "translation_zh": "新员工参加了一场库存系统简短培训。"
       },
       "context": {
-        "en": "Investigators had not ruled out sabotage, but there was no confirmed finding of deliberate damage.",
-        "zh": "调查尚未排除蓄意破坏，但并未确认存在人为故意破坏。"
+        "en": "Dozens of Berkshire employees, people who worked for the company, were left at least $100,000 each.",
+        "zh": "数十名伯克希尔员工每人获得至少10万美元。"
       }
     },
     {
-      "id": "2026-12-14-ai-policy-incoming",
-      "date": "2026-12-14",
+      "id": "2026-12-15-buffett-charitable",
+      "date": "2026-12-15",
       "type": "word",
-      "expression": "incoming",
-      "meaning_zh": "即将上任的；新一届的",
-      "example": "Microsoft’s president addressed the incoming Congress, whose new members were due to take office.",
-      "analysis_zh": "incoming 放在名词前，表示即将就任或到来。新成员还未就职是时间线索。outgoing 同样能修饰 Congress，但指即将卸任的一届，时间方向正好相反。",
-      "cloze": "Microsoft’s president addressed the ______ Congress, whose new members were due to take office.",
-      "answer": "incoming",
+      "expression": "charitable",
+      "meaning_zh": "慈善的；公益的",
+      "example": "A large share of his wealth is set to go to his charitable foundation, which funds public-benefit work.",
+      "analysis_zh": "charitable foundation 是以慈善或公益为宗旨的基金会，public-benefit work 解释了用途。这里不使用 financial foundation，因为叙述焦点是帮助公众的宗旨，不是基金如何投资或管理。",
+      "cloze": "A large share of his wealth is set to go to his ______ foundation, which funds public-benefit work.",
+      "answer": "charitable",
       "accepted": [],
-      "hint_zh": "新成员尚未正式就职。",
-      "why_zh": "语境线索：新成员尚未正式就职。",
+      "hint_zh": "慈善的；公益的",
+      "why_zh": "charitable foundation 是以慈善或公益为宗旨的基金会，public-benefit work 解释了用途。",
       "imitation": {
-        "background_zh": "准备和接任的项目经理交接。",
-        "sentence_en": "We briefed the incoming project manager on the open risks.",
-        "translation_zh": "我们向即将接任的项目经理介绍了尚未解决的风险。"
+        "background_zh": "换一个具体场景练习：慈善的；公益的",
+        "sentence_en": "The event raised money for a charitable foundation that funds youth sports.",
+        "translation_zh": "这场活动为一家资助青少年体育的慈善基金会筹款。"
       },
       "context": {
-        "en": "Microsoft’s president addressed the incoming Congress, whose new members were due to take office.",
-        "zh": "微软总裁向即将上任的新一届国会发出了呼吁。"
-      }
-    },
-    {
-      "id": "2026-12-14-ai-policy-regulating",
-      "date": "2026-12-14",
-      "type": "word",
-      "expression": "regulating",
-      "meaning_zh": "制定规则约束；监管",
-      "example": "He urged lawmakers to move faster on regulating AI by setting rules for its use.",
-      "analysis_zh": "on 后面跟动名词，regulating 指设置并执行规则，不只是观察行业变化。monitoring 只表示监测；by setting rules 明确要求有制度约束，所以选监管义。",
-      "cloze": "He urged lawmakers to move faster on ______ AI by setting rules for its use.",
-      "answer": "regulating",
-      "accepted": [],
-      "hint_zh": "on 后接动名词，setting rules 指向监管。",
-      "why_zh": "语境线索：on 后接动名词，setting rules 指向监管。",
-      "imitation": {
-        "background_zh": "谈公司对人工智能工具的使用规范。",
-        "sentence_en": "The committee is working on regulating the use of AI in recruitment.",
-        "translation_zh": "委员会正在制定招聘中使用人工智能的规则。"
-      },
-      "context": {
-        "en": "He urged lawmakers to move faster on regulating AI by setting rules for its use.",
-        "zh": "他敦促议员加快制定人工智能使用规则，加强监管。"
-      }
-    },
-    {
-      "id": "2026-12-14-ai-policy-uncertain",
-      "date": "2026-12-14",
-      "type": "word",
-      "expression": "uncertain",
-      "meaning_zh": "不确定的",
-      "example": "Anthropic changed a risk label to uncertain, signalling that it could not confidently classify the risk as low.",
-      "analysis_zh": "uncertain 描述证据不足、尚不能确定，而非把风险变成已确认的高风险。changed a label to 后接评级标签；unsafe 会直接下安全结论，超过这里能够下的判断。",
-      "cloze": "Anthropic changed a risk label to ______, signalling that it could not confidently classify the risk as low.",
-      "answer": "uncertain",
-      "accepted": [
-        "undetermined"
-      ],
-      "hint_zh": "证据不足以继续归为低风险。",
-      "why_zh": "语境线索：证据不足以继续归为低风险。",
-      "imitation": {
-        "background_zh": "供应商还没给书面交付承诺。",
-        "sentence_en": "The delivery date remains uncertain until the supplier replies.",
-        "translation_zh": "供应商回复前，交付日期仍不确定。"
-      },
-      "context": {
-        "en": "Anthropic changed a risk label to uncertain, signalling that it could not confidently classify the risk as low.",
-        "zh": "Anthropic 将风险标签改为不确定，表示不能有把握地把这项风险归为低风险。"
-      }
-    },
-    {
-      "id": "2026-12-14-gansu-rubble",
-      "date": "2026-12-14",
-      "type": "word",
-      "expression": "rubble",
-      "meaning_zh": "（建筑坍塌后的）瓦砾",
-      "example": "Crews searched through the rubble of buildings damaged by the earthquake.",
-      "analysis_zh": "rubble 通常是不可数名词，指建筑受损后散落成堆的砖石，常与 search through 连用。dust 只指尘土，wreckage 又常指车辆等毁损残骸；buildings 限定了典型语境。",
-      "cloze": "Crews searched through the ______ of buildings damaged by the earthquake.",
-      "answer": "rubble",
-      "accepted": [],
-      "hint_zh": "受损建筑留下大量砖石碎块。",
-      "why_zh": "语境线索：受损建筑留下大量砖石碎块。",
-      "imitation": {
-        "background_zh": "描述旧建筑拆除后的现场。",
-        "sentence_en": "The crew cleared the rubble from the entrance.",
-        "translation_zh": "工人把入口处的瓦砾清走了。"
-      },
-      "context": {
-        "en": "Crews searched through the rubble of buildings damaged by the earthquake.",
-        "zh": "救援人员在地震受损建筑的瓦砾里搜寻。"
-      }
-    },
-    {
-      "id": "2026-12-14-gansu-rural",
-      "date": "2026-12-14",
-      "type": "word",
-      "expression": "rural",
-      "meaning_zh": "农村的；乡村地区的",
-      "example": "The search extended to rural communities in the countryside, away from the larger towns.",
-      "analysis_zh": "rural 修饰社区或地区，指出其地处乡村。in the countryside 提供同义线索。remote 只表示偏远，有的乡村靠近城镇，不一定偏远；urban 则指城市地区。",
-      "cloze": "The search extended to ______ communities in the countryside, away from the larger towns.",
-      "answer": "rural",
-      "accepted": [],
-      "hint_zh": "in the countryside 是同义线索。",
-      "why_zh": "语境线索：in the countryside 是同义线索。",
-      "imitation": {
-        "background_zh": "谈基层医院的物流。",
-        "sentence_en": "The new route reaches three rural clinics.",
-        "translation_zh": "新线路覆盖三家乡村诊所。"
-      },
-      "context": {
-        "en": "The search extended to rural communities in the countryside, away from the larger towns.",
-        "zh": "搜救范围扩大到远离较大城镇的乡村社区。"
-      }
-    },
-    {
-      "id": "2026-12-14-gansu-survivors",
-      "date": "2026-12-14",
-      "type": "word",
-      "expression": "survivors",
-      "meaning_zh": "幸存者",
-      "example": "Heavy snow and freezing temperatures added to the difficulties facing survivors who had lived through the quake.",
-      "analysis_zh": "survivors 指活着度过致命事件的人，后面的 lived through 从句明确这个范围。rescuers 侧重实施救援的角色，不能用来指所有需要在严寒中得到帮助的幸存者。",
-      "cloze": "Heavy snow and freezing temperatures added to the difficulties facing ______ who had lived through the quake.",
-      "answer": "survivors",
-      "accepted": [],
-      "hint_zh": "后面的从句说明这些人经历地震而活了下来。",
-      "why_zh": "语境线索：后面的从句说明这些人经历地震而活了下来。",
-      "imitation": {
-        "background_zh": "讲灾后社区援助的对象。",
-        "sentence_en": "Volunteers arranged temporary shelter for survivors.",
-        "translation_zh": "志愿者为幸存者安排了临时住所。"
-      },
-      "context": {
-        "en": "Heavy snow and freezing temperatures added to the difficulties facing survivors who had lived through the quake.",
-        "zh": "大雪和严寒加剧了地震幸存者面临的困难。"
-      }
-    },
-    {
-      "id": "2026-12-14-north-sea-assets",
-      "date": "2026-12-14",
-      "type": "word",
-      "expression": "assets",
-      "meaning_zh": "资产",
-      "example": "BP sold North Sea oil assets, including producing interests rather than just the oil already extracted.",
-      "analysis_zh": "oil assets 可包括具有经济价值的油田权益和相关业务，不只指油本身。这里的 interests 在交易语境是权益；inventory 侧重存货，无法概括持续生产的权益。",
-      "cloze": "BP sold North Sea oil ______, including producing interests rather than just the oil already extracted.",
-      "answer": "assets",
-      "accepted": [],
-      "hint_zh": "交易包括具有持续生产价值的权益。",
-      "why_zh": "语境线索：交易包括具有持续生产价值的权益。",
-      "imitation": {
-        "background_zh": "说清生产设备属于固定资产。",
-        "sentence_en": "The plant’s main assets include two packaging lines.",
-        "translation_zh": "工厂的主要资产包括两条包装线。"
-      },
-      "context": {
-        "en": "BP sold North Sea oil assets, including producing interests rather than just the oil already extracted.",
-        "zh": "BP 同意出售北海石油资产，包括生产权益，而不仅是已开采的石油。"
-      }
-    },
-    {
-      "id": "2026-12-14-north-sea-depending",
-      "date": "2026-12-14",
-      "type": "word",
-      "expression": "depending",
-      "meaning_zh": "取决于；视……而定",
-      "example": "The final price could reach $3.6 billion, depending on future production.",
-      "analysis_zh": "depending on 作补充条件，逗号前的 could 表示价格并非确定。固定组合是 depend on；regardless of 表示不论条件，与产量会影响最终价格的逻辑正相反。",
-      "cloze": "The final price could reach $3.6 billion, ______ on future production.",
-      "answer": "depending",
-      "accepted": [],
-      "hint_zh": "未来产量是最终价格的条件。",
-      "why_zh": "语境线索：未来产量是最终价格的条件。",
-      "imitation": {
-        "background_zh": "报价是否含国内运费仍要看贸易条款。",
-        "sentence_en": "The quote may change, depending on the delivery terms.",
-        "translation_zh": "报价可能会变，具体取决于交付条款。"
-      },
-      "context": {
-        "en": "The final price could reach $3.6 billion, depending on future production.",
-        "zh": "视未来产量而定，最终价格可能达到 36 亿美元。"
-      }
-    },
-    {
-      "id": "2026-12-14-north-sea-stake",
-      "date": "2026-12-14",
-      "type": "word",
-      "expression": "stake",
-      "meaning_zh": "股权份额；持股",
-      "example": "BP had also sold a 5% stake in a Norwegian oil company, divesting only a share of the business.",
-      "analysis_zh": "a stake in 表示持有某公司的股权或权益，百分比是强线索。contract 可以表示商业关系，但没有持股含义。此处出售的是持股比例，不能理解为 BP 卖掉整家公司。",
-      "cloze": "BP had also sold a 5% ______ in a Norwegian oil company, divesting only a share of the business.",
-      "answer": "stake",
-      "accepted": [
-        "share"
-      ],
-      "hint_zh": "a 5% 与 in the company 一起限定股权。",
-      "why_zh": "语境线索：a 5% 与 in the company 一起限定股权。",
-      "imitation": {
-        "background_zh": "讨论投资方少数持股。",
-        "sentence_en": "The investor acquired a small stake in the distributor.",
-        "translation_zh": "投资方买入了该经销商的一小部分股权。"
-      },
-      "context": {
-        "en": "BP had also sold a 5% stake in a Norwegian oil company, divesting only a share of the business.",
-        "zh": "BP 此前还出售了一家挪威石油公司 5% 的股份，只出售了该公司的一部分股权。"
-      }
-    },
-    {
-      "id": "2026-12-14-martin-premiership",
-      "date": "2026-12-14",
-      "type": "word",
-      "expression": "premiership",
-      "meaning_zh": "总理任期；首相任期",
-      "example": "During Martin’s premiership, his government changed Canadian law to recognise same-sex marriage.",
-      "analysis_zh": "premiership 指担任总理或首相的时期，during 后需要表示一段时间的名词。appointment 指任命那一刻或某次任用，不能自然表示立法发生在整个任期之内。",
-      "cloze": "During Martin’s ______, his government changed Canadian law to recognise same-sex marriage.",
-      "answer": "premiership",
-      "accepted": [],
-      "hint_zh": "during 后是担任总理的整个时期。",
-      "why_zh": "语境线索：during 后是担任总理的整个时期。",
-      "imitation": {
-        "background_zh": "对比某总理在任时期内的政策。",
-        "sentence_en": "Several reforms were introduced during her premiership.",
-        "translation_zh": "她担任总理期间推行了多项改革。"
-      },
-      "context": {
-        "en": "During Martin’s premiership, his government changed Canadian law to recognise same-sex marriage.",
-        "zh": "马丁任加拿大总理期间，其政府修改法律，承认同性婚姻。"
-      }
-    },
-    {
-      "id": "2026-12-14-martin-inherited",
-      "date": "2026-12-14",
-      "type": "word",
-      "expression": "inherited",
-      "meaning_zh": "继承；接手前任留下的事",
-      "example": "A scandal Martin inherited from the previous administration overshadowed his government.",
-      "analysis_zh": "inherited from 除了继承财产，也表示接任后不得不处理前任留下的问题。from the previous administration 给出来源；created 反而会把丑闻起因归到马丁本人。",
-      "cloze": "A scandal Martin ______ from the previous administration overshadowed his government.",
-      "answer": "inherited",
-      "accepted": [],
-      "hint_zh": "from the previous administration 说明问题的来源。",
-      "why_zh": "语境线索：from the previous administration 说明问题的来源。",
-      "imitation": {
-        "background_zh": "新负责人接手前任留下的进度问题。",
-        "sentence_en": "The new lead inherited a backlog from the previous team.",
-        "translation_zh": "新负责人接手了上个团队留下的积压任务。"
-      },
-      "context": {
-        "en": "A scandal Martin inherited from the previous administration overshadowed his government.",
-        "zh": "前一届政府遗留下来的丑闻给马丁政府蒙上了阴影。"
-      }
-    },
-    {
-      "id": "2026-12-14-martin-foundation",
-      "date": "2026-12-14",
-      "type": "word",
-      "expression": "foundation",
-      "meaning_zh": "基金会",
-      "example": "After leaving office, Martin set up a foundation to support Indigenous youth.",
-      "analysis_zh": "set up a foundation 指建立一个长期运作的组织，常以公益为目的。这里的 support Indigenous youth 指建立机构的宗旨；物理意义的地基则用 lay a foundation 等搭配。",
-      "cloze": "After leaving office, Martin set up a ______ to support Indigenous youth.",
-      "answer": "foundation",
-      "accepted": [],
-      "hint_zh": "set up 与支持青少年表明是公益机构。",
-      "why_zh": "语境线索：set up 与支持青少年表明是公益机构。",
-      "imitation": {
-        "background_zh": "地方公益机构为学生设立奖学金。",
-        "sentence_en": "The foundation funds scholarships for local students.",
-        "translation_zh": "这家基金会资助当地学生的奖学金。"
-      },
-      "context": {
-        "en": "After leaving office, Martin set up a foundation to support Indigenous youth.",
-        "zh": "卸任后，马丁成立了一个支持原住民青年的基金会。"
+        "en": "A large share of his wealth is set to go to his charitable foundation, which funds public-benefit work.",
+        "zh": "他的大部分财富将捐给资助公益活动的慈善基金会。"
       }
     }
   ],
   "passages": [
     {
-      "id": "2026-12-14-diplomacy",
-      "date": "2026-12-14",
-      "title": "Brussels looks to rebuild a relationship",
-      "body": "Brussels signalled that it was prepared to {{2026-12-14-diplomacy-reset}} its relationship with Israel after the election. The Commission read the election result as evidence of a public {{2026-12-14-diplomacy-desire}} for change. The new foreign minister said he would seek improvements in conditions {{2026-12-14-diplomacy-regarding}} Palestinians."
+      "id": "2026-12-15-summit",
+      "date": "2026-12-15",
+      "title": "A Dispute at the Florida Summit",
+      "body": "Putin told the summit that Ukraine should hold {{2026-12-15-summit-elections}} before any peace deal was agreed. He questioned the {{2026-12-15-summit-legitimacy}} of the current authorities, arguing that they needed a renewed mandate from voters. The German chancellor challenged the Russian leadership over how many more soldiers it was willing to {{2026-12-15-summit-sacrifice}} in the war."
     },
     {
-      "id": "2026-12-14-uk-policy",
-      "date": "2026-12-14",
-      "title": "London announces a response",
-      "body": "London attributed an earlier cyber incident affecting Britain’s energy {{2026-12-14-uk-policy-sector}} to a Russian intelligence unit. The prime minister {{2026-12-14-uk-policy-outlined}} the government’s response without describing every detail. London announced new {{2026-12-14-uk-policy-sanctions}} against the unit it held responsible, a formal penalty rather than a warning."
+      "id": "2026-12-15-oracle",
+      "date": "2026-12-15",
+      "title": "Revenue Rises but Investors Stay Cautious",
+      "body": "Oracle reported a 38% year-on-year rise in quarterly revenue, {{2026-12-15-oracle-beating}} analysts' forecasts. It completed a data-centre project for OpenAI {{2026-12-15-oracle-ahead}} of schedule, finishing before the target date. Net income fell by 19%, and the shares rose only {{2026-12-15-oracle-modestly}} despite the strong sales figure."
     },
     {
-      "id": "2026-12-14-serbia",
-      "date": "2026-12-14",
-      "title": "Serbia responds to a factory disaster",
-      "body": "Serbia declared three days of national {{2026-12-14-serbia-mourning}} after a deadly factory explosion. Officials said safety and security measures would be tightened at industrial {{2026-12-14-serbia-premises}}. Investigators had not ruled out {{2026-12-14-serbia-sabotage}}, but there was no confirmed finding of deliberate damage."
+      "id": "2026-12-15-china",
+      "date": "2026-12-15",
+      "title": "November Data Point to Uneven Growth",
+      "body": "November retail sales rose just 0.5% year on year, a sign of {{2026-12-15-china-sluggish}} consumer spending. That increase fell short of economists' {{2026-12-15-china-expectations}}; they had forecast a rise of 0.7%. The national statistics office described the global backdrop as {{2026-12-15-china-grim}}, highlighting substantial challenges beyond China."
     },
     {
-      "id": "2026-12-14-ai-policy",
-      "date": "2026-12-14",
-      "title": "A debate about oversight",
-      "body": "Microsoft’s president addressed the {{2026-12-14-ai-policy-incoming}} Congress, whose new members were due to take office. He urged lawmakers to move faster on {{2026-12-14-ai-policy-regulating}} AI by setting rules for its use. Anthropic changed a risk label to {{2026-12-14-ai-policy-uncertain}}, signalling that it could not confidently classify the risk as low."
+      "id": "2026-12-15-courts",
+      "date": "2026-12-15",
+      "title": "A Federal Case Fails on Timing",
+      "body": "A federal judge threw out the criminal {{2026-12-15-courts-charges}} against former FBI director James Comey. Prosecutors had accused him of {{2026-12-15-courts-leaking}} classified material to a journalist in 2016. The court ruled that the government had waited too long to {{2026-12-15-courts-prosecute}} him in this case."
     },
     {
-      "id": "2026-12-14-gansu",
-      "date": "2026-12-14",
-      "title": "Rescue work in north-west China",
-      "body": "Crews searched through the {{2026-12-14-gansu-rubble}} of buildings damaged by the earthquake. The search extended to {{2026-12-14-gansu-rural}} communities in the countryside, away from the larger towns. Heavy snow and freezing temperatures added to the difficulties facing {{2026-12-14-gansu-survivors}} who had lived through the quake."
+      "id": "2026-12-15-colombia",
+      "date": "2026-12-15",
+      "title": "Bogotá Changes Course on Spending and Foreign Affairs",
+      "body": "Colombia's president {{2026-12-15-colombia-cancelled}} 3.2 trillion pesos of planned expenditure, scrapping it altogether rather than deferring payment. The move was meant to curb public {{2026-12-15-colombia-debt}}, which stood at roughly 60% of GDP. He also said Colombia would sever {{2026-12-15-colombia-diplomatic}} ties with Cuba and Nicaragua, ending formal relations with both governments."
     },
     {
-      "id": "2026-12-14-north-sea",
-      "date": "2026-12-14",
-      "title": "BP sells a North Sea business",
-      "body": "BP sold North Sea oil {{2026-12-14-north-sea-assets}}, including producing interests rather than just the oil already extracted. The final price could reach $3.6 billion, {{2026-12-14-north-sea-depending}} on future production. BP had also sold a 5% {{2026-12-14-north-sea-stake}} in a Norwegian oil company, divesting only a share of the business."
+      "id": "2026-12-15-britain",
+      "date": "2026-12-15",
+      "title": "New Figures Before a Bank of England Decision",
+      "body": "Britain's {{2026-12-15-britain-unemployment}} rate reached 4.7% in the three months to October, meaning a larger share of its labour force was out of work and seeking a job. Regular {{2026-12-15-britain-wages}}, excluding bonuses, were 3.4% higher than a year earlier. Pay growth failed to {{2026-12-15-britain-outpace}} inflation, so the increase did not protect workers' purchasing power."
     },
     {
-      "id": "2026-12-14-martin",
-      "date": "2026-12-14",
-      "title": "Remembering Canada’s Paul Martin",
-      "body": "During Martin’s {{2026-12-14-martin-premiership}}, his government changed Canadian law to recognise same-sex marriage. A scandal Martin {{2026-12-14-martin-inherited}} from the previous administration overshadowed his government. After leaving office, Martin set up a {{2026-12-14-martin-foundation}} to support Indigenous youth."
+      "id": "2026-12-15-buffett",
+      "date": "2026-12-15",
+      "title": "The Bequests in an Investor's Will",
+      "body": "Warren Buffett's {{2026-12-15-buffett-longtime}} assistant, who had worked with him for years, was left $3 million in his will. Dozens of Berkshire {{2026-12-15-buffett-employees}}, people who worked for the company, were left at least $100,000 each. A large share of his wealth is set to go to his {{2026-12-15-buffett-charitable}} foundation, which funds public-benefit work."
     }
   ]
 }
