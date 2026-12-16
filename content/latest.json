@@ -1,546 +1,546 @@
 {
   "schema_version": 3,
   "edition": {
-    "date": "2026-12-15",
-    "title": "The World in Brief｜2026-12-15",
-    "summary_zh": "G20峰会、甲骨文财报、中国经济数据、科米案、哥伦比亚财政与外交、英国劳动力市场、巴菲特遗嘱。",
+    "date": "2026-12-16",
+    "title": "The World in Brief｜2026-12-16",
+    "summary_zh": "G20与和谈、换俘、简报与审查词汇、德国州政、BBC收费、辉瑞指引和奥斯卡初选。",
     "source_url": "https://www.economist.com/the-world-in-brief",
     "source_label": "The Economist · 订阅邮件学习版",
     "source_mode": "gmail",
     "is_demo": false,
-    "generated_at": "2026-12-15T23:05:06.370Z"
+    "generated_at": "2026-12-16T23:00:07.786Z"
   },
   "items": [
     {
-      "id": "2026-12-15-summit-elections",
-      "date": "2026-12-15",
+      "id": "2026-12-16-summit-step",
+      "date": "2026-12-16",
       "type": "word",
-      "expression": "elections",
-      "meaning_zh": "选举",
-      "example": "Putin told the summit that Ukraine should hold elections before any peace deal was agreed.",
-      "analysis_zh": "hold elections 指组织投票产生公职人员。主语是国家或政府时，hold 侧重举行选举这个动作；在这里复数指一项全国性政治安排，不能理解成领导人之间举行会谈。",
-      "cloze": "Putin told the summit that Ukraine should hold ______ before any peace deal was agreed.",
-      "answer": "elections",
+      "answer": "step",
+      "expression": "step",
+      "meaning_zh": "辞任",
+      "example": "Trump said Ukraine's president should step down if leaving office could help end the war.",
+      "analysis_zh": "step down 指辞去职位，主语通常是原任者；它没有 be fired 的被解职含义。这里是由 if 引出的假设。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "Trump said Ukraine's president should ______ down if leaving office could help end the war.",
       "accepted": [],
-      "hint_zh": "选举",
-      "why_zh": "hold elections 指组织投票产生公职人员。",
+      "hint_zh": "固定短语，离开一个职位",
+      "why_zh": "step down 指辞去职位，主语通常是原任者；它没有 be fired 的被解职含义。",
       "imitation": {
-        "background_zh": "换一个具体场景练习：选举",
-        "sentence_en": "Our basketball club will hold elections for its committee next month.",
-        "translation_zh": "我们篮球俱乐部下月将举行委员会选举。"
+        "background_zh": "另一个会用到这个词的场景：固定短语，离开一个职位",
+        "sentence_en": "The club chair chose to step down at the end of the season.",
+        "translation_zh": "俱乐部主席选择在赛季结束后卸任。"
       },
       "context": {
-        "en": "Putin told the summit that Ukraine should hold elections before any peace deal was agreed.",
-        "zh": "普京在峰会上表示，乌克兰应在达成和平协议前举行选举。"
+        "en": "Trump said Ukraine's president should step down if leaving office could help end the war.",
+        "zh": "特朗普说，如果离任有助于结束战争，乌克兰总统就应辞职。"
       }
     },
     {
-      "id": "2026-12-15-summit-legitimacy",
-      "date": "2026-12-15",
+      "id": "2026-12-16-summit-sword",
+      "date": "2026-12-16",
       "type": "word",
-      "expression": "legitimacy",
-      "meaning_zh": "正当性；合法地位",
-      "example": "He questioned the legitimacy of the current authorities, arguing that they needed a renewed mandate from voters.",
-      "analysis_zh": "question the legitimacy of 是质疑某一主体是否有正当的授权。这里的 mandate 指选民给予的政治授权，因而重点并非一般工作能力，也不能把一方的主张当作公认的法律事实。",
-      "cloze": "He questioned the ______ of the current authorities, arguing that they needed a renewed mandate from voters.",
-      "answer": "legitimacy",
+      "answer": "sword",
+      "expression": "sword",
+      "meaning_zh": "剑；个人担责",
+      "example": "Zelensky had offered to fall on his sword if giving up the presidency could stop the fighting.",
+      "analysis_zh": "fall on one's sword 是承担严重个人代价的习语，此处指辞职的可能性，不是字面上的剑，也不是宣布已经离职。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "Zelensky had offered to fall on his ______ if giving up the presidency could stop the fighting.",
       "accepted": [],
-      "hint_zh": "正当性；合法地位",
-      "why_zh": "question the legitimacy of 是质疑某一主体是否有正当的授权。",
+      "hint_zh": "固定习语中的武器名词",
+      "why_zh": "fall on one's sword 是承担严重个人代价的习语，此处指辞职的可能性，不是字面上的剑，也不是宣布已经离职。",
       "imitation": {
-        "background_zh": "换一个具体场景练习：正当性；合法地位",
-        "sentence_en": "Members questioned the legitimacy of a vote held without proper notice.",
-        "translation_zh": "成员质疑一场未按规定通知的投票是否有效。"
+        "background_zh": "另一个会用到这个词的场景：固定习语中的武器名词",
+        "sentence_en": "The director offered to fall on his sword to protect his team.",
+        "translation_zh": "主管表示愿意辞职担责来保住团队。"
       },
       "context": {
-        "en": "He questioned the legitimacy of the current authorities, arguing that they needed a renewed mandate from voters.",
-        "zh": "他质疑现任当局的合法地位，认为他们需要重新获得选民授权。"
+        "en": "Zelensky had offered to fall on his sword if giving up the presidency could stop the fighting.",
+        "zh": "泽连斯基表示，如果放弃总统职位能结束战事，他愿意承担个人代价。"
       }
     },
     {
-      "id": "2026-12-15-summit-sacrifice",
-      "date": "2026-12-15",
+      "id": "2026-12-16-summit-rambling",
+      "date": "2026-12-16",
       "type": "word",
-      "expression": "sacrifice",
-      "meaning_zh": "牺牲；使付出代价",
-      "example": "The German chancellor challenged the Russian leadership over how many more soldiers it was willing to sacrifice in the war.",
-      "analysis_zh": "be willing to sacrifice 后接被拿来承担代价的人或事物。句中主语是决定继续战争的领导层，因此不是士兵主动选择牺牲；日常也可用这个词说明为某个目标放弃另一项好处。",
-      "cloze": "The German chancellor challenged the Russian leadership over how many more soldiers it was willing to ______ in the war.",
-      "answer": "sacrifice",
+      "answer": "rambling",
+      "expression": "rambling",
+      "meaning_zh": "东拉西扯的",
+      "example": "The closing speech was rambling, wandering from topic to topic without a clear thread.",
+      "analysis_zh": "rambling 的核心是思路散乱；wandering from topic to topic 是明示线索。讲话很长但结构清晰，并不符合这个词。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "The closing speech was ______, wandering from topic to topic without a clear thread.",
       "accepted": [],
-      "hint_zh": "牺牲；使付出代价",
-      "why_zh": "be willing to sacrifice 后接被拿来承担代价的人或事物。",
+      "hint_zh": "形容讲话缺乏清晰主线",
+      "why_zh": "rambling 的核心是思路散乱；wandering from topic to topic 是明示线索。",
       "imitation": {
-        "background_zh": "换一个具体场景练习：牺牲；使付出代价",
-        "sentence_en": "I would not sacrifice accuracy just to finish the report sooner.",
-        "translation_zh": "我不会为了早点交报告而牺牲准确性。"
+        "background_zh": "另一个会用到这个词的场景：形容讲话缺乏清晰主线",
+        "sentence_en": "I cut the rambling opening and got straight to the point.",
+        "translation_zh": "我删掉了散漫的开场，直接切入重点。"
       },
       "context": {
-        "en": "The German chancellor challenged the Russian leadership over how many more soldiers it was willing to sacrifice in the war.",
-        "zh": "德国总理质问俄方领导层还愿意让多少士兵在战争中牺牲。"
+        "en": "The closing speech was rambling, wandering from topic to topic without a clear thread.",
+        "zh": "闭幕讲话东拉西扯，在多个话题间跳转，没有清晰主线。"
       }
     },
     {
-      "id": "2026-12-15-oracle-beating",
-      "date": "2026-12-15",
+      "id": "2026-12-16-exchange-brokered",
+      "date": "2026-12-16",
       "type": "word",
-      "expression": "beating",
-      "meaning_zh": "超过；胜过",
-      "example": "Oracle reported a 38% year-on-year rise in quarterly revenue, beating analysts' forecasts.",
-      "analysis_zh": "beat a forecast 指实际结果高于预测值，此处 beating 是分词，补充说明已公布数据和市场预期的关系。不要理解成击败某位分析师，也不要把它误当作营收同比增长这一指标本身。",
-      "cloze": "Oracle reported a 38% year-on-year rise in quarterly revenue, ______ analysts' forecasts.",
-      "answer": "beating",
+      "answer": "brokered",
+      "expression": "brokered",
+      "meaning_zh": "斡旋促成",
+      "example": "The deal was brokered by the United States, which served as an intermediary between the two parties.",
+      "analysis_zh": "broker a deal 指居中协调促成协议，后半句说明了中间人角色。被动形式突出谁促成协议，并不表示它是交换方。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "The deal was ______ by the United States, which served as an intermediary between the two parties.",
       "accepted": [],
-      "hint_zh": "超过；胜过",
-      "why_zh": "beat a forecast 指实际结果高于预测值，此处 beating 是分词，补充说明已公布数据和市场预期的关系。",
+      "hint_zh": "由中间方促成，过去分词",
+      "why_zh": "broker a deal 指居中协调促成协议，后半句说明了中间人角色。",
       "imitation": {
-        "background_zh": "换一个具体场景练习：超过；胜过",
-        "sentence_en": "Our team delivered 98% of orders on time, beating the quarterly target.",
-        "translation_zh": "我们团队98%的订单按时交付，超过了季度目标。"
+        "background_zh": "另一个会用到这个词的场景：由中间方促成，过去分词",
+        "sentence_en": "The club secretary brokered a deal between two teams.",
+        "translation_zh": "俱乐部秘书居中促成了两队达成协议。"
       },
       "context": {
-        "en": "Oracle reported a 38% year-on-year rise in quarterly revenue, beating analysts' forecasts.",
-        "zh": "甲骨文公布季度营收同比增长38%，超过分析师预测。"
+        "en": "The deal was brokered by the United States, which served as an intermediary between the two parties.",
+        "zh": "美国作为双方的中间人，斡旋促成了协议。"
       }
     },
     {
-      "id": "2026-12-15-oracle-ahead",
-      "date": "2026-12-15",
+      "id": "2026-12-16-exchange-tangible",
+      "date": "2026-12-16",
       "type": "word",
-      "expression": "ahead",
-      "meaning_zh": "提前；在前面",
-      "example": "It completed a data-centre project for OpenAI ahead of schedule, finishing before the target date.",
-      "analysis_zh": "ahead of schedule 是固定搭配，意思是早于已排定的时间表，而非单纯进展得快。句末再说明目标日期是参照点；反义是 behind schedule，表示比计划进度落后。",
-      "cloze": "It completed a data-centre project for OpenAI ______ of schedule, finishing before the target date.",
-      "answer": "ahead",
+      "answer": "tangible",
+      "expression": "tangible",
+      "meaning_zh": "实际可见的",
+      "example": "The release of prisoners was a tangible result of the talks, with people already returning home.",
+      "analysis_zh": "tangible result 是可以观察和验证的结果；人员回家体现它不同于口头意向，但这个进展不等于和平协议已经达成。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "The release of prisoners was a ______ result of the talks, with people already returning home.",
       "accepted": [],
-      "hint_zh": "提前；在前面",
-      "why_zh": "ahead of schedule 是固定搭配，意思是早于已排定的时间表，而非单纯进展得快。",
+      "hint_zh": "有可以直接看到的结果",
+      "why_zh": "tangible result 是可以观察和验证的结果；人员回家体现它不同于口头意向，但这个进展不等于和平协议已经达成。",
       "imitation": {
-        "background_zh": "换一个具体场景练习：提前；在前面",
-        "sentence_en": "The supplier finished the bottle trials two days ahead of schedule.",
-        "translation_zh": "供应商提前两天完成了瓶子试验。"
+        "background_zh": "另一个会用到这个词的场景：有可以直接看到的结果",
+        "sentence_en": "The trial produced a tangible reduction in waste.",
+        "translation_zh": "试行确实减少了浪费。"
       },
       "context": {
-        "en": "It completed a data-centre project for OpenAI ahead of schedule, finishing before the target date.",
-        "zh": "公司为 OpenAI 建设的一个数据中心项目提前完工，早于目标日期。"
+        "en": "The release of prisoners was a tangible result of the talks, with people already returning home.",
+        "zh": "释放战俘是谈判的一项实际成果，已有人员返回家中。"
       }
     },
     {
-      "id": "2026-12-15-oracle-modestly",
-      "date": "2026-12-15",
+      "id": "2026-12-16-exchange-swapped",
+      "date": "2026-12-16",
       "type": "word",
-      "expression": "modestly",
-      "meaning_zh": "小幅地",
-      "example": "Net income fell by 19%, and the shares rose only modestly despite the strong sales figure.",
-      "analysis_zh": "modestly 放在 rise 后形容涨幅不大。only 限定幅度，despite 则建立营收强劲与股价涨幅有限之间的反差。在这个语境中，它不表示一个人谦逊，也不是说股价完全没动。",
-      "cloze": "Net income fell by 19%, and the shares rose only ______ despite the strong sales figure.",
-      "answer": "modestly",
-      "accepted": [],
-      "hint_zh": "小幅地",
-      "why_zh": "modestly 放在 rise 后形容涨幅不大。",
-      "imitation": {
-        "background_zh": "换一个具体场景练习：小幅地",
-        "sentence_en": "Demand increased modestly after the price cut.",
-        "translation_zh": "降价后，需求小幅增加。"
-      },
-      "context": {
-        "en": "Net income fell by 19%, and the shares rose only modestly despite the strong sales figure.",
-        "zh": "净利润下降19%，尽管营收强劲，股价也只小幅上涨。"
-      }
-    },
-    {
-      "id": "2026-12-15-china-sluggish",
-      "date": "2026-12-15",
-      "type": "word",
-      "expression": "sluggish",
-      "meaning_zh": "疲软的；缺乏动能的",
-      "example": "November retail sales rose just 0.5% year on year, a sign of sluggish consumer spending.",
-      "analysis_zh": "sluggish consumer spending 指消费支出仍在增长或运行，但力度偏弱。just 和具体的小幅增速是判断线索；sluggish 不等于 contracting，后者需要实际下降这一更强的证据。",
-      "cloze": "November retail sales rose just 0.5% year on year, a sign of ______ consumer spending.",
-      "answer": "sluggish",
-      "accepted": [],
-      "hint_zh": "疲软的；缺乏动能的",
-      "why_zh": "sluggish consumer spending 指消费支出仍在增长或运行，但力度偏弱。",
-      "imitation": {
-        "background_zh": "换一个具体场景练习：疲软的；缺乏动能的",
-        "sentence_en": "Sluggish orders made us review the replenishment plan.",
-        "translation_zh": "订单增长乏力，让我们重新审视补货计划。"
-      },
-      "context": {
-        "en": "November retail sales rose just 0.5% year on year, a sign of sluggish consumer spending.",
-        "zh": "11月零售销售同比仅增长0.5%，显示消费支出疲软。"
-      }
-    },
-    {
-      "id": "2026-12-15-china-expectations",
-      "date": "2026-12-15",
-      "type": "word",
-      "expression": "expectations",
-      "meaning_zh": "预期",
-      "example": "That increase fell short of economists' expectations; they had forecast a rise of 0.7%.",
-      "analysis_zh": "fall short of expectations 表示未达到事前预估或期望的水平。分号后的预测数字为句中 expectations 提供了参照，它与经济数据的实际增速是不同的概念，不能互相替代。",
-      "cloze": "That increase fell short of economists' ______; they had forecast a rise of 0.7%.",
-      "answer": "expectations",
-      "accepted": [],
-      "hint_zh": "预期",
-      "why_zh": "fall short of expectations 表示未达到事前预估或期望的水平。",
-      "imitation": {
-        "background_zh": "换一个具体场景练习：预期",
-        "sentence_en": "The first shipment fell short of our expectations for on-time delivery.",
-        "translation_zh": "首票发货的按时交付表现低于我们的预期。"
-      },
-      "context": {
-        "en": "That increase fell short of economists' expectations; they had forecast a rise of 0.7%.",
-        "zh": "这一增幅低于经济学家的预期；他们此前预测增长0.7%。"
-      }
-    },
-    {
-      "id": "2026-12-15-china-grim",
-      "date": "2026-12-15",
-      "type": "word",
-      "expression": "grim",
-      "meaning_zh": "严峻的；不乐观的",
-      "example": "The national statistics office described the global backdrop as grim, highlighting substantial challenges beyond China.",
-      "analysis_zh": "grim 描述前景、形势或消息时，表示令人担忧且难见乐观因素，比 difficult 语气更强。此处由 substantial challenges 提示判断基调，形容的是外部环境而不是某一数据的具体降幅。",
-      "cloze": "The national statistics office described the global backdrop as ______, highlighting substantial challenges beyond China.",
-      "answer": "grim",
-      "accepted": [],
-      "hint_zh": "严峻的；不乐观的",
-      "why_zh": "grim 描述前景、形势或消息时，表示令人担忧且难见乐观因素，比 difficult 语气更强。",
-      "imitation": {
-        "background_zh": "换一个具体场景练习：严峻的；不乐观的",
-        "sentence_en": "The initial stock report painted a grim picture for next month's supply.",
-        "translation_zh": "初步库存报告显示，下月供应形势严峻。"
-      },
-      "context": {
-        "en": "The national statistics office described the global backdrop as grim, highlighting substantial challenges beyond China.",
-        "zh": "国家统计局认为全球环境严峻，强调中国面对的外部挑战。"
-      }
-    },
-    {
-      "id": "2026-12-15-courts-charges",
-      "date": "2026-12-15",
-      "type": "word",
-      "expression": "charges",
-      "meaning_zh": "刑事指控",
-      "example": "A federal judge threw out the criminal charges against former FBI director James Comey.",
-      "analysis_zh": "criminal charges 是正式的刑事指控，常见搭配是 bring charges against someone 和 throw out charges。这里 charge 不是费用或职责；指控被驳回，也不必然等于法庭已逐项判定所指事实。",
-      "cloze": "A federal judge threw out the criminal ______ against former FBI director James Comey.",
-      "answer": "charges",
-      "accepted": [],
-      "hint_zh": "刑事指控",
-      "why_zh": "criminal charges 是正式的刑事指控，常见搭配是 bring charges against someone 和 throw out charges。",
-      "imitation": {
-        "background_zh": "换一个具体场景练习：刑事指控",
-        "sentence_en": "The court dismissed the charges before the case went to trial.",
-        "translation_zh": "案件进入审判前，法院驳回了相关指控。"
-      },
-      "context": {
-        "en": "A federal judge threw out the criminal charges against former FBI director James Comey.",
-        "zh": "一名联邦法官驳回了针对前联邦调查局局长詹姆斯·科米的刑事指控。"
-      }
-    },
-    {
-      "id": "2026-12-15-courts-leaking",
-      "date": "2026-12-15",
-      "type": "word",
-      "expression": "leaking",
-      "meaning_zh": "泄露",
-      "example": "Prosecutors had accused him of leaking classified material to a journalist in 2016.",
-      "analysis_zh": "accuse someone of 后接名词或动名词；leak material to someone 指未经授权透露材料，并指出接收方。把 leaking 放在检方指控的框架里，能保留指控和已证事实之间的区别。",
-      "cloze": "Prosecutors had accused him of ______ classified material to a journalist in 2016.",
-      "answer": "leaking",
-      "accepted": [],
-      "hint_zh": "泄露",
-      "why_zh": "accuse someone of 后接名词或动名词；leak material to someone 指未经授权透露材料，并指出接收方。",
-      "imitation": {
-        "background_zh": "换一个具体场景练习：泄露",
-        "sentence_en": "The firm investigated whether anyone had been leaking tender documents.",
-        "translation_zh": "公司调查是否有人一直在泄露招标文件。"
-      },
-      "context": {
-        "en": "Prosecutors had accused him of leaking classified material to a journalist in 2016.",
-        "zh": "检方曾指控他在2016年向一名记者泄露机密材料。"
-      }
-    },
-    {
-      "id": "2026-12-15-courts-prosecute",
-      "date": "2026-12-15",
-      "type": "word",
-      "expression": "prosecute",
-      "meaning_zh": "起诉；追究刑事责任",
-      "example": "The court ruled that the government had waited too long to prosecute him in this case.",
-      "analysis_zh": "prosecute someone 指由公共检察机关推进刑事追诉，宾语可以是被告人；与起诉索赔的 sue 不同。wait too long to 强调已超过可依法起诉的期限，不意味着法院对实体指控作出认定。",
-      "cloze": "The court ruled that the government had waited too long to ______ him in this case.",
-      "answer": "prosecute",
-      "accepted": [],
-      "hint_zh": "起诉；追究刑事责任",
-      "why_zh": "prosecute someone 指由公共检察机关推进刑事追诉，宾语可以是被告人；与起诉索赔的 sue 不同。",
-      "imitation": {
-        "background_zh": "换一个具体场景练习：起诉；追究刑事责任",
-        "sentence_en": "The authorities decided to prosecute the contractor for fraud.",
-        "translation_zh": "当局决定以欺诈罪起诉该承包商。"
-      },
-      "context": {
-        "en": "The court ruled that the government had waited too long to prosecute him in this case.",
-        "zh": "法院认定，政府在本案中等了太久才对他提起刑事诉讼。"
-      }
-    },
-    {
-      "id": "2026-12-15-colombia-cancelled",
-      "date": "2026-12-15",
-      "type": "word",
-      "expression": "cancelled",
-      "meaning_zh": "取消；撤销",
-      "example": "Colombia's president cancelled 3.2 trillion pesos of planned expenditure, scrapping it altogether rather than deferring payment.",
-      "analysis_zh": "cancel expenditure 指撤回原定支出安排；scrapping it altogether 排除了仅调整付款时间的 put off 或 postpone。cancelled 是英式拼法，canceled 是表达相同意思的美式拼法。",
-      "cloze": "Colombia's president ______ 3.2 trillion pesos of planned expenditure, scrapping it altogether rather than deferring payment.",
-      "answer": "cancelled",
+      "answer": "swapped",
+      "expression": "swapped",
+      "meaning_zh": "交换",
+      "example": "Further prisoners were expected to be swapped, but the final number had not been confirmed.",
+      "analysis_zh": "be swapped 表示被双方互相交换；expected to 表明该部分仍停留在预期状态，不能把计划数量直接写成实际成果。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "Further prisoners were expected to be ______, but the final number had not been confirmed.",
       "accepted": [
-        "canceled"
+        "exchanged"
       ],
-      "hint_zh": "取消；撤销",
-      "why_zh": "cancel expenditure 指撤回原定支出安排；scrapping it altogether 排除了仅调整付款时间的 put off 或 postpone。",
+      "hint_zh": "交换，过去分词",
+      "why_zh": "be swapped 表示被双方互相交换；expected to 表明该部分仍停留在预期状态，不能把计划数量直接写成实际成果。",
       "imitation": {
-        "background_zh": "换一个具体场景练习：取消；撤销",
-        "sentence_en": "We cancelled the order after confirming that no stock was needed.",
-        "translation_zh": "确认不需要库存后，我们取消了订单。"
+        "background_zh": "另一个会用到这个词的场景：交换，过去分词",
+        "sentence_en": "We swapped shifts so I could join the call.",
+        "translation_zh": "我们互换了班次，这样我就能参加通话。"
       },
       "context": {
-        "en": "Colombia's president cancelled 3.2 trillion pesos of planned expenditure, scrapping it altogether rather than deferring payment.",
-        "zh": "哥伦比亚总统取消了3.2万亿比索的计划支出，完全撤销而非延迟付款。"
+        "en": "Further prisoners were expected to be swapped, but the final number had not been confirmed.",
+        "zh": "预计双方将再交换战俘，但最终人数尚未确认。"
       }
     },
     {
-      "id": "2026-12-15-colombia-debt",
-      "date": "2026-12-15",
+      "id": "2026-12-16-oversight-briefing",
+      "date": "2026-12-16",
       "type": "word",
-      "expression": "debt",
-      "meaning_zh": "债务",
-      "example": "The move was meant to curb public debt, which stood at roughly 60% of GDP.",
-      "analysis_zh": "public debt 指公共部门累积的债务余额，常用占 GDP 的比率比较其规模。它不同于 public deficit，后者是某个期间收入与支出的差额；削减计划开支也不代表债务立即下降。",
-      "cloze": "The move was meant to curb public ______, which stood at roughly 60% of GDP.",
-      "answer": "debt",
+      "answer": "briefing",
+      "expression": "briefing",
+      "meaning_zh": "情况通报会",
+      "example": "A closed-door briefing allows a committee to receive information in private rather than in a public hearing.",
+      "analysis_zh": "briefing 可指简报文本，也可指介绍情况的会议。closed-door 和 public hearing 在这里对照，提示这是私下信息沟通。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "A closed-door ______ allows a committee to receive information in private rather than in a public hearing.",
       "accepted": [],
-      "hint_zh": "债务",
-      "why_zh": "public debt 指公共部门累积的债务余额，常用占 GDP 的比率比较其规模。",
+      "hint_zh": "用来通报情况的会议",
+      "why_zh": "briefing 可指简报文本，也可指介绍情况的会议。",
       "imitation": {
-        "background_zh": "换一个具体场景练习：债务",
-        "sentence_en": "Higher interest rates increased the cost of servicing public debt.",
-        "translation_zh": "较高的利率提高了公共债务的偿付成本。"
+        "background_zh": "另一个会用到这个词的场景：用来通报情况的会议",
+        "sentence_en": "The procurement team held a briefing before visiting the supplier.",
+        "translation_zh": "采购团队在拜访供应商前开了简报会。"
       },
       "context": {
-        "en": "The move was meant to curb public debt, which stood at roughly 60% of GDP.",
-        "zh": "此举旨在遏制公共债务，债务规模当时约为国内生产总值的60%。"
+        "en": "A closed-door briefing allows a committee to receive information in private rather than in a public hearing.",
+        "zh": "闭门简报会让委员会私下听取情况，而非通过公开听证。"
       }
     },
     {
-      "id": "2026-12-15-colombia-diplomatic",
-      "date": "2026-12-15",
+      "id": "2026-12-16-oversight-concerns",
+      "date": "2026-12-16",
       "type": "word",
-      "expression": "diplomatic",
-      "meaning_zh": "外交的",
-      "example": "He also said Colombia would sever diplomatic ties with Cuba and Nicaragua, ending formal relations with both governments.",
-      "analysis_zh": "sever diplomatic ties 是断绝外交关系的固定搭配，比单说有分歧具体得多。句末 formal relations 说明这是政府之间正式关系的变化，不能据此推断贸易和私人往来也全部停止。",
-      "cloze": "He also said Colombia would sever ______ ties with Cuba and Nicaragua, ending formal relations with both governments.",
-      "answer": "diplomatic",
+      "answer": "concerns",
+      "expression": "concerns",
+      "meaning_zh": "疑虑",
+      "example": "Questions about whether the rules were followed raised concerns about a possible compliance gap.",
+      "analysis_zh": "raise concerns about 表示引发担忧或值得进一步核查。possible 明确不确定性，不能把有疑虑直接写成已经确认违规。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "Questions about whether the rules were followed raised ______ about a possible compliance gap.",
       "accepted": [],
-      "hint_zh": "外交的",
-      "why_zh": "sever diplomatic ties 是断绝外交关系的固定搭配，比单说有分歧具体得多。",
+      "hint_zh": "需要进一步核查的疑虑，复数",
+      "why_zh": "raise concerns about 表示引发担忧或值得进一步核查。",
       "imitation": {
-        "background_zh": "换一个具体场景练习：外交的",
-        "sentence_en": "The two countries restored diplomatic ties after years of negotiations.",
-        "translation_zh": "两国经过多年谈判后恢复了外交关系。"
+        "background_zh": "另一个会用到这个词的场景：需要进一步核查的疑虑，复数",
+        "sentence_en": "The inventory discrepancy raised concerns about record accuracy.",
+        "translation_zh": "库存差异引发了对记录准确性的担忧。"
       },
       "context": {
-        "en": "He also said Colombia would sever diplomatic ties with Cuba and Nicaragua, ending formal relations with both governments.",
-        "zh": "他还说哥伦比亚将与古巴和尼加拉瓜断交，结束与两国政府的正式关系。"
+        "en": "Questions about whether the rules were followed raised concerns about a possible compliance gap.",
+        "zh": "关于规则有无得到遵守的问题，引发了对潜在合规漏洞的担忧。"
       }
     },
     {
-      "id": "2026-12-15-britain-unemployment",
-      "date": "2026-12-15",
+      "id": "2026-12-16-oversight-scrutiny",
+      "date": "2026-12-16",
       "type": "word",
-      "expression": "unemployment",
-      "meaning_zh": "失业；失业状况",
-      "example": "Britain's unemployment rate reached 4.7% in the three months to October, meaning a larger share of its labour force was out of work and seeking a job.",
-      "analysis_zh": "unemployment rate 衡量劳动力中符合失业统计定义的比例，不是全部人口中没有工作者的比例。句中 seeking a job 帮助区分失业和退休、在校等未参与劳动力市场的情况。",
-      "cloze": "Britain's ______ rate reached 4.7% in the three months to October, meaning a larger share of its labour force was out of work and seeking a job.",
-      "answer": "unemployment",
+      "answer": "scrutiny",
+      "expression": "scrutiny",
+      "meaning_zh": "严格审查",
+      "example": "Lawmakers may subject the claims to further scrutiny by checking records and seeking independent evidence.",
+      "analysis_zh": "subject something to scrutiny 指让某事受到细致查验。核对记录、寻找证据是查验方法，并不意味着被查对象已经有过错。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "Lawmakers may subject the claims to further ______ by checking records and seeking independent evidence.",
       "accepted": [],
-      "hint_zh": "失业；失业状况",
-      "why_zh": "unemployment rate 衡量劳动力中符合失业统计定义的比例，不是全部人口中没有工作者的比例。",
+      "hint_zh": "仔细查验，不可数名词",
+      "why_zh": "subject something to scrutiny 指让某事受到细致查验。",
       "imitation": {
-        "background_zh": "换一个具体场景练习：失业；失业状况",
-        "sentence_en": "A higher unemployment rate can weaken demand for non-essential goods.",
-        "translation_zh": "更高的失业率可能削弱非必需品需求。"
+        "background_zh": "另一个会用到这个词的场景：仔细查验，不可数名词",
+        "sentence_en": "The cost assumptions came under scrutiny during the budget review.",
+        "translation_zh": "这些成本假设在预算评审时受到了仔细检视。"
       },
       "context": {
-        "en": "Britain's unemployment rate reached 4.7% in the three months to October, meaning a larger share of its labour force was out of work and seeking a job.",
-        "zh": "截至10月的三个月里，英国失业率升至4.7%，意味着劳动力中失业且在找工作的人占比提高。"
+        "en": "Lawmakers may subject the claims to further scrutiny by checking records and seeking independent evidence.",
+        "zh": "立法者可以核对记录并找独立证据，进一步审查这些说法。"
       }
     },
     {
-      "id": "2026-12-15-britain-wages",
-      "date": "2026-12-15",
+      "id": "2026-12-16-germany-premier",
+      "date": "2026-12-16",
       "type": "word",
-      "expression": "wages",
-      "meaning_zh": "工资；劳动报酬",
-      "example": "Regular wages, excluding bonuses, were 3.4% higher than a year earlier.",
-      "analysis_zh": "regular wages 指员工经常领取的工资，excluding bonuses 明确排除奖金。结合 were 也能确定此处需要复数；这项数字描述名义工资增长，仍需与物价变化对照才看得出购买力。",
-      "cloze": "Regular ______, excluding bonuses, were 3.4% higher than a year earlier.",
-      "answer": "wages",
+      "answer": "premier",
+      "expression": "premier",
+      "meaning_zh": "州政府首脑",
+      "example": "In his first address as state premier, Ulrich Siegmund presented a proposal on migration.",
+      "analysis_zh": "state premier 指州一级政府首脑，限定词 state 确定了层级，并非德国联邦总理；address 在这里指正式讲话。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "In his first address as state ______, Ulrich Siegmund presented a proposal on migration.",
+      "accepted": [],
+      "hint_zh": "州级政府首脑",
+      "why_zh": "state premier 指州一级政府首脑，限定词 state 确定了层级，并非德国联邦总理；address 在这里指正式讲话。",
+      "imitation": {
+        "background_zh": "另一个会用到这个词的场景：州级政府首脑",
+        "sentence_en": "The state premier addressed the regional assembly.",
+        "translation_zh": "州政府首脑向地方议会发表讲话。"
+      },
+      "context": {
+        "en": "In his first address as state premier, Ulrich Siegmund presented a proposal on migration.",
+        "zh": "乌尔里希·齐格蒙德首次以州政府首脑身份发表讲话，提出一项移民提案。"
+      }
+    },
+    {
+      "id": "2026-12-16-germany-touted",
+      "date": "2026-12-16",
+      "type": "word",
+      "answer": "touted",
+      "expression": "touted",
+      "meaning_zh": "大力推介",
+      "example": "He touted the proposed office as an important initiative, praising it publicly in his speech.",
+      "analysis_zh": "tout something as 带有公开强调亮点、为某事造势的意味。praising it publicly 提示宣传态度，并不代表获得审批。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "He ______ the proposed office as an important initiative, praising it publicly in his speech.",
+      "accepted": [],
+      "hint_zh": "公开宣传，过去式",
+      "why_zh": "tout something as 带有公开强调亮点、为某事造势的意味。",
+      "imitation": {
+        "background_zh": "另一个会用到这个词的场景：公开宣传，过去式",
+        "sentence_en": "The vendor touted the system as an easy way to track stock.",
+        "translation_zh": "供应商宣称，这套系统能轻松跟踪库存。"
+      },
+      "context": {
+        "en": "He touted the proposed office as an important initiative, praising it publicly in his speech.",
+        "zh": "他在演讲中大力推介拟设办公室，称其为重要举措。"
+      }
+    },
+    {
+      "id": "2026-12-16-germany-sweeping",
+      "date": "2026-12-16",
+      "type": "word",
+      "answer": "sweeping",
+      "expression": "sweeping",
+      "meaning_zh": "范围广泛的",
+      "example": "He called for sweeping changes affecting many cases, rather than a narrow adjustment to one rule.",
+      "analysis_zh": "sweeping changes 描述波及面广，与 narrow adjustment 对照。这个词既不说明落实速度，也不是权限已经获批的证据。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "He called for ______ changes affecting many cases, rather than a narrow adjustment to one rule.",
+      "accepted": [],
+      "hint_zh": "强调覆盖面广",
+      "why_zh": "sweeping changes 描述波及面广，与 narrow adjustment 对照。",
+      "imitation": {
+        "background_zh": "另一个会用到这个词的场景：强调覆盖面广",
+        "sentence_en": "The reform brought sweeping changes to how orders were handled.",
+        "translation_zh": "改革大幅改变了订单处理方式。"
+      },
+      "context": {
+        "en": "He called for sweeping changes affecting many cases, rather than a narrow adjustment to one rule.",
+        "zh": "他呼吁进行涉及许多案件的大范围调整，而不只是改动一条规则。"
+      }
+    },
+    {
+      "id": "2026-12-16-bbc-levy",
+      "date": "2026-12-16",
+      "type": "word",
+      "answer": "levy",
+      "expression": "levy",
+      "meaning_zh": "征费",
+      "example": "The proposal would introduce a household levy to fund the national broadcaster.",
+      "analysis_zh": "a household levy 指面向住户征收的费用。它常有明确筹资用途，区别于自愿捐款，也不能轻易当成一般所得税理解。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "The proposal would introduce a household ______ to fund the national broadcaster.",
+      "accepted": [],
+      "hint_zh": "按规定征收的费用",
+      "why_zh": "a household levy 指面向住户征收的费用。",
+      "imitation": {
+        "background_zh": "另一个会用到这个词的场景：按规定征收的费用",
+        "sentence_en": "The city introduced a levy to pay for waste collection.",
+        "translation_zh": "该市为垃圾清运开征一笔费用。"
+      },
+      "context": {
+        "en": "The proposal would introduce a household levy to fund the national broadcaster.",
+        "zh": "这项提案将向住户征费，为全国性广播机构筹资。"
+      }
+    },
+    {
+      "id": "2026-12-16-bbc-regardless",
+      "date": "2026-12-16",
+      "type": "word",
+      "answer": "regardless",
+      "expression": "regardless",
+      "meaning_zh": "不论",
+      "example": "The charge would apply regardless of whether a household watched BBC programmes.",
+      "analysis_zh": "regardless of whether 是固定搭配，表示从句条件不影响主句结果。此处收看与否都不改变收费适用性。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "The charge would apply ______ of whether a household watched BBC programmes.",
+      "accepted": [],
+      "hint_zh": "后面必须接 of",
+      "why_zh": "regardless of whether 是固定搭配，表示从句条件不影响主句结果。",
+      "imitation": {
+        "background_zh": "另一个会用到这个词的场景：后面必须接 of",
+        "sentence_en": "The batch must be checked regardless of whether the shipment is urgent.",
+        "translation_zh": "无论发运是否紧急，这批货都需要检查。"
+      },
+      "context": {
+        "en": "The charge would apply regardless of whether a household watched BBC programmes.",
+        "zh": "不论住户是否观看BBC节目，这笔费用都将适用。"
+      }
+    },
+    {
+      "id": "2026-12-16-bbc-critics",
+      "date": "2026-12-16",
+      "type": "word",
+      "answer": "critics",
+      "expression": "critics",
+      "meaning_zh": "反对者",
+      "example": "critics of the plan argued it would create a new bill for households that currently pay nothing.",
+      "analysis_zh": "critics of the plan 指反对或质疑方案的人，并不限于文艺评论家。argued 介绍其说法，不能把观点写成普遍评价。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "______ of the plan argued it would create a new bill for households that currently pay nothing.",
+      "accepted": [],
+      "hint_zh": "不赞成该计划的人，复数",
+      "why_zh": "critics of the plan 指反对或质疑方案的人，并不限于文艺评论家。",
+      "imitation": {
+        "background_zh": "另一个会用到这个词的场景：不赞成该计划的人，复数",
+        "sentence_en": "Critics said the proposal would add paperwork without improving accuracy.",
+        "translation_zh": "反对者说，这项提案只会增加文书工作，无法提高准确性。"
+      },
+      "context": {
+        "en": "critics of the plan argued it would create a new bill for households that currently pay nothing.",
+        "zh": "反对者认为，这会给目前不缴费的住户增加一项支出。"
+      }
+    },
+    {
+      "id": "2026-12-16-pfizer-projected",
+      "date": "2026-12-16",
+      "type": "word",
+      "answer": "projected",
+      "expression": "projected",
+      "meaning_zh": "预测",
+      "example": "Pfizer projected lower earnings for 2027, providing an estimate before the year had begun.",
+      "analysis_zh": "project earnings 是基于假设预计未来盈利，与 report earnings 公布已实现盈利不同。时间线索说明数字是公司指引。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "Pfizer ______ lower earnings for 2027, providing an estimate before the year had begun.",
+      "accepted": [],
+      "hint_zh": "作出前瞻估计，过去式",
+      "why_zh": "project earnings 是基于假设预计未来盈利，与 report earnings 公布已实现盈利不同。",
+      "imitation": {
+        "background_zh": "另一个会用到这个词的场景：作出前瞻估计，过去式",
+        "sentence_en": "We projected higher demand before setting the schedule.",
+        "translation_zh": "我们在确定排程前预测需求会走高。"
+      },
+      "context": {
+        "en": "Pfizer projected lower earnings for 2027, providing an estimate before the year had begun.",
+        "zh": "辉瑞在财年开始前预计2027年的盈利将下降。"
+      }
+    },
+    {
+      "id": "2026-12-16-pfizer-expire",
+      "date": "2026-12-16",
+      "type": "word",
+      "answer": "expire",
+      "expression": "expire",
+      "meaning_zh": "到期",
+      "example": "Some patents are due to expire, ending their legal protection and opening the way for competition.",
+      "analysis_zh": "patents expire 表示保护期限届满，专利是主语，不必出现主动取消者。后半句说明到期对竞争可能造成的影响。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "Some patents are due to ______, ending their legal protection and opening the way for competition.",
+      "accepted": [],
+      "hint_zh": "有效期走到尽头",
+      "why_zh": "patents expire 表示保护期限届满，专利是主语，不必出现主动取消者。",
+      "imitation": {
+        "background_zh": "另一个会用到这个词的场景：有效期走到尽头",
+        "sentence_en": "Our supply agreement will expire at the end of June.",
+        "translation_zh": "我们的供货协议将于六月底到期。"
+      },
+      "context": {
+        "en": "Some patents are due to expire, ending their legal protection and opening the way for competition.",
+        "zh": "部分专利即将到期，法律保护随之结束，为竞争者进入市场创造条件。"
+      }
+    },
+    {
+      "id": "2026-12-16-pfizer-declining",
+      "date": "2026-12-16",
+      "type": "word",
+      "answer": "declining",
+      "expression": "declining",
+      "meaning_zh": "正在下降",
+      "example": "Demand for its COVID products is also declining, putting more pressure on future sales.",
+      "analysis_zh": "demand is declining 描述仍在发生的下行趋势，pressure 提示方向。decline 在此处是不及物动词，与拒绝某项请求的用法不同。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "Demand for its COVID products is also ______, putting more pressure on future sales.",
       "accepted": [
-        "earnings"
+        "falling"
       ],
-      "hint_zh": "工资；劳动报酬",
-      "why_zh": "regular wages 指员工经常领取的工资，excluding bonuses 明确排除奖金。",
+      "hint_zh": "需求在走低，进行时",
+      "why_zh": "demand is declining 描述仍在发生的下行趋势，pressure 提示方向。",
       "imitation": {
-        "background_zh": "换一个具体场景练习：工资；劳动报酬",
-        "sentence_en": "Overtime can lift monthly wages without changing the basic hourly rate.",
-        "translation_zh": "加班可增加月工资，却不改变基本时薪。"
+        "background_zh": "另一个会用到这个词的场景：需求在走低，进行时",
+        "sentence_en": "Demand is declining as customers move to a new format.",
+        "translation_zh": "随着客户改用新规格，需求正在下降。"
       },
       "context": {
-        "en": "Regular wages, excluding bonuses, were 3.4% higher than a year earlier.",
-        "zh": "不含奖金的常规工资同比增长3.4%。"
+        "en": "Demand for its COVID products is also declining, putting more pressure on future sales.",
+        "zh": "其新冠相关产品的需求也在下降，进一步压低未来销售预期。"
       }
     },
     {
-      "id": "2026-12-15-britain-outpace",
-      "date": "2026-12-15",
+      "id": "2026-12-16-oscars-adaptation",
+      "date": "2026-12-16",
       "type": "word",
-      "expression": "outpace",
-      "meaning_zh": "超过……的速度",
-      "example": "Pay growth failed to outpace inflation, so the increase did not protect workers' purchasing power.",
-      "analysis_zh": "outpace 在这里是增长速度超过另一增长速度，不能只看工资金额变大。fail to 后用动词原形；购买力这一后果提示要比较工资涨幅与物价涨幅。用在供应链也可比较需求和产能的增速。",
-      "cloze": "Pay growth failed to ______ inflation, so the increase did not protect workers' purchasing power.",
-      "answer": "outpace",
+      "answer": "adaptation",
+      "expression": "adaptation",
+      "meaning_zh": "改编作品",
+      "example": "Nolan's film is an adaptation of Homer's epic, retelling the older story on screen.",
+      "analysis_zh": "an adaptation of 后面接被改编的原作，retelling on screen 是语境提示。这里说明作品来源，不是指把作品翻译为另一种语言。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "Nolan's film is an ______ of Homer's epic, retelling the older story on screen.",
       "accepted": [],
-      "hint_zh": "超过……的速度",
-      "why_zh": "outpace 在这里是增长速度超过另一增长速度，不能只看工资金额变大。",
+      "hint_zh": "根据旧作品改写的新作品",
+      "why_zh": "an adaptation of 后面接被改编的原作，retelling on screen 是语境提示。",
       "imitation": {
-        "background_zh": "换一个具体场景练习：超过……的速度",
-        "sentence_en": "Demand could outpace capacity during the holiday season.",
-        "translation_zh": "假期期间，需求增长可能超过产能增长。"
+        "background_zh": "另一个会用到这个词的场景：根据旧作品改写的新作品",
+        "sentence_en": "The school staged an adaptation of a local short story.",
+        "translation_zh": "学校演出了一部由本地短篇小说改编的作品。"
       },
       "context": {
-        "en": "Pay growth failed to outpace inflation, so the increase did not protect workers' purchasing power.",
-        "zh": "工资增长未能跑赢通胀，因而没能保住员工的购买力。"
+        "en": "Nolan's film is an adaptation of Homer's epic, retelling the older story on screen.",
+        "zh": "诺兰的电影是荷马史诗的改编作品，把古老故事重新搬上银幕。"
       }
     },
     {
-      "id": "2026-12-15-buffett-longtime",
-      "date": "2026-12-15",
+      "id": "2026-12-16-oscars-shortlisted",
+      "date": "2026-12-16",
       "type": "word",
-      "expression": "longtime",
-      "meaning_zh": "长期的；多年的",
-      "example": "Warren Buffett's longtime assistant, who had worked with him for years, was left $3 million in his will.",
-      "analysis_zh": "longtime 常置于名词前，描述一段关系或工作已持续多年，不用于表示某人年纪大。who had worked with him for years 给出了持续时间线索，也使这种用法区别于 recently hired。",
-      "cloze": "Warren Buffett's ______ assistant, who had worked with him for years, was left $3 million in his will.",
-      "answer": "longtime",
+      "answer": "shortlisted",
+      "expression": "shortlisted",
+      "meaning_zh": "入围初选",
+      "example": "The film was shortlisted in seven categories, advancing without yet becoming an official nominee.",
+      "analysis_zh": "be shortlisted 指进入缩短后的候选名单。without yet becoming an official nominee 明确区分初选和正式提名，更不能理解为获奖。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "The film was ______ in seven categories, advancing without yet becoming an official nominee.",
       "accepted": [],
-      "hint_zh": "长期的；多年的",
-      "why_zh": "longtime 常置于名词前，描述一段关系或工作已持续多年，不用于表示某人年纪大。",
+      "hint_zh": "入围候选名单，过去分词",
+      "why_zh": "be shortlisted 指进入缩短后的候选名单。",
       "imitation": {
-        "background_zh": "换一个具体场景练习：长期的；多年的",
-        "sentence_en": "I bumped into a longtime friend on my way home.",
-        "translation_zh": "我在回家路上偶遇了一位相识多年的朋友。"
+        "background_zh": "另一个会用到这个词的场景：入围候选名单，过去分词",
+        "sentence_en": "We were shortlisted for the award but did not make the final three.",
+        "translation_zh": "我们进入了奖项初选名单，但未进最终三强。"
       },
       "context": {
-        "en": "Warren Buffett's longtime assistant, who had worked with him for years, was left $3 million in his will.",
-        "zh": "沃伦·巴菲特在遗嘱中留给陪伴他多年的助理300万美元。"
+        "en": "The film was shortlisted in seven categories, advancing without yet becoming an official nominee.",
+        "zh": "影片在七个类别入围初选，进入下一轮，但尚未获得正式提名。"
       }
     },
     {
-      "id": "2026-12-15-buffett-employees",
-      "date": "2026-12-15",
+      "id": "2026-12-16-oscars-snubbed",
+      "date": "2026-12-16",
       "type": "word",
-      "expression": "employees",
-      "meaning_zh": "雇员；员工",
-      "example": "Dozens of Berkshire employees, people who worked for the company, were left at least $100,000 each.",
-      "analysis_zh": "employees 是被公司雇用的人员，dozens of 后用复数。people who worked for the company 表明身份是雇员，而股东可能从未在公司任职；each 表示金额按个人计算。",
-      "cloze": "Dozens of Berkshire ______, people who worked for the company, were left at least $100,000 each.",
-      "answer": "employees",
+      "answer": "snubbed",
+      "expression": "snubbed",
+      "meaning_zh": "遭冷落",
+      "example": "Another blockbuster was described as being snubbed after it missed out on the recognition some fans expected.",
+      "analysis_zh": "snubbed 带有没获得预期认可的评价，missed out 和 expected 提供线索。它不能证明评委是故意忽视该片。做题时先根据语境判断意思，再用前后词确认所需词形。",
+      "cloze": "Another blockbuster was described as being ______ after it missed out on the recognition some fans expected.",
       "accepted": [],
-      "hint_zh": "雇员；员工",
-      "why_zh": "employees 是被公司雇用的人员，dozens of 后用复数。",
+      "hint_zh": "没获得原本期待的认可",
+      "why_zh": "snubbed 带有没获得预期认可的评价，missed out 和 expected 提供线索。",
       "imitation": {
-        "background_zh": "换一个具体场景练习：雇员；员工",
-        "sentence_en": "New employees attended a short session on the inventory system.",
-        "translation_zh": "新员工参加了一场库存系统简短培训。"
+        "background_zh": "另一个会用到这个词的场景：没获得原本期待的认可",
+        "sentence_en": "Fans felt the player had been snubbed when he missed the shortlist.",
+        "translation_zh": "这名球员没进初选名单，球迷觉得他被冷落了。"
       },
       "context": {
-        "en": "Dozens of Berkshire employees, people who worked for the company, were left at least $100,000 each.",
-        "zh": "数十名伯克希尔员工每人获得至少10万美元。"
-      }
-    },
-    {
-      "id": "2026-12-15-buffett-charitable",
-      "date": "2026-12-15",
-      "type": "word",
-      "expression": "charitable",
-      "meaning_zh": "慈善的；公益的",
-      "example": "A large share of his wealth is set to go to his charitable foundation, which funds public-benefit work.",
-      "analysis_zh": "charitable foundation 是以慈善或公益为宗旨的基金会，public-benefit work 解释了用途。这里不使用 financial foundation，因为叙述焦点是帮助公众的宗旨，不是基金如何投资或管理。",
-      "cloze": "A large share of his wealth is set to go to his ______ foundation, which funds public-benefit work.",
-      "answer": "charitable",
-      "accepted": [],
-      "hint_zh": "慈善的；公益的",
-      "why_zh": "charitable foundation 是以慈善或公益为宗旨的基金会，public-benefit work 解释了用途。",
-      "imitation": {
-        "background_zh": "换一个具体场景练习：慈善的；公益的",
-        "sentence_en": "The event raised money for a charitable foundation that funds youth sports.",
-        "translation_zh": "这场活动为一家资助青少年体育的慈善基金会筹款。"
-      },
-      "context": {
-        "en": "A large share of his wealth is set to go to his charitable foundation, which funds public-benefit work.",
-        "zh": "他的大部分财富将捐给资助公益活动的慈善基金会。"
+        "en": "Another blockbuster was described as being snubbed after it missed out on the recognition some fans expected.",
+        "zh": "另一部大片没获得部分影迷预期的认可，因此被形容为遭到冷落。"
       }
     }
   ],
   "passages": [
     {
-      "id": "2026-12-15-summit",
-      "date": "2026-12-15",
-      "title": "A Dispute at the Florida Summit",
-      "body": "Putin told the summit that Ukraine should hold {{2026-12-15-summit-elections}} before any peace deal was agreed. He questioned the {{2026-12-15-summit-legitimacy}} of the current authorities, arguing that they needed a renewed mandate from voters. The German chancellor challenged the Russian leadership over how many more soldiers it was willing to {{2026-12-15-summit-sacrifice}} in the war."
+      "id": "2026-12-16-summit",
+      "date": "2026-12-16",
+      "title": "Debate Over the Presidency",
+      "body": "Trump said Ukraine's president should {{2026-12-16-summit-step}} down if leaving office could help end the war. Zelensky had offered to fall on his {{2026-12-16-summit-sword}} if giving up the presidency could stop the fighting. The closing speech was {{2026-12-16-summit-rambling}}, wandering from topic to topic without a clear thread."
     },
     {
-      "id": "2026-12-15-oracle",
-      "date": "2026-12-15",
-      "title": "Revenue Rises but Investors Stay Cautious",
-      "body": "Oracle reported a 38% year-on-year rise in quarterly revenue, {{2026-12-15-oracle-beating}} analysts' forecasts. It completed a data-centre project for OpenAI {{2026-12-15-oracle-ahead}} of schedule, finishing before the target date. Net income fell by 19%, and the shares rose only {{2026-12-15-oracle-modestly}} despite the strong sales figure."
+      "id": "2026-12-16-exchange",
+      "date": "2026-12-16",
+      "title": "Progress on a Humanitarian Agreement",
+      "body": "The deal was {{2026-12-16-exchange-brokered}} by the United States, which served as an intermediary between the two parties. The release of prisoners was a {{2026-12-16-exchange-tangible}} result of the talks, with people already returning home. Further prisoners were expected to be {{2026-12-16-exchange-swapped}}, but the final number had not been confirmed."
     },
     {
-      "id": "2026-12-15-china",
-      "date": "2026-12-15",
-      "title": "November Data Point to Uneven Growth",
-      "body": "November retail sales rose just 0.5% year on year, a sign of {{2026-12-15-china-sluggish}} consumer spending. That increase fell short of economists' {{2026-12-15-china-expectations}}; they had forecast a rise of 0.7%. The national statistics office described the global backdrop as {{2026-12-15-china-grim}}, highlighting substantial challenges beyond China."
+      "id": "2026-12-16-oversight",
+      "date": "2026-12-16",
+      "title": "How a Committee Checks a Claim",
+      "body": "A closed-door {{2026-12-16-oversight-briefing}} allows a committee to receive information in private rather than in a public hearing. Questions about whether the rules were followed raised {{2026-12-16-oversight-concerns}} about a possible compliance gap. Lawmakers may subject the claims to further {{2026-12-16-oversight-scrutiny}} by checking records and seeking independent evidence."
     },
     {
-      "id": "2026-12-15-courts",
-      "date": "2026-12-15",
-      "title": "A Federal Case Fails on Timing",
-      "body": "A federal judge threw out the criminal {{2026-12-15-courts-charges}} against former FBI director James Comey. Prosecutors had accused him of {{2026-12-15-courts-leaking}} classified material to a journalist in 2016. The court ruled that the government had waited too long to {{2026-12-15-courts-prosecute}} him in this case."
+      "id": "2026-12-16-germany",
+      "date": "2026-12-16",
+      "title": "A New Leader in Saxony-Anhalt",
+      "body": "In his first address as state {{2026-12-16-germany-premier}}, Ulrich Siegmund presented a proposal on migration. He {{2026-12-16-germany-touted}} the proposed office as an important initiative, praising it publicly in his speech. He called for {{2026-12-16-germany-sweeping}} changes affecting many cases, rather than a narrow adjustment to one rule."
     },
     {
-      "id": "2026-12-15-colombia",
-      "date": "2026-12-15",
-      "title": "Bogotá Changes Course on Spending and Foreign Affairs",
-      "body": "Colombia's president {{2026-12-15-colombia-cancelled}} 3.2 trillion pesos of planned expenditure, scrapping it altogether rather than deferring payment. The move was meant to curb public {{2026-12-15-colombia-debt}}, which stood at roughly 60% of GDP. He also said Colombia would sever {{2026-12-15-colombia-diplomatic}} ties with Cuba and Nicaragua, ending formal relations with both governments."
+      "id": "2026-12-16-bbc",
+      "date": "2026-12-16",
+      "title": "A Different Way to Fund Broadcasting",
+      "body": "The proposal would introduce a household {{2026-12-16-bbc-levy}} to fund the national broadcaster. The charge would apply {{2026-12-16-bbc-regardless}} of whether a household watched BBC programmes. {{2026-12-16-bbc-critics}} of the plan argued it would create a new bill for households that currently pay nothing."
     },
     {
-      "id": "2026-12-15-britain",
-      "date": "2026-12-15",
-      "title": "New Figures Before a Bank of England Decision",
-      "body": "Britain's {{2026-12-15-britain-unemployment}} rate reached 4.7% in the three months to October, meaning a larger share of its labour force was out of work and seeking a job. Regular {{2026-12-15-britain-wages}}, excluding bonuses, were 3.4% higher than a year earlier. Pay growth failed to {{2026-12-15-britain-outpace}} inflation, so the increase did not protect workers' purchasing power."
+      "id": "2026-12-16-pfizer",
+      "date": "2026-12-16",
+      "title": "A Drugmaker Looks to 2027",
+      "body": "Pfizer {{2026-12-16-pfizer-projected}} lower earnings for 2027, providing an estimate before the year had begun. Some patents are due to {{2026-12-16-pfizer-expire}}, ending their legal protection and opening the way for competition. Demand for its COVID products is also {{2026-12-16-pfizer-declining}}, putting more pressure on future sales."
     },
     {
-      "id": "2026-12-15-buffett",
-      "date": "2026-12-15",
-      "title": "The Bequests in an Investor's Will",
-      "body": "Warren Buffett's {{2026-12-15-buffett-longtime}} assistant, who had worked with him for years, was left $3 million in his will. Dozens of Berkshire {{2026-12-15-buffett-employees}}, people who worked for the company, were left at least $100,000 each. A large share of his wealth is set to go to his {{2026-12-15-buffett-charitable}} foundation, which funds public-benefit work."
+      "id": "2026-12-16-oscars",
+      "date": "2026-12-16",
+      "title": "The Awards Race Before Formal Nominations",
+      "body": "Nolan's film is an {{2026-12-16-oscars-adaptation}} of Homer's epic, retelling the older story on screen. The film was {{2026-12-16-oscars-shortlisted}} in seven categories, advancing without yet becoming an official nominee. Another blockbuster was described as being {{2026-12-16-oscars-snubbed}} after it missed out on the recognition some fans expected."
     }
   ]
 }
