@@ -2,6 +2,489 @@
   "schema_version": 3,
   "items": [
     {
+      "id": "2026-12-17-01-patently",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "patently",
+      "meaning_zh": "明显地；显然",
+      "example": "The White House argued that the bill was patently unconstitutional, portraying the legal problem as obvious rather than debatable.",
+      "analysis_zh": "这里的副词不是说法院已经作出裁决，而是说明白宫用很强的语气表达自己的法律判断。它修饰形容词 unconstitutional；与 possibly 相比，它排除了表面上的犹豫，常用于指出某个说法显然站不住脚。",
+      "cloze": "The White House argued that the bill was ______ unconstitutional, portraying the legal problem as obvious rather than debatable.",
+      "answer": "patently",
+      "accepted": [],
+      "hint_zh": "说某事很明显，常带强调或批评",
+      "why_zh": "线索：说某事很明显，常带强调或批评。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "审核生产报表时，两处数字无法同时成立。",
+        "sentence_en": "The two figures are patently inconsistent.",
+        "translation_zh": "这两个数字明显不一致。"
+      },
+      "context": {
+        "en": "The White House argued that the bill was patently unconstitutional, portraying the legal problem as obvious rather than debatable.",
+        "zh": "白宫主张这项法案显然违宪，把法律问题描述成一目了然，而非仍有争议。"
+      }
+    },
+    {
+      "id": "2026-12-17-02-endanger",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "endanger",
+      "meaning_zh": "危及；使面临危险",
+      "example": "The president claimed that disclosing more case records could endanger witnesses who had done nothing wrong.",
+      "analysis_zh": "could 后需要动词原形，宾语 witnesses 是可能受到危害的人。这个词表示让人暴露于风险，并不意味着伤害已经发生；句中的 claimed 还提示这是总统给出的理由，不是对后果的独立认定。",
+      "cloze": "The president claimed that disclosing more case records could ______ witnesses who had done nothing wrong.",
+      "answer": "endanger",
+      "accepted": [],
+      "hint_zh": "使某人可能受到伤害",
+      "why_zh": "线索：使某人可能受到伤害。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "爬山时同伴想离开标记路线抄近道。",
+        "sentence_en": "Leaving the marked trail could endanger the whole group.",
+        "translation_zh": "偏离标记路线可能危及整个队伍。"
+      },
+      "context": {
+        "en": "The president claimed that disclosing more case records could endanger witnesses who had done nothing wrong.",
+        "zh": "总统声称，披露更多案件记录可能危及没有过错的证人。"
+      }
+    },
+    {
+      "id": "2026-12-17-03-override",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "override",
+      "meaning_zh": "推翻；凌驾于",
+      "example": "A two-thirds majority in each chamber would be necessary for Congress to override the president's veto.",
+      "analysis_zh": "to 后用动词原形，veto 是要通过法定程序推翻的正式决定。在这个语境里，普通的 disagree 只能表达反对，不能改变否决产生的效果；两院分别需要达到的票数正是判断词义的关键。",
+      "cloze": "A two-thirds majority in each chamber would be necessary for Congress to ______ the president's veto.",
+      "answer": "override",
+      "accepted": [],
+      "hint_zh": "使另一项正式决定失效",
+      "why_zh": "线索：使另一项正式决定失效。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "主管按授权批准了一项例外。",
+        "sentence_en": "A supervisor can override the default limit with written approval.",
+        "translation_zh": "主管可以凭书面批准覆盖默认限额。"
+      },
+      "context": {
+        "en": "A two-thirds majority in each chamber would be necessary for Congress to override the president's veto.",
+        "zh": "国会要推翻总统的否决，两院各自都必须达到三分之二多数。"
+      }
+    },
+    {
+      "id": "2026-12-17-04-inadvertently",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "inadvertently",
+      "meaning_zh": "无意中；并非故意地",
+      "example": "Israel's military said it had inadvertently struck a UN site, describing the incident as unintended.",
+      "analysis_zh": "空格在助动词 had 和过去分词之间，需要副词说明事情是如何发生的。后文 unintended 是决定性线索；这个词只表达说话方声称没有故意，并不凭一个副词判定责任或排除操作失误。",
+      "cloze": "Israel's military said it had ______ struck a UN site, describing the incident as unintended.",
+      "answer": "inadvertently",
+      "accepted": [],
+      "hint_zh": "不是有意做的",
+      "why_zh": "线索：不是有意做的。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "给同事发文件时选错了附件。",
+        "sentence_en": "I inadvertently attached the old version.",
+        "translation_zh": "我不小心附上了旧版。"
+      },
+      "context": {
+        "en": "Israel's military said it had inadvertently struck a UN site, describing the incident as unintended.",
+        "zh": "以色列军方称其误袭联合国一处设施，并称事件并非蓄意。"
+      }
+    },
+    {
+      "id": "2026-12-17-05-regret",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "regret",
+      "meaning_zh": "遗憾；懊悔",
+      "example": "Israel expressed deep regret over the incident.",
+      "analysis_zh": "express deep 后接表示态度的名词；该词适合用在正式声明中，对已经发生的不幸表示遗憾。它和 anger 所表达的情绪方向不同，也不必然等于道歉或承认法律责任，不能从中读出更多结论。",
+      "cloze": "Israel expressed deep ______ over the incident.",
+      "answer": "regret",
+      "accepted": [],
+      "hint_zh": "正式表示对不幸结果的遗憾",
+      "why_zh": "线索：正式表示对不幸结果的遗憾。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "活动主办方临时取消了讲座。",
+        "sentence_en": "The organisers expressed regret over the cancellation.",
+        "translation_zh": "主办方对取消讲座表示遗憾。"
+      },
+      "context": {
+        "en": "Israel expressed deep regret over the incident.",
+        "zh": "以色列对这起事件表示深切遗憾。"
+      }
+    },
+    {
+      "id": "2026-12-17-06-investigate",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "investigate",
+      "meaning_zh": "调查；查明",
+      "example": "The military said it would investigate the incident to establish what had happened.",
+      "analysis_zh": "would 后接动词原形，直接带 incident 作宾语。后半句明确要查明事实，说明不是单纯讨论或回顾公开报道，而是有目的地核查事件；不要仿照 look into 在该词后另加介词 into。",
+      "cloze": "The military said it would ______ the incident to establish what had happened.",
+      "answer": "investigate",
+      "accepted": [],
+      "hint_zh": "核查事实以弄清发生了什么",
+      "why_zh": "线索：核查事实以弄清发生了什么。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "盘点出现了两箱差异。",
+        "sentence_en": "We need to investigate the discrepancy before closing the inventory count.",
+        "translation_zh": "结束盘点前，我们需要查清这笔差异。"
+      },
+      "context": {
+        "en": "The military said it would investigate the incident to establish what had happened.",
+        "zh": "军方表示将调查此事，以查明经过。"
+      }
+    },
+    {
+      "id": "2026-12-17-07-embedding",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "embedding",
+      "meaning_zh": "嵌入；集成",
+      "example": "The US regulator accused Google of embedding Gemini directly in search rather than offering it only as a separate service.",
+      "analysis_zh": "accuse someone of 后用动名词；directly in search 与 separate service 形成对照。此处强调功能成为原系统的一部分，而不是网页放了一个通往别处的链接；这种用法也适合描述系统内置工具。",
+      "cloze": "The US regulator accused Google of ______ Gemini directly in search rather than offering it only as a separate service.",
+      "answer": "embedding",
+      "accepted": [],
+      "hint_zh": "把功能放进原有系统里",
+      "why_zh": "线索：把功能放进原有系统里。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "计划员想在主表直接查看预测图。",
+        "sentence_en": "We are considering embedding the chart in the planning dashboard.",
+        "translation_zh": "我们在考虑把图表嵌入计划看板。"
+      },
+      "context": {
+        "en": "The US regulator accused Google of embedding Gemini directly in search rather than offering it only as a separate service.",
+        "zh": "美国监管机构指责谷歌把 Gemini 直接嵌入搜索，而不是仅作为独立服务提供。"
+      }
+    },
+    {
+      "id": "2026-12-17-08-minors",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "minors",
+      "meaning_zh": "未成年人（复数）",
+      "example": "The privacy case focused on data collected from minors, not on the treatment of adult users.",
+      "analysis_zh": "from 后面是数据涉及的人群；adult users 给出了明确对照，因此要用表示未成年人的可数名词复数。相同拼写还可表示次要的，但此处前无中心名词，不能把空格按形容词理解。",
+      "cloze": "The privacy case focused on data collected from ______, not on the treatment of adult users.",
+      "answer": "minors",
+      "accepted": [],
+      "hint_zh": "尚未达到法定成年年龄的人",
+      "why_zh": "线索：尚未达到法定成年年龄的人。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "游泳馆要求未成年人提供家长同意。",
+        "sentence_en": "The club requires parental consent for minors.",
+        "translation_zh": "俱乐部要求未成年人取得家长同意。"
+      },
+      "context": {
+        "en": "The privacy case focused on data collected from minors, not on the treatment of adult users.",
+        "zh": "这起隐私案件关注的是从未成年人那里收集的数据，而非成年用户受到的对待。"
+      }
+    },
+    {
+      "id": "2026-12-17-09-settlement",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "settlement",
+      "meaning_zh": "和解协议",
+      "example": "Under the billion-dollar settlement with the regulator, Google agreed to provide a search option without AI for children.",
+      "analysis_zh": "under 后面是约束双方行动的正式安排，with the regulator 点明协议另一方。该词可同时涵盖金额和整改承诺，不等同于金额本身；fine 指罚款，单用它无法准确表达这里据以推出新选项的整套约定。",
+      "cloze": "Under the billion-dollar ______ with the regulator, Google agreed to provide a search option without AI for children.",
+      "answer": "settlement",
+      "accepted": [],
+      "hint_zh": "通过协议结束争议",
+      "why_zh": "线索：通过协议结束争议。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "供应商同意分期付清争议款项。",
+        "sentence_en": "The settlement set out when each instalment was due.",
+        "translation_zh": "和解协议列明了每笔分期款的到期日。"
+      },
+      "context": {
+        "en": "Under the billion-dollar settlement with the regulator, Google agreed to provide a search option without AI for children.",
+        "zh": "根据与监管机构达成的十亿美元和解协议，谷歌同意为儿童提供不含人工智能的搜索选项。"
+      }
+    },
+    {
+      "id": "2026-12-17-10-importation",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "importation",
+      "meaning_zh": "进口；输入行为",
+      "example": "The Senate bill would block the importation of covered vehicles, preventing them from being brought into the United States.",
+      "analysis_zh": "the 后要填名词，of covered vehicles说明进口对象。后半句的 brought into 给出跨境进入的方向，和国内生产或销售不同；这里强调进口这一行为，而非用复数 imports 指代被进口的商品。",
+      "cloze": "The Senate bill would block the ______ of covered vehicles, preventing them from being brought into the United States.",
+      "answer": "importation",
+      "accepted": [],
+      "hint_zh": "把商品从国外运进本国",
+      "why_zh": "线索：把商品从国外运进本国。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "报关前要核对产品需要的文件。",
+        "sentence_en": "The rules govern the importation of diagnostic equipment.",
+        "translation_zh": "这些规则规范诊断设备的进口。"
+      },
+      "context": {
+        "en": "The Senate bill would block the importation of covered vehicles, preventing them from being brought into the United States.",
+        "zh": "参议院法案将禁止相关车辆进口，阻止它们被运入美国。"
+      }
+    },
+    {
+      "id": "2026-12-17-11-manufacturing",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "manufacturing",
+      "meaning_zh": "制造；生产",
+      "example": "The proposed restrictions would also cover domestic manufacturing, so assembling the vehicles inside the country would not avoid the ban.",
+      "analysis_zh": "domestic 后需要表示经济活动的名词。后半句用 assembling 举例，线索是车辆在本地被造出来，而不是销售地点在本国；这个词在此作不可数名词，不用加复数，也不同于跨境进口。",
+      "cloze": "The proposed restrictions would also cover domestic ______, so assembling the vehicles inside the country would not avoid the ban.",
+      "answer": "manufacturing",
+      "accepted": [],
+      "hint_zh": "在当地生产或组装",
+      "why_zh": "线索：在当地生产或组装。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "团队正在评估第二个试剂基地。",
+        "sentence_en": "The team is assessing local manufacturing as an alternative to imports.",
+        "translation_zh": "团队正在评估以本地制造替代进口。"
+      },
+      "context": {
+        "en": "The proposed restrictions would also cover domestic manufacturing, so assembling the vehicles inside the country would not avoid the ban.",
+        "zh": "拟议限制也包括国内制造，因此即使在该国境内组装这些车辆也不能规避禁令。"
+      }
+    },
+    {
+      "id": "2026-12-17-12-stakes",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "stakes",
+      "meaning_zh": "股份；股权份额",
+      "example": "An exception would protect some non-Chinese carmakers in which Chinese investors hold only small stakes.",
+      "analysis_zh": "hold a stake in 是持有某家公司股份的常见搭配；多家企业或多个持股用复数。这里的 in which 把投资权益指向车企，排除 at stake 中风险或利害关系的意思，重点是所有权而非供应关系。",
+      "cloze": "An exception would protect some non-Chinese carmakers in which Chinese investors hold only small ______.",
+      "answer": "stakes",
+      "accepted": [],
+      "hint_zh": "投资者持有的股权",
+      "why_zh": "线索：投资者持有的股权。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "两家机构向初创企业投资。",
+        "sentence_en": "Two funds hold minority stakes in the start-up.",
+        "translation_zh": "两家基金持有这家初创企业的少数股权。"
+      },
+      "context": {
+        "en": "An exception would protect some non-Chinese carmakers in which Chinese investors hold only small stakes.",
+        "zh": "一项例外条款将保护部分中方投资者仅持少量股份的非中国汽车制造商。"
+      }
+    },
+    {
+      "id": "2026-12-17-13-impasse",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "impasse",
+      "meaning_zh": "僵局",
+      "example": "The Security Council has reached an impasse because different members object to different candidates.",
+      "analysis_zh": "reach an impasse 强调谈判无法继续向前，不只是会议暂时休息。成员各自否决可接受人选造成的互相阻塞就是直接线索；注意冠词用 an，且这个词通常搭配 reach 或 break。",
+      "cloze": "The Security Council has reached an ______ because different members object to different candidates.",
+      "answer": "impasse",
+      "accepted": [],
+      "hint_zh": "各方卡住，谈判无法推进",
+      "why_zh": "线索：各方卡住，谈判无法推进。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "双方对交货责任都不愿让步。",
+        "sentence_en": "The negotiations reached an impasse over delivery terms.",
+        "translation_zh": "谈判在交货条款上陷入僵局。"
+      },
+      "context": {
+        "en": "The Security Council has reached an impasse because different members object to different candidates.",
+        "zh": "安理会陷入僵局，因为不同成员反对不同候选人。"
+      }
+    },
+    {
+      "id": "2026-12-17-14-caretaker",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "caretaker",
+      "meaning_zh": "临时代理的；看守性质的",
+      "example": "With no agreement on a long-term appointment, the UN may name a caretaker secretary-general to serve temporarily.",
+      "analysis_zh": "该词放在职位名称前，说明任命只负责过渡期间的工作，而非已经确定长期人选。temporarily 提供了时间线索；不要用长期接任的说法替代，也不要套用这个词在日常场景中指物业管理员的意思。",
+      "cloze": "With no agreement on a long-term appointment, the UN may name a ______ secretary-general to serve temporarily.",
+      "answer": "caretaker",
+      "accepted": [],
+      "hint_zh": "负责过渡期的职位",
+      "why_zh": "线索：负责过渡期的职位。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "新负责人还没到岗，董事会先指定代理人。",
+        "sentence_en": "The board appointed a caretaker manager for the transition.",
+        "translation_zh": "董事会任命了一名临时经理负责过渡。"
+      },
+      "context": {
+        "en": "With no agreement on a long-term appointment, the UN may name a caretaker secretary-general to serve temporarily.",
+        "zh": "在长期任命尚未达成一致的情况下，联合国可能任命一位临时代理秘书长。"
+      }
+    },
+    {
+      "id": "2026-12-17-15-permanent",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "permanent",
+      "meaning_zh": "常任的；永久的",
+      "example": "Nine votes are needed, but any of the Security Council's five permanent members can veto the choice.",
+      "analysis_zh": "空格修饰 members，five 和 can veto 共同锁定安理会有否决权的常任成员。它在这里描述成员资格，不是在说某一次投票的效果永久有效；与 rotating 相比，重点是席位不按任期轮换。",
+      "cloze": "Nine votes are needed, but any of the Security Council's five ______ members can veto the choice.",
+      "answer": "permanent",
+      "accepted": [],
+      "hint_zh": "席位不是轮流担任的",
+      "why_zh": "线索：席位不是轮流担任的。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "改造结束后团队将撤走临时设备。",
+        "sentence_en": "The temporary scanner will be replaced by a permanent installation.",
+        "translation_zh": "临时扫描设备将由永久安装的设备替换。"
+      },
+      "context": {
+        "en": "Nine votes are needed, but any of the Security Council's five permanent members can veto the choice.",
+        "zh": "候选人需要九票，但安理会五个常任理事国中的任何一个都可以否决人选。"
+      }
+    },
+    {
+      "id": "2026-12-17-16-semiconductors",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "semiconductors",
+      "meaning_zh": "半导体产品；芯片（复数）",
+      "example": "Apple announced a multibillion-dollar order for semiconductors from Micron, meaning the deal concerns chips rather than finished phones.",
+      "analysis_zh": "order for 后面是采购对象，rather than finished phones 明确区分元件与最终产品。semiconductor 本来也可以指材料，但复数在这条商业新闻中指半导体器件；这里不是在说厂房或芯片制造设备。",
+      "cloze": "Apple announced a multibillion-dollar order for ______ from Micron, meaning the deal concerns chips rather than finished phones.",
+      "answer": "semiconductors",
+      "accepted": [],
+      "hint_zh": "手机等设备所用的芯片",
+      "why_zh": "线索：手机等设备所用的芯片。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "组件缺货影响了工控设备的交付。",
+        "sentence_en": "A shortage of semiconductors delayed shipments of control units.",
+        "translation_zh": "半导体短缺推迟了控制单元的发货。"
+      },
+      "context": {
+        "en": "Apple announced a multibillion-dollar order for semiconductors from Micron, meaning the deal concerns chips rather than finished phones.",
+        "zh": "苹果宣布向美光订购数十亿美元的半导体产品，也就是说这笔交易涉及芯片，而非手机成品。"
+      }
+    },
+    {
+      "id": "2026-12-17-17-expand",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "expand",
+      "meaning_zh": "扩建；扩大",
+      "example": "Micron said it would spend money to expand its Virginia site so that it could supply more chips.",
+      "analysis_zh": "to 后面接动词原形，直接带 site 作宾语，表示让现有地点的设施或产能变大。so that 引出增加供应的目标；与 relocate 不同，句子没有搬迁的含义，也不能从计划推断扩建已经完成。",
+      "cloze": "Micron said it would spend money to ______ its Virginia site so that it could supply more chips.",
+      "answer": "expand",
+      "accepted": [],
+      "hint_zh": "扩大已存在的地点或产能",
+      "why_zh": "线索：扩大已存在的地点或产能。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "现有仓库许可扩大冷藏区。",
+        "sentence_en": "We plan to expand the cold storage area next year.",
+        "translation_zh": "我们计划明年扩大冷藏区。"
+      },
+      "context": {
+        "en": "Micron said it would spend money to expand its Virginia site so that it could supply more chips.",
+        "zh": "美光说将出资扩建弗吉尼亚州的厂区，以供应更多芯片。"
+      }
+    },
+    {
+      "id": "2026-12-17-18-domestic",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "domestic",
+      "meaning_zh": "国内的；本土的",
+      "example": "The order fits Washington's push for more domestic chip production within the United States.",
+      "analysis_zh": "空格修饰 chip production，后面的 within the United States 明确所指国家。这里按生产地点划分，不是按买方国籍或管理权划分；domestic 与 overseas 对照，不能译成家庭使用的。",
+      "cloze": "The order fits Washington's push for more ______ chip production within the United States.",
+      "answer": "domestic",
+      "accepted": [],
+      "hint_zh": "在本国境内进行的",
+      "why_zh": "线索：在本国境内进行的。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "比较两套货源时考虑运输时间。",
+        "sentence_en": "Domestic production would shorten the delivery lead time.",
+        "translation_zh": "国内生产会缩短交付周期。"
+      },
+      "context": {
+        "en": "The order fits Washington's push for more domestic chip production within the United States.",
+        "zh": "这笔订单符合华盛顿提高美国国内芯片产量的政策方向。"
+      }
+    },
+    {
+      "id": "2026-12-17-19-depicting",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "depicting",
+      "meaning_zh": "描绘；呈现",
+      "example": "The street artwork has a playful scene depicting a smiling balloon above a disorderly city.",
+      "analysis_zh": "空格用现在分词修饰 scene，相当于 a scene that depicts，后面直接接画面中的物体。语法和上下文都表明它描述作品画了什么，而不是创作者如何展示作品；不能把作状语的副词放在这里。",
+      "cloze": "The street artwork has a playful scene ______ a smiling balloon above a disorderly city.",
+      "answer": "depicting",
+      "accepted": [],
+      "hint_zh": "用图像表现某个对象",
+      "why_zh": "线索：用图像表现某个对象。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "展厅里一张图呈现包装流程。",
+        "sentence_en": "The wall has a diagram depicting the packaging process.",
+        "translation_zh": "墙上有一张描绘包装流程的图。"
+      },
+      "context": {
+        "en": "The street artwork has a playful scene depicting a smiling balloon above a disorderly city.",
+        "zh": "这幅街头作品有个俏皮的场景，描绘了一个笑脸气球出现在杂乱的城市上空。"
+      }
+    },
+    {
+      "id": "2026-12-17-20-coyly",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "coyly",
+      "meaning_zh": "含蓄俏皮地；故作神秘地",
+      "example": "Banksy coyly gave the mural the understated title The Office Party, leaving the odd scene to speak for itself.",
+      "analysis_zh": "空格是副词，修饰给画命名的方式。作品画面和轻描淡写的标题有反差，提示作者故意保留解释空间，而不是单纯害羞或严肃陈述；该词常带一点玩味，不一定是负面评价。",
+      "cloze": "Banksy ______ gave the mural the understated title The Office Party, leaving the odd scene to speak for itself.",
+      "answer": "coyly",
+      "accepted": [],
+      "hint_zh": "故意说得含蓄，带一点逗趣",
+      "why_zh": "线索：故意说得含蓄，带一点逗趣。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "朋友被问到给聚会准备了什么惊喜。",
+        "sentence_en": "She coyly said we would have to wait and see.",
+        "translation_zh": "她故作神秘地说，我们只能等着看。"
+      },
+      "context": {
+        "en": "Banksy coyly gave the mural the understated title The Office Party, leaving the odd scene to speak for itself.",
+        "zh": "班克西给壁画起了个含蓄俏皮的名字《办公室派对》，让奇异的画面自己说话。"
+      }
+    },
+    {
+      "id": "2026-12-17-21-daubs",
+      "date": "2026-12-17",
+      "type": "word",
+      "expression": "daubs",
+      "meaning_zh": "随意涂抹的颜料斑块",
+      "example": "An earlier London work used only two rough daubs of paint rather than an elaborately worked scene.",
+      "analysis_zh": "two 后面要用可数名词复数，of paint 指明材料，rough 和对精细场景的反衬提示是粗抹留下的斑块。它不等于细线条或整幅画；一个常见结构是 a daub of paint，强调随手一抹。",
+      "cloze": "An earlier London work used only two rough ______ of paint rather than an elaborately worked scene.",
+      "answer": "daubs",
+      "accepted": [],
+      "hint_zh": "粗略抹上去的一团颜料",
+      "why_zh": "线索：粗略抹上去的一团颜料。结合本句的搭配与前后意思确认词形。",
+      "imitation": {
+        "background_zh": "临时布景的人没把边缘涂匀。",
+        "sentence_en": "A few daubs of paint were still visible along the edge.",
+        "translation_zh": "边缘仍能看见几块涂抹的颜料。"
+      },
+      "context": {
+        "en": "An earlier London work used only two rough daubs of paint rather than an elaborately worked scene.",
+        "zh": "早先那件伦敦作品只用了两团粗粗抹上的颜料，而不是一幅精心画出的场景。"
+      }
+    },
+    {
       "id": "2026-12-16-summit-step",
       "date": "2026-12-16",
       "type": "word",
@@ -17686,6 +18169,48 @@
     }
   ],
   "passages": [
+    {
+      "id": "2026-12-17-p1",
+      "date": "2026-12-17",
+      "title": "A bill goes back to Congress",
+      "body": "The White House argued that the bill was {{2026-12-17-01-patently}} unconstitutional, portraying the legal problem as obvious rather than debatable. The president claimed that disclosing more case records could {{2026-12-17-02-endanger}} witnesses who had done nothing wrong. A two-thirds majority in each chamber would be necessary for Congress to {{2026-12-17-03-override}} the president's veto."
+    },
+    {
+      "id": "2026-12-17-p2",
+      "date": "2026-12-17",
+      "title": "Calls for an inquiry",
+      "body": "Israel's military said it had {{2026-12-17-04-inadvertently}} struck a UN site, describing the incident as unintended. Israel expressed deep {{2026-12-17-05-regret}} over the incident. The military said it would {{2026-12-17-06-investigate}} the incident to establish what had happened."
+    },
+    {
+      "id": "2026-12-17-p3",
+      "date": "2026-12-17",
+      "title": "A search option for younger users",
+      "body": "The US regulator accused Google of {{2026-12-17-07-embedding}} Gemini directly in search rather than offering it only as a separate service. The privacy case focused on data collected from {{2026-12-17-08-minors}}, not on the treatment of adult users. Under the billion-dollar {{2026-12-17-09-settlement}} with the regulator, Google agreed to provide a search option without AI for children."
+    },
+    {
+      "id": "2026-12-17-p4",
+      "date": "2026-12-17",
+      "title": "New limits for certain cars",
+      "body": "The Senate bill would block the {{2026-12-17-10-importation}} of covered vehicles, preventing them from being brought into the United States. The proposed restrictions would also cover domestic {{2026-12-17-11-manufacturing}}, so assembling the vehicles inside the country would not avoid the ban. An exception would protect some non-Chinese carmakers in which Chinese investors hold only small {{2026-12-17-12-stakes}}."
+    },
+    {
+      "id": "2026-12-17-p5",
+      "date": "2026-12-17",
+      "title": "Choosing the next UN chief",
+      "body": "The Security Council has reached an {{2026-12-17-13-impasse}} because different members object to different candidates. With no agreement on a long-term appointment, the UN may name a {{2026-12-17-14-caretaker}} secretary-general to serve temporarily. Nine votes are needed, but any of the Security Council's five {{2026-12-17-15-permanent}} members can veto the choice."
+    },
+    {
+      "id": "2026-12-17-p6",
+      "date": "2026-12-17",
+      "title": "A chip order in Virginia",
+      "body": "Apple announced a multibillion-dollar order for {{2026-12-17-16-semiconductors}} from Micron, meaning the deal concerns chips rather than finished phones. Micron said it would spend money to {{2026-12-17-17-expand}} its Virginia site so that it could supply more chips. The order fits Washington's push for more {{2026-12-17-18-domestic}} chip production within the United States."
+    },
+    {
+      "id": "2026-12-17-p7",
+      "date": "2026-12-17",
+      "title": "A mural above a Welsh shop",
+      "body": "The street artwork has a playful scene {{2026-12-17-19-depicting}} a smiling balloon above a disorderly city. Banksy {{2026-12-17-20-coyly}} gave the mural the understated title The Office Party, leaving the odd scene to speak for itself. An earlier London work used only two rough {{2026-12-17-21-daubs}} of paint rather than an elaborately worked scene."
+    },
     {
       "id": "2026-12-16-summit",
       "date": "2026-12-16",
