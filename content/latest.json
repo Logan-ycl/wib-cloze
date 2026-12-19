@@ -1,542 +1,542 @@
 {
   "schema_version": 3,
   "edition": {
-    "date": "2026-12-18",
-    "title": "The World in Brief｜2026-12-18",
-    "summary_zh": "档案披露表决、芯片监管听证、铁路通行、日本央行、耐克业绩、尼日利亚电网及世界杯转播。",
+    "date": "2026-12-19",
+    "title": "The World in Brief｜2026-12-19",
+    "summary_zh": "联邦量刑、法国预算、美国出口监管、加泰罗尼亚政坛、居留政策、古巴经济及电影预映。",
     "source_url": "https://www.economist.com/the-world-in-brief",
     "source_label": "The Economist · 订阅邮件学习版",
     "source_mode": "gmail",
     "is_demo": false,
-    "generated_at": "2026-12-18T23:02:43.748Z"
+    "generated_at": "2026-12-19T22:59:50.398Z"
   },
   "items": [
     {
-      "id": "2026-12-18-01-overwhelmingly",
-      "date": "2026-12-18",
+      "id": "2026-12-19-01-sentenced",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "overwhelmingly",
-      "meaning_zh": "以压倒性优势",
-      "example": "Members of Congress voted overwhelmingly in favour of the disclosure bill, clearing the required threshold by a wide margin.",
-      "analysis_zh": "空格修饰投票行为，后半句的 by a wide margin 提醒读者票数差距很大。这个词强调支持的一方占绝大多数，但不等于 unanimously 所说的全体一致，也不表示法案执行已完成。",
-      "cloze": "Members of Congress voted ______ in favour of the disclosure bill, clearing the required threshold by a wide margin.",
-      "answer": "overwhelmingly",
+      "expression": "sentenced",
+      "meaning_zh": "判处",
+      "example": "A federal court sentenced the defendant to 35 years in prison.",
+      "analysis_zh": "这里是法院确定刑罚的动作，常见搭配是 sentence someone to a term in prison。后面给的是刑期，因此不能填只表示提出指控的动词；被指控和最后被判处刑罚是两个不同阶段。",
+      "cloze": "A federal court ______ the defendant to 35 years in prison.",
+      "answer": "sentenced",
       "accepted": [],
-      "hint_zh": "赞成票远超所需门槛",
-      "why_zh": "关键线索是「赞成票远超所需门槛」。",
+      "hint_zh": "法院确定刑罚",
+      "why_zh": "关键线索：法院确定刑罚。",
       "imitation": {
-        "background_zh": "团队表决是否保留新流程。",
-        "sentence_en": "The team voted overwhelmingly to retain the new process.",
-        "translation_zh": "团队以压倒性多数投票决定保留新流程。"
+        "background_zh": "新闻报道区分法院裁决和警方指控。",
+        "sentence_en": "The court sentenced the defendant to five years in prison.",
+        "translation_zh": "法院判处被告五年监禁。"
       },
       "context": {
-        "en": "Members of Congress voted overwhelmingly in favour of the disclosure bill, clearing the required threshold by a wide margin.",
-        "zh": "国会议员以压倒性多数支持公开档案法案，远超所需门槛。"
+        "en": "A federal court sentenced the defendant to 35 years in prison.",
+        "zh": "联邦法院判处被告三十五年监禁。"
       }
     },
     {
-      "id": "2026-12-18-02-unconstitutional",
-      "date": "2026-12-18",
+      "id": "2026-12-19-02-pleaded",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "unconstitutional",
-      "meaning_zh": "违宪的",
-      "example": "The president argued that the disclosure measure was unconstitutional, claiming it conflicted with the country's basic law.",
-      "analysis_zh": "was 后接形容词，后半句说明冲突来自国家根本法，而不是某项普通程序。这里由 argued 引出总统的法律观点；使用该形容词并不表示法院已经认定违宪，也不要把它泛译成不合适。",
-      "cloze": "The president argued that the disclosure measure was ______, claiming it conflicted with the country's basic law.",
-      "answer": "unconstitutional",
+      "expression": "pleaded",
+      "meaning_zh": "作答辩；认罪搭配",
+      "example": "The defendant had already pleaded guilty in the federal case before the court imposed the prison term.",
+      "analysis_zh": "had already 后面需要过去分词，guilty 提供了法律搭配线索。这里说的是被告作出认罪答辩，不是陪审团判定有罪；不要把 found guilty 的被动含义套在这个主动句中。",
+      "cloze": "The defendant had already ______ guilty in the federal case before the court imposed the prison term.",
+      "answer": "pleaded",
       "accepted": [],
-      "hint_zh": "与宪法相抵触",
-      "why_zh": "关键线索是「与宪法相抵触」。",
+      "hint_zh": "在法庭上作出认罪答辩",
+      "why_zh": "关键线索：在法庭上作出认罪答辩。",
       "imitation": {
-        "background_zh": "评论员讨论一项尚待审查的规则。",
-        "sentence_en": "The lawyers argued that the rule was unconstitutional.",
-        "translation_zh": "律师主张这项规则违宪。"
+        "background_zh": "一篇报道说明案件没有进入完整审理。",
+        "sentence_en": "The defendant pleaded guilty at the hearing.",
+        "translation_zh": "被告在听证会上认罪。"
       },
       "context": {
-        "en": "The president argued that the disclosure measure was unconstitutional, claiming it conflicted with the country's basic law.",
-        "zh": "总统主张该披露措施违宪，称它与国家根本法相冲突。"
+        "en": "The defendant had already pleaded guilty in the federal case before the court imposed the prison term.",
+        "zh": "在联邦法院判处监禁之前，被告已在该案中认罪。"
       }
     },
     {
-      "id": "2026-12-18-03-challenge",
-      "date": "2026-12-18",
+      "id": "2026-12-19-03-separate",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "challenge",
-      "meaning_zh": "提出异议；通过法律途径挑战",
-      "example": "The administration said it would challenge the law in court instead of accepting its validity.",
-      "analysis_zh": "would 后接动词原形，in court 指明异议通过司法途径提出。在这里，与 complain 不同，空格里的动作以法律效力为对象，并要求裁判者审查；它也不表示异议必然成功。",
-      "cloze": "The administration said it would ______ the law in court instead of accepting its validity.",
-      "answer": "challenge",
+      "expression": "separate",
+      "meaning_zh": "单独的；独立的",
+      "example": "A separate state trial is still scheduled, so the federal sentence does not end every proceeding.",
+      "analysis_zh": "空格放在 state trial 前，用来说明州级案件与前述联邦案件是两道程序。这里强调审理上的区分，不等于两案毫无关联；后面的因果关系说明为何一次判决没有结束所有程序。",
+      "cloze": "A ______ state trial is still scheduled, so the federal sentence does not end every proceeding.",
+      "answer": "separate",
       "accepted": [],
-      "hint_zh": "在法院对法律效力提出异议",
-      "why_zh": "关键线索是「在法院对法律效力提出异议」。",
+      "hint_zh": "与联邦案件分开进行",
+      "why_zh": "关键线索：与联邦案件分开进行。",
       "imitation": {
-        "background_zh": "一家企业决定对裁定提起异议。",
-        "sentence_en": "The company plans to challenge the ruling in court.",
-        "translation_zh": "公司计划向法院提出对该裁定的异议。"
+        "background_zh": "研发审核和商务审批各自走流程。",
+        "sentence_en": "The contract requires a separate review by Finance.",
+        "translation_zh": "这份合同需要财务部门另行审核。"
       },
       "context": {
-        "en": "The administration said it would challenge the law in court instead of accepting its validity.",
-        "zh": "政府说将诉诸法院质疑法律效力，而不会直接承认其有效。"
+        "en": "A separate state trial is still scheduled, so the federal sentence does not end every proceeding.",
+        "zh": "另有一场州级审判已排期，因此联邦判决并未结束全部程序。"
       }
     },
     {
-      "id": "2026-12-18-04-handling",
-      "date": "2026-12-18",
+      "id": "2026-12-19-04-surviving",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "handling",
-      "meaning_zh": "处理；应对方式",
-      "example": "The Senate panel questioned the commerce secretary about his handling of chip export oversight.",
-      "analysis_zh": "his 与 of 之间需要一个名词性的形式，说明某人怎样应对某个事务。这里谈的是监管工作的实际处置方式，不是对芯片进行物理搬运，也不是说部长本人就是受调查的出口商。",
-      "cloze": "The Senate panel questioned the commerce secretary about his ______ of chip export oversight.",
-      "answer": "handling",
+      "expression": "surviving",
+      "meaning_zh": "挺过；渡过",
+      "example": "After surviving repeated no-confidence votes, the French government remained in office long enough to get a budget through.",
+      "analysis_zh": "After 后面用动名词，空格描述政府如何在可能失去执政资格的表决后留任。这里是比喻用法，不涉及身体安危；remained in office 说明结果是没有被这些表决推翻。",
+      "cloze": "After ______ repeated no-confidence votes, the French government remained in office long enough to get a budget through.",
+      "answer": "surviving",
       "accepted": [],
-      "hint_zh": "某人对一项事务的处置方式",
-      "why_zh": "关键线索是「某人对一项事务的处置方式」。",
+      "hint_zh": "挺过可能迫使政府下台的表决",
+      "why_zh": "关键线索：挺过可能迫使政府下台的表决。",
       "imitation": {
-        "background_zh": "项目复盘时大家关心异常怎样升级。",
-        "sentence_en": "We reviewed the team's handling of the escalation.",
-        "translation_zh": "我们复盘了团队处理这次升级事项的方式。"
+        "background_zh": "公司渡过一段现金紧张时期。",
+        "sentence_en": "After surviving a difficult winter, the business took on new orders.",
+        "translation_zh": "这家企业挺过艰难的冬季后接了新订单。"
       },
       "context": {
-        "en": "The Senate panel questioned the commerce secretary about his handling of chip export oversight.",
-        "zh": "参议院委员会就商务部长如何处理芯片出口监管向他提问。"
+        "en": "After surviving repeated no-confidence votes, the French government remained in office long enough to get a budget through.",
+        "zh": "法国政府挺过了多次不信任表决，得以继续执政并推动预算通过。"
       }
     },
     {
-      "id": "2026-12-18-05-scathing",
-      "date": "2026-12-18",
+      "id": "2026-12-19-05-concessions",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "scathing",
-      "meaning_zh": "严厉尖刻的",
-      "example": "Several senators were scathing in their criticism, questioning the department's judgment in unusually harsh terms.",
-      "analysis_zh": "were 后接形容词，in their criticism 指出这种态度体现在哪里。后面的 unusually harsh 排除了温和保留或普通质疑。它通常形容言辞或评价很尖锐，不能仅理解为说话声音大。",
-      "cloze": "Several senators were ______ in their criticism, questioning the department's judgment in unusually harsh terms.",
-      "answer": "scathing",
+      "expression": "concessions",
+      "meaning_zh": "让步",
+      "example": "Last-minute concessions on state pensions helped secure the budget by giving some ground to opponents.",
+      "analysis_zh": "空格是复数名词，on state pensions 指定谈判议题，后半句讲向反对方让出部分立场。这里的词不是补助或优惠本身；谈判中作出让步通常搭配 make，接受让步则可用 win。",
+      "cloze": "Last-minute ______ on state pensions helped secure the budget by giving some ground to opponents.",
+      "answer": "concessions",
       "accepted": [],
-      "hint_zh": "批评十分严厉",
-      "why_zh": "关键线索是「批评十分严厉」。",
+      "hint_zh": "为了达成协议而放宽原有立场",
+      "why_zh": "关键线索：为了达成协议而放宽原有立场。",
       "imitation": {
-        "background_zh": "一份评审报告直指方案缺乏证据。",
-        "sentence_en": "The reviewer was scathing about the lack of evidence.",
-        "translation_zh": "评审人严厉批评了证据不足的问题。"
+        "background_zh": "双方在交付窗口上各退一步。",
+        "sentence_en": "Both sides made concessions on the delivery schedule.",
+        "translation_zh": "双方都在交付时间表上作出了让步。"
       },
       "context": {
-        "en": "Several senators were scathing in their criticism, questioning the department's judgment in unusually harsh terms.",
-        "zh": "几位参议员的批评十分尖锐，用罕见严厉的措辞质疑该部门的判断。"
+        "en": "Last-minute concessions on state pensions helped secure the budget by giving some ground to opponents.",
+        "zh": "政府在公共养老金上最后一刻作出让步，帮助预算获通过。"
       }
     },
     {
-      "id": "2026-12-18-06-quickly",
-      "date": "2026-12-18",
+      "id": "2026-12-19-06-tame",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "quickly",
-      "meaning_zh": "迅速地",
-      "example": "One issue was whether officials had moved quickly enough when considering restrictions on a company.",
-      "analysis_zh": "空格在 moved 和 enough 之间，修饰动作发生的速度，常用副词加 enough。问句只关乎行动是否及时，没有预设官员确实拖延或公司一定违规，也不是用形容词修饰负责的人。",
-      "cloze": "One issue was whether officials had moved ______ enough when considering restrictions on a company.",
-      "answer": "quickly",
+      "expression": "tame",
+      "meaning_zh": "遏制；控制",
+      "example": "The budget depends heavily on higher taxes to tame the deficit and keep it from growing unchecked.",
+      "analysis_zh": "to 后接动词原形。后半句说防止赤字失控，提示把原用于驯服动物的词借用于财政问题；它强调压住趋势，不等于立即消除全部赤字，也不是指偿还某一笔现有债务。",
+      "cloze": "The budget depends heavily on higher taxes to ______ the deficit and keep it from growing unchecked.",
+      "answer": "tame",
       "accepted": [],
-      "hint_zh": "行动的速度是否够快",
-      "why_zh": "关键线索是「行动的速度是否够快」。",
+      "hint_zh": "把可能失控的增势压下来",
+      "why_zh": "关键线索：把可能失控的增势压下来。",
       "imitation": {
-        "background_zh": "库存异常要求团队及时应对。",
-        "sentence_en": "Did we respond quickly enough to the stock discrepancy?",
-        "translation_zh": "我们对库存差异的反应够快吗？"
+        "background_zh": "团队设法遏制不断攀升的加急运输成本。",
+        "sentence_en": "The team introduced new controls to tame freight costs.",
+        "translation_zh": "团队引入新措施来控制运输成本。"
       },
       "context": {
-        "en": "One issue was whether officials had moved quickly enough when considering restrictions on a company.",
-        "zh": "一个问题是，官员在考虑限制某家企业时，行动是否足够快。"
+        "en": "The budget depends heavily on higher taxes to tame the deficit and keep it from growing unchecked.",
+        "zh": "预算很大程度上依赖增税，以控制赤字，防止它无节制地扩大。"
       }
     },
     {
-      "id": "2026-12-18-07-suspended",
-      "date": "2026-12-18",
+      "id": "2026-12-19-07-restrictions",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "suspended",
-      "meaning_zh": "暂停的；中止的",
-      "example": "Rail services on the route were suspended, leaving trains unable to use it for the time being.",
-      "analysis_zh": "were 后接过去分词，与后面的 for the time being 对应，表示服务暂时停下。它不像 cancelled 一定针对某次安排被取消，也没有给出恢复日期；句子关心的是服务状态，而非中断原因。",
-      "cloze": "Rail services on the route were ______, leaving trains unable to use it for the time being.",
-      "answer": "suspended",
+      "expression": "restrictions",
+      "meaning_zh": "限制措施",
+      "example": "Washington added 47 foreign companies to a list that subjects them to trade restrictions rather than merely offering a warning.",
+      "analysis_zh": "subjects them to 后是企业要面对的制度约束。与 offering a warning 对照，空格表示确有条款限制可做的交易；词本身不表示完全禁运，更不能据此推断每家公司受限的物项完全相同。",
+      "cloze": "Washington added 47 foreign companies to a list that subjects them to trade ______ rather than merely offering a warning.",
+      "answer": "restrictions",
       "accepted": [],
-      "hint_zh": "服务暂时停止",
-      "why_zh": "关键线索是「服务暂时停止」。",
+      "hint_zh": "对允许开展的贸易施加约束",
+      "why_zh": "关键线索：对允许开展的贸易施加约束。",
       "imitation": {
-        "background_zh": "暴雨后渡船停开。",
-        "sentence_en": "Ferry services were suspended during the storm.",
-        "translation_zh": "风暴期间渡船暂停运营。"
+        "background_zh": "出口前先核对产品适用的限制。",
+        "sentence_en": "The team checked the restrictions before accepting the order.",
+        "translation_zh": "团队在接单前核查了相关限制。"
       },
       "context": {
-        "en": "Rail services on the route were suspended, leaving trains unable to use it for the time being.",
-        "zh": "这条线路的铁路服务暂时中断，列车一时无法通行。"
+        "en": "Washington added 47 foreign companies to a list that subjects them to trade restrictions rather than merely offering a warning.",
+        "zh": "华盛顿把四十七家外国公司列入一份会使它们受到贸易限制的名单，而不只是发出警告。"
       }
     },
     {
-      "id": "2026-12-18-08-crossing",
-      "date": "2026-12-18",
+      "id": "2026-12-19-08-scrambling",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "crossing",
-      "meaning_zh": "跨越处；通道",
-      "example": "The bridge provides a rail crossing between the peninsula and the mainland region.",
-      "analysis_zh": "a rail 后接可数名词，between 指明通道连接的两端。这个词可以指穿越动作，也可以指供人车穿过的位置；本句有桥这一设施，所以重点是通道本身，不是一次旅行。",
-      "cloze": "The bridge provides a rail ______ between the peninsula and the mainland region.",
-      "answer": "crossing",
+      "expression": "scrambling",
+      "meaning_zh": "争分夺秒；忙着设法做某事",
+      "example": "Officials are scrambling to tighten oversight, trying to respond quickly to concerns about exports.",
+      "analysis_zh": "are 与 to tighten 提示使用进行式搭配，后半句说明为什么动作仓促。这个词不是从容地规划，而是时间或形势施压下赶紧设法处理，同时不意味着新监管措施已经全部落实。",
+      "cloze": "Officials are ______ to tighten oversight, trying to respond quickly to concerns about exports.",
+      "answer": "scrambling",
       "accepted": [],
-      "hint_zh": "连接两端、供交通跨越的位置",
-      "why_zh": "关键线索是「连接两端、供交通跨越的位置」。",
+      "hint_zh": "形势紧迫，正在赶紧设法处理",
+      "why_zh": "关键线索：形势紧迫，正在赶紧设法处理。",
       "imitation": {
-        "background_zh": "行人改用另一条安全过街设施。",
-        "sentence_en": "Pedestrians were directed to a safer crossing.",
-        "translation_zh": "行人被引导到一处更安全的过街通道。"
+        "background_zh": "主要供应商突然告知会晚交。",
+        "sentence_en": "The buyers were scrambling to find an alternative supplier.",
+        "translation_zh": "采购人员正抓紧寻找替代供应商。"
       },
       "context": {
-        "en": "The bridge provides a rail crossing between the peninsula and the mainland region.",
-        "zh": "这座桥为半岛与大陆地区提供一处铁路通道。"
+        "en": "Officials are scrambling to tighten oversight, trying to respond quickly to concerns about exports.",
+        "zh": "官员正抓紧加强监管，试图迅速回应对出口的担忧。"
       }
     },
     {
-      "id": "2026-12-18-09-flagship",
-      "date": "2026-12-18",
+      "id": "2026-12-19-09-scrutiny",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "flagship",
-      "meaning_zh": "标志性的；旗舰级的",
-      "example": "The link is a flagship infrastructure project, one of the government's most prominent transport developments.",
-      "analysis_zh": "这个词放在 project 前说明项目有代表性，后面的 most prominent 给出地位线索。它不必是总投资最高的项目，也不同于 pilot 所强调的先试一试；重点在于形象和公开地位。",
-      "cloze": "The link is a ______ infrastructure project, one of the government's most prominent transport developments.",
-      "answer": "flagship",
+      "expression": "scrutiny",
+      "meaning_zh": "仔细审查；严格审视",
+      "example": "Senators subjected officials' enforcement decisions to close scrutiny, examining how earlier rules had been applied.",
+      "analysis_zh": "subject something to close 后需要名词，examining how 说明议员追查的是执行细节。该词比一般 attention 更强调细致检视；受到审视不表示被正式认定违规，更不等于已经受罚。",
+      "cloze": "Senators subjected officials' enforcement decisions to close ______, examining how earlier rules had been applied.",
+      "answer": "scrutiny",
       "accepted": [],
-      "hint_zh": "用来代表整体工作的项目",
-      "why_zh": "关键线索是「用来代表整体工作的项目」。",
+      "hint_zh": "对处理细节进行严格审视",
+      "why_zh": "关键线索：对处理细节进行严格审视。",
       "imitation": {
-        "background_zh": "团队把一套新看板作为代表项目。",
-        "sentence_en": "The planning dashboard became the team's flagship project.",
-        "translation_zh": "计划看板成了团队的标志性项目。"
+        "background_zh": "项目预算将接受逐项检视。",
+        "sentence_en": "The proposed budget came under close scrutiny.",
+        "translation_zh": "拟议预算受到严格审查。"
       },
       "context": {
-        "en": "The link is a flagship infrastructure project, one of the government's most prominent transport developments.",
-        "zh": "这条通道是政府最受关注的交通建设之一，是一项标志性基建工程。"
+        "en": "Senators subjected officials' enforcement decisions to close scrutiny, examining how earlier rules had been applied.",
+        "zh": "参议员仔细审视了官员的执法决定，检视早先的规则是怎么执行的。"
       }
     },
     {
-      "id": "2026-12-18-10-raised",
-      "date": "2026-12-18",
+      "id": "2026-12-19-10-fled",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "raised",
-      "meaning_zh": "提高；上调",
-      "example": "Japan's central bank raised its policy rate, taking it up to 1.5 percent.",
-      "analysis_zh": "主语是有权主动调整利率的央行，后面的 its policy rate 是直接宾语，因此需要及物动词过去式。不要用自动发生的 rose 带这个宾语；taking it up 也明确这次变动的方向向上。",
-      "cloze": "Japan's central bank ______ its policy rate, taking it up to 1.5 percent.",
-      "answer": "raised",
+      "expression": "fled",
+      "meaning_zh": "逃离；躲避而离开",
+      "example": "Puigdemont fled Spain in 2017, leaving the country after the disputed independence vote.",
+      "analysis_zh": "句中时间是过去，主语离开一国，直接宾语是 Spain。空格要用 flee 的不规则过去式，较中性的 left 多了一层出于压力而离开的含义，不能写成规则过去式 fleed。",
+      "cloze": "Puigdemont ______ Spain in 2017, leaving the country after the disputed independence vote.",
+      "answer": "fled",
       "accepted": [],
-      "hint_zh": "央行主动把利率调高",
-      "why_zh": "关键线索是「央行主动把利率调高」。",
+      "hint_zh": "因处境而离开；不规则过去式",
+      "why_zh": "关键线索：因处境而离开；不规则过去式。",
       "imitation": {
-        "background_zh": "租约更新后业主增加租金。",
-        "sentence_en": "The landlord raised the rent when the lease was renewed.",
-        "translation_zh": "续租时房东提高了租金。"
+        "background_zh": "小说人物听到警报后逃出大楼。",
+        "sentence_en": "The characters fled the building when the alarm sounded.",
+        "translation_zh": "警报响起时，故事里的人逃出了大楼。"
       },
       "context": {
-        "en": "Japan's central bank raised its policy rate, taking it up to 1.5 percent.",
-        "zh": "日本央行上调政策利率，升至百分之一点五。"
+        "en": "Puigdemont fled Spain in 2017, leaving the country after the disputed independence vote.",
+        "zh": "普伊格德蒙特在二零一七年的独立投票争议之后离开了西班牙。"
       }
     },
     {
-      "id": "2026-12-18-11-highest",
-      "date": "2026-12-18",
+      "id": "2026-12-19-11-referendum",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "highest",
-      "meaning_zh": "最高的",
-      "example": "The decision left borrowing costs at their highest policy-rate level in more than thirty years.",
-      "analysis_zh": "空格修饰 level，in more than thirty years 设定了比较范围。这里要用最高级，表达该区间顶点，不只是比上个月更高；它也不意味着创下整个历史时期的最高值。",
-      "cloze": "The decision left borrowing costs at their ______ policy-rate level in more than thirty years.",
-      "answer": "highest",
+      "expression": "referendum",
+      "meaning_zh": "全民公投",
+      "example": "The earlier dispute centred on an independence referendum, a question put directly to voters.",
+      "analysis_zh": "an independence 后面缺一个可数名词，后面的同位语给出定义：某个议题由选民直接表决。它不同于选出某人的 election，也不同于只询问意见、未必具有决定效力的问卷调查。",
+      "cloze": "The earlier dispute centred on an independence ______, a question put directly to voters.",
+      "answer": "referendum",
       "accepted": [],
-      "hint_zh": "在指定的时间范围内达到顶点",
-      "why_zh": "关键线索是「在指定的时间范围内达到顶点」。",
+      "hint_zh": "就一个议题交由选民直接投票",
+      "why_zh": "关键线索：就一个议题交由选民直接投票。",
       "imitation": {
-        "background_zh": "月报对比过去两年的库存。",
-        "sentence_en": "Year-end inventory reached its highest level in two years.",
-        "translation_zh": "年末库存达到两年来最高水平。"
+        "background_zh": "课上讨论公投和选举的区别。",
+        "sentence_en": "A referendum lets voters decide a specific question directly.",
+        "translation_zh": "公投让选民直接就一个具体问题作出决定。"
       },
       "context": {
-        "en": "The decision left borrowing costs at their highest policy-rate level in more than thirty years.",
-        "zh": "这项决定使政策利率达到三十多年来的最高水平。"
+        "en": "The earlier dispute centred on an independence referendum, a question put directly to voters.",
+        "zh": "此前的争议围绕一次独立公投，即把问题直接交给选民表决。"
       }
     },
     {
-      "id": "2026-12-18-12-decades",
-      "date": "2026-12-18",
+      "id": "2026-12-19-12-amnesty",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "decades",
-      "meaning_zh": "数十年；若干个十年",
-      "example": "Japan had not had a policy rate at that level for several decades, a period measured in tens of years.",
-      "analysis_zh": "several 后接复数可数名词，tens of years 指明每个时间单位是十年。这个表达强调跨度很长，并不提供精确起止日期；它不能与单指某十年区间的 the decade 混用。",
-      "cloze": "Japan had not had a policy rate at that level for several ______, a period measured in tens of years.",
-      "answer": "decades",
+      "expression": "amnesty",
+      "meaning_zh": "赦免；大赦",
+      "example": "He was able to return under an amnesty law that offered relief for certain past acts.",
+      "analysis_zh": "an 与 law 之间的词说明法律的作用；certain past acts 提示它针对以前的行为。这个词侧重对某一范围内行为免除追究或处罚，不等于法院已认定有关行为从未发生。",
+      "cloze": "He was able to return under an ______ law that offered relief for certain past acts.",
+      "answer": "amnesty",
       "accepted": [],
-      "hint_zh": "每个时间单位相当于十年",
-      "why_zh": "关键线索是「每个时间单位相当于十年」。",
+      "hint_zh": "法律对某范围内过往行为给予赦免",
+      "why_zh": "关键线索：法律对某范围内过往行为给予赦免。",
       "imitation": {
-        "background_zh": "地方产业在很长时间里持续变化。",
-        "sentence_en": "The industry evolved over several decades.",
-        "translation_zh": "这个行业经过数十年逐步演变。"
+        "background_zh": "课堂上讨论免罚期的政策目的。",
+        "sentence_en": "The scheme offered an amnesty for late declarations.",
+        "translation_zh": "该方案对逾期申报给予免罚。"
       },
       "context": {
-        "en": "Japan had not had a policy rate at that level for several decades, a period measured in tens of years.",
-        "zh": "日本已有数十年未见政策利率达到这一水平。"
+        "en": "He was able to return under an amnesty law that offered relief for certain past acts.",
+        "zh": "一项对特定既往行为给予赦免的法律使他得以返回。"
       }
     },
     {
-      "id": "2026-12-18-13-dropped",
-      "date": "2026-12-18",
+      "id": "2026-12-19-13-acquired",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "dropped",
-      "meaning_zh": "下降；下滑",
-      "example": "Nike's quarterly sales dropped by 11 percent from a year earlier.",
-      "analysis_zh": "sales 在这里作主语，空格需要能独立表示变动的不及物动词过去式。by 后面给的是下降幅度，若写 to 则应给变化后的实际总额；这里也没有说所有市场都以同一幅度下滑。",
-      "cloze": "Nike's quarterly sales ______ by 11 percent from a year earlier.",
-      "answer": "dropped",
+      "expression": "acquired",
+      "meaning_zh": "取得；获得",
+      "example": "The reported proposal concerned people who had not acquired permanent residency.",
+      "analysis_zh": "had not 后接过去分词，永久居留身份是通过程序取得的对象，不是买来的实物。此处用词只陈述是否已取得该身份，不能据此判断个案是否有其他合法身份或保护资格。",
+      "cloze": "The reported proposal concerned people who had not ______ permanent residency.",
+      "answer": "acquired",
       "accepted": [],
-      "hint_zh": "比上年同期下降",
-      "why_zh": "关键线索是「比上年同期下降」。",
+      "hint_zh": "正式获得某项身份或许可",
+      "why_zh": "关键线索：正式获得某项身份或许可。",
       "imitation": {
-        "background_zh": "月度订单量下滑了一成。",
-        "sentence_en": "Order volume dropped by ten percent in April.",
-        "translation_zh": "四月订单量下降了百分之十。"
+        "background_zh": "供应商在开工前取得了必要许可。",
+        "sentence_en": "The supplier had already acquired the necessary permits.",
+        "translation_zh": "供应商已取得所需许可。"
       },
       "context": {
-        "en": "Nike's quarterly sales dropped by 11 percent from a year earlier.",
-        "zh": "耐克季度销售额同比下滑百分之十一。"
+        "en": "The reported proposal concerned people who had not acquired permanent residency.",
+        "zh": "据报道，该拟议措施涉及没有取得永久居留身份的人。"
       }
     },
     {
-      "id": "2026-12-18-14-turnaround",
-      "date": "2026-12-18",
+      "id": "2026-12-19-14-deported",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "turnaround",
-      "meaning_zh": "扭转局面；转好",
-      "example": "Investors are still waiting for the promised business turnaround after a prolonged period of weak sales.",
-      "analysis_zh": "business 后面的空格是名词，重点是经营从疲弱转向改善。它不等于一项具体措施，也不是产线里的周转时间；这里说投资者仍在等待，不能把承诺当成已经实现的结果。",
-      "cloze": "Investors are still waiting for the promised business ______ after a prolonged period of weak sales.",
-      "answer": "turnaround",
+      "expression": "deported",
+      "meaning_zh": "被驱逐出境",
+      "example": "The secretary of state said some people could be deported, meaning they might be ordered to leave the country.",
+      "analysis_zh": "could be 后面接过去分词，ordered to leave 给出强制离境的含义。这里是官员所说的可能性，不代表已下达个案决定或有人已经离境；也不要理解成可以自行选择的搬迁。",
+      "cloze": "The secretary of state said some people could be ______, meaning they might be ordered to leave the country.",
+      "answer": "deported",
       "accepted": [],
-      "hint_zh": "把持续低迷的经营局面扭转过来",
-      "why_zh": "关键线索是「把持续低迷的经营局面扭转过来」。",
+      "hint_zh": "由当局强制离境",
+      "why_zh": "关键线索：由当局强制离境。",
       "imitation": {
-        "background_zh": "工厂逐步恢复准时交付。",
-        "sentence_en": "The turnaround took longer than the team expected.",
-        "translation_zh": "扭转局面所花的时间比团队预想的更久。"
+        "background_zh": "课堂区分签证失效和实际遣返。",
+        "sentence_en": "The report did not establish that anyone had been deported.",
+        "translation_zh": "这篇报道未能证实有人已被驱逐出境。"
       },
       "context": {
-        "en": "Investors are still waiting for the promised business turnaround after a prolonged period of weak sales.",
-        "zh": "经历较长时间的销售疲弱后，投资者仍在等公司兑现业务扭转的承诺。"
+        "en": "The secretary of state said some people could be deported, meaning they might be ordered to leave the country.",
+        "zh": "国务卿说，有些人可能被驱逐出境，即可能被责令离开该国。"
       }
     },
     {
-      "id": "2026-12-18-15-beleaguered",
-      "date": "2026-12-18",
+      "id": "2026-12-19-15-qualified",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "beleaguered",
-      "meaning_zh": "处境艰难的；困难重重的",
-      "example": "The beleaguered sportswear firm is coping with lower sales and pressure from rivals at the same time.",
-      "analysis_zh": "空格在 firm 前修饰公司，后面的两类压力给出具体线索。该词适合描述多重困难或持续承压，不仅是一次小挫折；它也不等同于 bankrupt，不能据此判断企业已破产。",
-      "cloze": "The ______ sportswear firm is coping with lower sales and pressure from rivals at the same time.",
-      "answer": "beleaguered",
+      "expression": "qualified",
+      "meaning_zh": "符合条件；有资格",
+      "example": "The department said some of those who had arrived had not qualified for green cards.",
+      "analysis_zh": "had not 后接过去分词，for 引出资格所对应的身份。这里表达能否达到门槛，与 actually received 的实际领取不同；达到要求也不一定等于材料已办完，需区分资格和结果。",
+      "cloze": "The department said some of those who had arrived had not ______ for green cards.",
+      "answer": "qualified",
       "accepted": [],
-      "hint_zh": "被多种困难持续困扰",
-      "why_zh": "关键线索是「被多种困难持续困扰」。",
+      "hint_zh": "达到申请或取得资格的门槛",
+      "why_zh": "关键线索：达到申请或取得资格的门槛。",
       "imitation": {
-        "background_zh": "一个项目同时遭遇延期和预算缩减。",
-        "sentence_en": "The beleaguered project lost another supplier.",
-        "translation_zh": "这个困难重重的项目又失去了一家供应商。"
+        "background_zh": "某些申请人没有达到补助门槛。",
+        "sentence_en": "Several applicants had not qualified for the grant.",
+        "translation_zh": "有几名申请人未达到这项补助的资格条件。"
       },
       "context": {
-        "en": "The beleaguered sportswear firm is coping with lower sales and pressure from rivals at the same time.",
-        "zh": "这家处境艰难的运动服饰企业同时面对销售下滑与竞争压力。"
+        "en": "The department said some of those who had arrived had not qualified for green cards.",
+        "zh": "该部门称，部分已经入境的人未达到取得绿卡的资格条件。"
       }
     },
     {
-      "id": "2026-12-18-16-nationwide",
-      "date": "2026-12-18",
+      "id": "2026-12-19-16-blockade",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "nationwide",
-      "meaning_zh": "全国性的",
-      "example": "Nigeria experienced a nationwide blackout rather than a fault confined to one city.",
-      "analysis_zh": "空格修饰 blackout，rather than 后面用一座城市作反衬，明确强调地理范围。这个词并不等于每一户都受影响，也不形容停电持续时间；它可与 nationwide rollout 采用相同结构。",
-      "cloze": "Nigeria experienced a ______ blackout rather than a fault confined to one city.",
-      "answer": "nationwide",
+      "expression": "blockade",
+      "meaning_zh": "封锁",
+      "example": "Cuba's economy minister blamed a fuel blockade that, in his account, kept much of the imported oil from reaching the country.",
+      "analysis_zh": "a fuel 后面要用名词，kept oil from reaching 提示有措施阻断流入，而不只是没有买到燃料。in his account 将原因归于部长的说法；不能把这一归因当成报道已独立证实的唯一原因。",
+      "cloze": "Cuba's economy minister blamed a fuel ______ that, in his account, kept much of the imported oil from reaching the country.",
+      "answer": "blockade",
       "accepted": [],
-      "hint_zh": "影响遍及全国范围",
-      "why_zh": "关键线索是「影响遍及全国范围」。",
+      "hint_zh": "阻断一类物资进入",
+      "why_zh": "关键线索：阻断一类物资进入。",
       "imitation": {
-        "background_zh": "一套流程将在多地推行。",
-        "sentence_en": "The company announced a nationwide rollout.",
-        "translation_zh": "公司宣布将在全国范围内推行。"
+        "background_zh": "课堂比较供应短缺和外部封锁。",
+        "sentence_en": "The textbook describes how the blockade interrupted fuel supplies.",
+        "translation_zh": "教材介绍了封锁如何中断燃料供应。"
       },
       "context": {
-        "en": "Nigeria experienced a nationwide blackout rather than a fault confined to one city.",
-        "zh": "尼日利亚发生了全国性停电，故障影响不局限于单个城市。"
+        "en": "Cuba's economy minister blamed a fuel blockade that, in his account, kept much of the imported oil from reaching the country.",
+        "zh": "古巴经济部长把问题归咎于燃料封锁，认为它阻止了大量进口石油进入该国。"
       }
     },
     {
-      "id": "2026-12-18-17-unreliable",
-      "date": "2026-12-18",
+      "id": "2026-12-19-17-crippling",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "unreliable",
-      "meaning_zh": "不可靠的；不稳定的",
-      "example": "An unreliable electricity supply makes it hard for businesses to know when they will need backup power.",
-      "analysis_zh": "an 后面的形容词修饰 electricity supply，下文说明使用者无法预测何时失去正常供电。这里强调服务不稳定，与没有接入电网不同；这个词也常用于交货预估不值得信赖的情形。",
-      "cloze": "An ______ electricity supply makes it hard for businesses to know when they will need backup power.",
-      "answer": "unreliable",
+      "expression": "crippling",
+      "meaning_zh": "使严重受损；重创",
+      "example": "The minister described the measures as crippling the economy, saying the damage badly limited its ability to function.",
+      "analysis_zh": "describe something as 后可接动名词结构，后半句强调经济难以正常运转。它比 slowing 语气强，突出能力受损，不只是增速变慢；原句把这一判断明确归于发言者。",
+      "cloze": "The minister described the measures as ______ the economy, saying the damage badly limited its ability to function.",
+      "answer": "crippling",
       "accepted": [],
-      "hint_zh": "供电时有时无，难以依赖",
-      "why_zh": "关键线索是「供电时有时无，难以依赖」。",
+      "hint_zh": "使运转能力严重受损",
+      "why_zh": "关键线索：使运转能力严重受损。",
       "imitation": {
-        "background_zh": "交货预测经常临时变化。",
-        "sentence_en": "The estimates proved unreliable during peak season.",
-        "translation_zh": "旺季期间，这些预测被证明不可靠。"
+        "background_zh": "物流长期中断让公司难以履约。",
+        "sentence_en": "The transport stoppage was crippling the firm's ability to deliver.",
+        "translation_zh": "运输中断严重削弱了公司的交付能力。"
       },
       "context": {
-        "en": "An unreliable electricity supply makes it hard for businesses to know when they will need backup power.",
-        "zh": "供电不可靠，企业很难判断何时需要启用备用电源。"
+        "en": "The minister described the measures as crippling the economy, saying the damage badly limited its ability to function.",
+        "zh": "部长称这些措施重创经济，表示损害严重妨碍了经济正常运行。"
       }
     },
     {
-      "id": "2026-12-18-18-underinvestment",
-      "date": "2026-12-18",
+      "id": "2026-12-19-18-shrink",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "underinvestment",
-      "meaning_zh": "投资不足",
-      "example": "The grid has suffered from years of underinvestment, with too little capital put into keeping it in working order.",
-      "analysis_zh": "years of 后接名词，后半句指出资本投得太少，正是前缀 under 表达的不足。它说的是资金投入水平，不直接确认某一次故障的起因，也不等于资金使用效率低。",
-      "cloze": "The grid has suffered from years of ______, with too little capital put into keeping it in working order.",
-      "answer": "underinvestment",
+      "expression": "shrink",
+      "meaning_zh": "缩小；萎缩",
+      "example": "The government's new estimate says the economy could shrink by 12 percent this year.",
+      "analysis_zh": "could 后接动词原形，economy 是发生变化的主语，by 指变化幅度。这里用的是不及物含义，不需要再接受影响的宾语；could 和 estimate 一起表明数字是预测，并非已结算结果。",
+      "cloze": "The government's new estimate says the economy could ______ by 12 percent this year.",
+      "answer": "shrink",
       "accepted": [],
-      "hint_zh": "资本投入长期低于需要",
-      "why_zh": "关键线索是「资本投入长期低于需要」。",
+      "hint_zh": "经济规模变小",
+      "why_zh": "关键线索：经济规模变小。",
       "imitation": {
-        "background_zh": "维修预算多年跟不上设施需求。",
-        "sentence_en": "Years of underinvestment left the warehouse in poor condition.",
-        "translation_zh": "多年的投资不足使仓库状况不佳。"
+        "background_zh": "公司预估某产品线库存会下降。",
+        "sentence_en": "Stocks could shrink further if demand remains strong.",
+        "translation_zh": "如果需求保持强劲，库存可能会进一步减少。"
       },
       "context": {
-        "en": "The grid has suffered from years of underinvestment, with too little capital put into keeping it in working order.",
-        "zh": "电网多年来投入不足，用来维持其正常运行的资金太少。"
+        "en": "The government's new estimate says the economy could shrink by 12 percent this year.",
+        "zh": "政府最新估计显示，经济今年可能萎缩百分之十二。"
       }
     },
     {
-      "id": "2026-12-18-19-broadcast",
-      "date": "2026-12-18",
+      "id": "2026-12-19-19-screenings",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "broadcast",
-      "meaning_zh": "播出；转播",
-      "example": "Netflix won the US rights to broadcast the men's tournaments in 2030 and 2034.",
-      "analysis_zh": "rights to 后需要动词原形，宾语 tournaments 指被播出的赛事。这个词强调节目面向观众传播，不表示平台拥有比赛本身；它也不限于无线电视，在这里同样可描述线上播出。",
-      "cloze": "Netflix won the US rights to ______ the men's tournaments in 2030 and 2034.",
-      "answer": "broadcast",
+      "expression": "screenings",
+      "meaning_zh": "电影放映场次",
+      "example": "A trade publication reported that some advance screenings of Dune had been called off in China.",
+      "analysis_zh": "some advance 后接名词复数，后面的片名表明讨论观众看片的安排，而非健康筛查或候选人筛选。advance 指正式上映前，不能根据几场提前放映的变动断言整个上映计划都取消。",
+      "cloze": "A trade publication reported that some advance ______ of Dune had been called off in China.",
+      "answer": "screenings",
       "accepted": [],
-      "hint_zh": "将赛事向观众播送",
-      "why_zh": "关键线索是「将赛事向观众播送」。",
+      "hint_zh": "正式公映前安排的放映场次",
+      "why_zh": "关键线索：正式公映前安排的放映场次。",
       "imitation": {
-        "background_zh": "一个电台决定转播本地决赛。",
-        "sentence_en": "The station will broadcast the final live.",
-        "translation_zh": "电台将现场直播决赛。"
+        "background_zh": "电影节给志愿者安排预映。",
+        "sentence_en": "The festival added two advance screenings for volunteers.",
+        "translation_zh": "电影节为志愿者加开了两场提前放映。"
       },
       "context": {
-        "en": "Netflix won the US rights to broadcast the men's tournaments in 2030 and 2034.",
-        "zh": "Netflix 获得二零三零年和二零三四年男子赛事的美国转播权。"
+        "en": "A trade publication reported that some advance screenings of Dune had been called off in China.",
+        "zh": "一家行业媒体报道，《沙丘》的部分提前放映场次在中国取消。"
       }
     },
     {
-      "id": "2026-12-18-20-aired",
-      "date": "2026-12-18",
+      "id": "2026-12-19-20-outfit",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "aired",
-      "meaning_zh": "播出；播放",
-      "example": "Earlier editions were aired by Fox and Telemundo for US viewers.",
-      "analysis_zh": "were 与 by 引导被动结构，空格用过去分词，后面是播出机构。air 在传媒里可以作动词，与日常名词空气不是一回事；这里是回顾以前的播出安排，而不是承诺未来仍由这些机构播放。",
-      "cloze": "Earlier editions were ______ by Fox and Telemundo for US viewers.",
-      "answer": "aired",
+      "expression": "outfit",
+      "meaning_zh": "一套衣服；装束",
+      "example": "The costume designer said an outfit worn by the main character drew inspiration from a real person's clothing.",
+      "analysis_zh": "an 后接可数名词，worn by the main character 和 costume designer 把语境限定为服装。它这里指搭配在一起的一套衣服，不是单独一件饰品，也不是口语中指某个小组织。",
+      "cloze": "The costume designer said an ______ worn by the main character drew inspiration from a real person's clothing.",
+      "answer": "outfit",
       "accepted": [],
-      "hint_zh": "曾由某个频道播出",
-      "why_zh": "关键线索是「曾由某个频道播出」。",
+      "hint_zh": "人物穿的一整套衣服",
+      "why_zh": "关键线索：人物穿的一整套衣服。",
       "imitation": {
-        "background_zh": "纪录片去年由公共电视频道播放。",
-        "sentence_en": "The documentary was aired on public television last year.",
-        "translation_zh": "这部纪录片去年在公共电视台播出。"
+        "background_zh": "朋友在准备正式活动的穿着。",
+        "sentence_en": "She chose an outfit for the evening reception.",
+        "translation_zh": "她为晚间招待会选了一套衣服。"
       },
       "context": {
-        "en": "Earlier editions were aired by Fox and Telemundo for US viewers.",
-        "zh": "更早几届赛事由福克斯和 Telemundo 面向美国观众播出。"
+        "en": "The costume designer said an outfit worn by the main character drew inspiration from a real person's clothing.",
+        "zh": "服装设计师说，主角穿的一套衣服从真人的着装中获得灵感。"
       }
     },
     {
-      "id": "2026-12-18-21-streaming",
-      "date": "2026-12-18",
+      "id": "2026-12-19-21-protagonist",
+      "date": "2026-12-19",
       "type": "word",
-      "expression": "streaming",
-      "meaning_zh": "流媒体的；在线播放的",
-      "example": "The deal adds another major live event to the streaming service's growing sports catalogue.",
-      "analysis_zh": "空格修饰 service，说明用互联网连续传输节目而非要求观众先下载完整文件。它指交付方式，不意味着内容一定免费；live 是节目是否实时，和 streaming 的概念不能混为一谈。",
-      "cloze": "The deal adds another major live event to the ______ service's growing sports catalogue.",
-      "answer": "streaming",
+      "expression": "protagonist",
+      "meaning_zh": "主角；主人公",
+      "example": "The costume was worn by the film's protagonist, the main figure whose story the audience follows.",
+      "analysis_zh": "所有格 film's 后需名词，同位语明确这是叙事中心的人物。该词指在故事结构中的位置，人物未必正义；也不要混同于 actor，后者是扮演这一角色的演员。",
+      "cloze": "The costume was worn by the film's ______, the main figure whose story the audience follows.",
+      "answer": "protagonist",
       "accepted": [],
-      "hint_zh": "通过互联网连续传送节目",
-      "why_zh": "关键线索是「通过互联网连续传送节目」。",
+      "hint_zh": "故事主要围绕这个角色展开",
+      "why_zh": "关键线索：故事主要围绕这个角色展开。",
       "imitation": {
-        "background_zh": "订阅平台加入了更多纪实内容。",
-        "sentence_en": "The streaming service added more documentaries this month.",
-        "translation_zh": "这家流媒体平台本月增加了更多纪录片。"
+        "background_zh": "读书小组讨论角色的选择。",
+        "sentence_en": "The protagonist changes her mind in the final chapter.",
+        "translation_zh": "主人公在最后一章改变了主意。"
       },
       "context": {
-        "en": "The deal adds another major live event to the streaming service's growing sports catalogue.",
-        "zh": "这宗交易为该流媒体服务不断扩充的体育节目库增添了另一项重大直播赛事。"
+        "en": "The costume was worn by the film's protagonist, the main figure whose story the audience follows.",
+        "zh": "这套服装由电影主角穿戴，观众跟随他的故事展开情节。"
       }
     }
   ],
   "passages": [
     {
-      "id": "2026-12-18-p1",
-      "date": "2026-12-18",
-      "title": "Congress votes on public records",
-      "body": "Members of Congress voted {{2026-12-18-01-overwhelmingly}} in favour of the disclosure bill, clearing the required threshold by a wide margin. The president argued that the disclosure measure was {{2026-12-18-02-unconstitutional}}, claiming it conflicted with the country's basic law. The administration said it would {{2026-12-18-03-challenge}} the law in court instead of accepting its validity."
+      "id": "2026-12-19-p1",
+      "date": "2026-12-19",
+      "title": "Federal and state court proceedings",
+      "body": "A federal court {{2026-12-19-01-sentenced}} the defendant to 35 years in prison. The defendant had already {{2026-12-19-02-pleaded}} guilty in the federal case before the court imposed the prison term. A {{2026-12-19-03-separate}} state trial is still scheduled, so the federal sentence does not end every proceeding."
     },
     {
-      "id": "2026-12-18-p2",
-      "date": "2026-12-18",
-      "title": "Questions for a cabinet official",
-      "body": "The Senate panel questioned the commerce secretary about his {{2026-12-18-04-handling}} of chip export oversight. Several senators were {{2026-12-18-05-scathing}} in their criticism, questioning the department's judgment in unusually harsh terms. One issue was whether officials had moved {{2026-12-18-06-quickly}} enough when considering restrictions on a company."
+      "id": "2026-12-19-p2",
+      "date": "2026-12-19",
+      "title": "How France got a budget through",
+      "body": "After {{2026-12-19-04-surviving}} repeated no-confidence votes, the French government remained in office long enough to get a budget through. Last-minute {{2026-12-19-05-concessions}} on state pensions helped secure the budget by giving some ground to opponents. The budget depends heavily on higher taxes to {{2026-12-19-06-tame}} the deficit and keep it from growing unchecked."
     },
     {
-      "id": "2026-12-18-p3",
-      "date": "2026-12-18",
-      "title": "Rail service disruption",
-      "body": "Rail services on the route were {{2026-12-18-07-suspended}}, leaving trains unable to use it for the time being. The bridge provides a rail {{2026-12-18-08-crossing}} between the peninsula and the mainland region. The link is a {{2026-12-18-09-flagship}} infrastructure project, one of the government's most prominent transport developments."
+      "id": "2026-12-19-p3",
+      "date": "2026-12-19",
+      "title": "Washington reviews chip shipments",
+      "body": "Washington added 47 foreign companies to a list that subjects them to trade {{2026-12-19-07-restrictions}} rather than merely offering a warning. Officials are {{2026-12-19-08-scrambling}} to tighten oversight, trying to respond quickly to concerns about exports. Senators subjected officials' enforcement decisions to close {{2026-12-19-09-scrutiny}}, examining how earlier rules had been applied."
     },
     {
-      "id": "2026-12-18-p4",
-      "date": "2026-12-18",
-      "title": "Monetary policy in Japan",
-      "body": "Japan's central bank {{2026-12-18-10-raised}} its policy rate, taking it up to 1.5 percent. The decision left borrowing costs at their {{2026-12-18-11-highest}} policy-rate level in more than thirty years. Japan had not had a policy rate at that level for several {{2026-12-18-12-decades}}, a period measured in tens of years."
+      "id": "2026-12-19-p4",
+      "date": "2026-12-19",
+      "title": "A Catalan politician steps away",
+      "body": "Puigdemont {{2026-12-19-10-fled}} Spain in 2017, leaving the country after the disputed independence vote. The earlier dispute centred on an independence {{2026-12-19-11-referendum}}, a question put directly to voters. He was able to return under an {{2026-12-19-12-amnesty}} law that offered relief for certain past acts."
     },
     {
-      "id": "2026-12-18-p5",
-      "date": "2026-12-18",
-      "title": "A difficult quarter for Nike",
-      "body": "Nike's quarterly sales {{2026-12-18-13-dropped}} by 11 percent from a year earlier. Investors are still waiting for the promised business {{2026-12-18-14-turnaround}} after a prolonged period of weak sales. The {{2026-12-18-15-beleaguered}} sportswear firm is coping with lower sales and pressure from rivals at the same time."
+      "id": "2026-12-19-p5",
+      "date": "2026-12-19",
+      "title": "The status of a refugee group",
+      "body": "The reported proposal concerned people who had not {{2026-12-19-13-acquired}} permanent residency. The secretary of state said some people could be {{2026-12-19-14-deported}}, meaning they might be ordered to leave the country. The department said some of those who had arrived had not {{2026-12-19-15-qualified}} for green cards."
     },
     {
-      "id": "2026-12-18-p6",
-      "date": "2026-12-18",
-      "title": "When the lights go out",
-      "body": "Nigeria experienced a {{2026-12-18-16-nationwide}} blackout rather than a fault confined to one city. An {{2026-12-18-17-unreliable}} electricity supply makes it hard for businesses to know when they will need backup power. The grid has suffered from years of {{2026-12-18-18-underinvestment}}, with too little capital put into keeping it in working order."
+      "id": "2026-12-19-p6",
+      "date": "2026-12-19",
+      "title": "Cuba revises its economic outlook",
+      "body": "Cuba's economy minister blamed a fuel {{2026-12-19-16-blockade}} that, in his account, kept much of the imported oil from reaching the country. The minister described the measures as {{2026-12-19-17-crippling}} the economy, saying the damage badly limited its ability to function. The government's new estimate says the economy could {{2026-12-19-18-shrink}} by 12 percent this year."
     },
     {
-      "id": "2026-12-18-p7",
-      "date": "2026-12-18",
-      "title": "Future World Cups on Netflix",
-      "body": "Netflix won the US rights to {{2026-12-18-19-broadcast}} the men's tournaments in 2030 and 2034. Earlier editions were {{2026-12-18-20-aired}} by Fox and Telemundo for US viewers. The deal adds another major live event to the {{2026-12-18-21-streaming}} service's growing sports catalogue."
+      "id": "2026-12-19-p7",
+      "date": "2026-12-19",
+      "title": "A change to the cinema schedule",
+      "body": "A trade publication reported that some advance {{2026-12-19-19-screenings}} of Dune had been called off in China. The costume designer said an {{2026-12-19-20-outfit}} worn by the main character drew inspiration from a real person's clothing. The costume was worn by the film's {{2026-12-19-21-protagonist}}, the main figure whose story the audience follows."
     }
   ]
 }
