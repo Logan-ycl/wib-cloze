@@ -9,6 +9,8 @@ const E=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;'
 const norm=value=>String(value||'').trim().toLowerCase().replace(/[’‘]/g,"'").replace(/[.,!?;:]+$/,'').replace(/\s+/g,' ');
 const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Singapore',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const addDays=(str,n)=>{const date=new Date(str+'T12:00:00Z');date.setUTCDate(date.getUTCDate()+n);return date.toISOString().slice(0,10);};
+const yesterdayOnly=()=>today()>='2026-12-21';
+let explicitReview=false;
 let visibleHintClicks={};
 let edition=null,items=[],passages=[],progress={records:{},read:{}},session=[],idx=0,feedback=null,hints={},answers={},tab='quiz';
 let work={day:today(),session:[],idx:0,entries:{},drafts:{},notes:{}};
@@ -118,16 +120,24 @@ function orderedGroups(ids){
   return b.date.localeCompare(a.date)||rank(a)-rank(b)||a.id.localeCompare(b.id);
  }).map(p=>p.id);
 }
+function yesterdayGroups(){
+ const target=addDays(today(),-1);
+ if(edition?.date!==target)return [];
+ const groups=passages.filter(p=>p.date===target&&!p.archive_only);
+ return groups.length===7?groups.map(p=>p.id):[];
+}
 function dueGroups(){
+ if(yesterdayOnly())return yesterdayGroups();
  if(GUEST)return passages.filter(p=>p.date===edition?.date&&!p.archive_only).map(p=>p.id);
  return orderedGroups(items.filter(isDue).map(x=>x.id));
 }
 function refreshPracticeQueue(keepChecked=true){
+ explicitReview=false;
  const old=[...work.session],position=Math.max(0,Number(work.idx)||0);
  const due=dueGroups(),dueSet=new Set(due);
- const checkedToday=keepChecked?passages.filter(p=>
+ const checkedToday=keepChecked?passages.filter(p=>(!yesterdayOnly()||dueSet.has(p.id))&&(
   Object.keys(work.entries[today()+'|'+p.id]?.feedback||{}).length>0
-  ||idsInPassage(p).some(reviewedToday)).map(p=>p.id):[];
+  ||idsInPassage(p).some(reviewedToday))).map(p=>p.id):[];
  const checkedSet=new Set(checkedToday);
  const retained=old.filter(id=>dueSet.has(id)||checkedSet.has(id));
  // Keep today's completed passages available after reload. Also recover passages
@@ -321,10 +331,11 @@ function quizHeading(title, items){
  return '<h3 class="snippet-title">'+E(heading)+'</h3>';
 }
 function renderQuiz(){
- const el=$('quiz');
- if(edition&&$('edition-label'))$('edition-label').textContent='邮件日期：'+edition.date+' · 统一检查已填写的空，提示逐字增加';
+ const el=$('quiz'),strict=yesterdayOnly()&&!explicitReview, target=addDays(today(),-1);
+ $('quiz-heading').textContent=explicitReview?'错题复习':'今日填空';
+ if(edition&&$('edition-label'))$('edition-label').textContent=explicitReview?'从错题本打开 · 历史练习':strict?'目标期号：'+target:'邮件日期：'+edition.date+' · 统一检查已填写的空，提示逐字增加';
  if(!session.length){
-  el.innerHTML='<div class="box"><h3>今日暂无到期练习</h3><p>新一期内容会在次日出题，错题按复习计划再次出现。</p></div>';
+  el.innerHTML=strict?'<div class="box"><h3>昨日七则暂未上线</h3><p>仅显示前一天的完整七则，不用旧题替补。历史错题仍可在错题本查看。</p></div>':'<div class="box"><h3>今日暂无到期练习</h3><p>新一期内容会在次日出题，错题按复习计划再次出现。</p></div>';
   return;
  }
  if(idx>=session.length){
@@ -336,7 +347,7 @@ function renderQuiz(){
  }
  const p=passageById(session[idx]);
  if(!p){idx++;renderQuiz();return;}
- if(!GUEST&&!idsInPassage(p).some(id=>isDue(itemById(id))||reviewedToday(id))&&
+ if(!strict&&!GUEST&&!idsInPassage(p).some(id=>isDue(itemById(id))||reviewedToday(id))&&
     !Object.keys(work.entries[today()+'|'+p.id]?.feedback||{}).length){
   session.splice(idx,1);work.session=[...session];work.idx=idx;saveWork();
   renderQuiz();return;
@@ -417,11 +428,12 @@ function offerScreenshotRecovery(){
   qp.delete('recover');
   const suffix=qp.toString();
   try{window.history.replaceState(null,'',window.location.pathname+(suffix?'?'+suffix:'')+window.location.hash)}catch{}
-  nav('quiz');
+  explicitReview=true;nav('quiz');
   notice('已恢复 '+restored+' 道答题并验证本机存储成功。明日（11月15日）安排复习。你可以刷新页面确认记录仍在。');
  };
 }
 function startForGroups(groupIds){
+ explicitReview=true;
  // Revisiting a group must never erase checked answers or unsubmitted drafts.
  session=[...new Set(groupIds)];idx=0;
  work.session=[...session];work.idx=0;saveWork();nav('quiz');
@@ -582,7 +594,10 @@ window.addEventListener('brieflab:cloud-updated',()=>{
   prepareNotes();renderPersonalNotes();labelDue();nav(tab);
  }catch(error){notice('云端数据已保存，但本页刷新学习记录失败：'+error.message);}
 });
-document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>nav(b.dataset.tab));
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{
+ if(b.dataset.tab==='quiz'&&explicitReview){refreshPracticeQueue();saveWork();}
+ nav(b.dataset.tab);
+});
 
 // Share only the selected day's learning outcomes; never publish browser records to GitHub.
 $('copy-mistakes').onclick=async()=>{
