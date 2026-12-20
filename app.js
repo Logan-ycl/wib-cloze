@@ -153,7 +153,7 @@ function refreshPracticeQueue(keepChecked=true){
  const oldFront=passageById(old[0])?.date||'';
  const newFront=passageById(session[0])?.date||'';
  const newerEditionArrived=Boolean(old.length&&session.length&&newFront>oldFront);
- const wasFinished=old.length>0&&position>=old.length;
+ const wasFinished=old.length>0&&position>=old.length&&(!yesterdayOnly()||old.every(id=>dueSet.has(id)));
  // New editions and this one-time order upgrade open at the newest passage.
  // Saved answers, hints, and spaced-repetition records are unchanged.
  const orderingChanged=work.orderVersion!=='newest-first-20261118';

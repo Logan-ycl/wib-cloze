@@ -84,7 +84,9 @@ const queued=vm.createContext({
  passageById:id=>[prior,future,...requested].find(p=>p.id===id)
 });
 vm.runInContext(src.slice(queueStart,queueEnd)+'\nthis.check={dueGroups,refreshPracticeQueue};',queued);
+work.idx=1;
 queued.check.refreshPracticeQueue();
+assert.equal(queued.idx,0,'An old completed session does not mark today finished');
 assert.deepEqual(Array.from(queued.session),requested.map(p=>p.id));
 assert(work.entries['2026-12-21|past'].feedback.past,'Historical feedback must survive');
 queued.edition={date:'2026-12-19'};
