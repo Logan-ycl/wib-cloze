@@ -69,30 +69,32 @@ assert(cloud.includes('orderVersion:preferred.orderVersion'),
   'Cloud merge must preserve session ordering metadata');
 console.log('Spaced review regression OK: 3/7/14/30/60 days, next-day retry, same-day restore, cloud merge.');
 
-// Starting December 21, Today's Practice is exactly yesterday's seven,
-// even when another device saved older checked or due passages.
-const queueStart=src.indexOf('function yesterdayGroups(');
+// Today's Practice chooses exactly the newest complete issue through yesterday.
+const queueStart=src.indexOf('function latestCompleteGroups(');
 const queueEnd=src.indexOf('function labelDue(',queueStart);
 assert(queueStart>=0&&queueEnd>queueStart);
-const requested=Array.from({length:7},(_,i)=>({id:'new-'+i,date:'2026-12-20'}));
-const prior={id:'past',date:'2026-12-19'},future={id:'today',date:'2026-12-21'};
-const work={session:['past'],entries:{'2026-12-21|past':{feedback:{past:true}}}};
+const issue=(date,count=7)=>Array.from({length:count},(_,i)=>({id:date+'-'+i,date}));
+const requested=issue('2026-12-20'),prior=issue('2026-12-19'),older=issue('2026-12-18'),future=issue('2026-12-21');
+const oldId=older[0].id,key='2026-12-21|'+oldId;
+const work={session:[oldId],idx:1,entries:{[key]:{feedback:{[oldId]:true}}}};
 const queued=vm.createContext({
  today:()=> '2026-12-21',addDays,yesterdayOnly:()=>true,GUEST:false,
- edition:{date:'2026-12-20'}, passages:[future,...requested,prior], work,
- explicitReview:false,session:[],idx:0,idsInPassage:p=>[p.id],reviewedToday:id=>id==='past',
- passageById:id=>[prior,future,...requested].find(p=>p.id===id)
+ edition:{date:'2026-12-20'}, passages:[...older,...future,...requested,...prior], work,
+ explicitReview:false,session:[],idx:0,idsInPassage:p=>[p.id],reviewedToday:id=>id===oldId,
+ passageById:id=>[...older,...future,...requested,...prior].find(p=>p.id===id)
 });
 vm.runInContext(src.slice(queueStart,queueEnd)+'\nthis.check={dueGroups,refreshPracticeQueue};',queued);
-work.idx=1;
+const ids=passages=>passages.map(p=>p.id);
 queued.check.refreshPracticeQueue();
-assert.equal(queued.idx,0,'An old completed session does not mark today finished');
-assert.deepEqual(Array.from(queued.session),requested.map(p=>p.id));
-assert(work.entries['2026-12-21|past'].feedback.past,'Historical feedback must survive');
+assert.equal(queued.idx,0,'A completed old session does not finish today’s edition');
+assert.deepEqual(Array.from(queued.session),ids(requested));
+assert(work.entries[key].feedback[oldId],'Historical feedback must survive');
 queued.edition={date:'2026-12-19'};
+queued.passages=[...older,...future,...prior];
 queued.check.refreshPracticeQueue();
-assert.equal(queued.session.length,0,'Missing yesterday is not replaced by an older edition');
-queued.edition={date:'2026-12-20'};
-queued.passages=requested.slice(0,6);
-assert.equal(queued.check.dueGroups().length,0,'An incomplete edition is not displayed');
-console.log('Yesterday-only practice OK: seven in order, no fallback, saved history intact.');
+assert.deepEqual(Array.from(queued.session),ids(prior),'Missing yesterday falls back to the newest complete edition');
+queued.passages=[...requested.slice(0,6),...older,...future,...prior];
+assert.deepEqual(Array.from(queued.check.dueGroups()),ids(prior),'An incomplete edition never replaces a complete one');
+queued.passages=[...future,...requested.slice(0,6),...prior.slice(0,3),...older];
+assert.deepEqual(Array.from(queued.check.dueGroups()),ids(older),'Keep looking back through multiple incomplete dates');
+console.log('Latest complete issue OK: yesterday first, fallback without mixing, history intact.');

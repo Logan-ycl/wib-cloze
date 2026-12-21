@@ -120,14 +120,18 @@ function orderedGroups(ids){
   return b.date.localeCompare(a.date)||rank(a)-rank(b)||a.id.localeCompare(b.id);
  }).map(p=>p.id);
 }
-function yesterdayGroups(){
- const target=addDays(today(),-1);
- if(edition?.date!==target)return [];
- const groups=passages.filter(p=>p.date===target&&!p.archive_only);
- return groups.length===7?groups.map(p=>p.id):[];
+function latestCompleteGroups(){
+ const target=addDays(today(),-1),byDate=new Map();
+ for(const p of passages){
+  if(!p.date||p.date>target||p.archive_only)continue;
+  if(!byDate.has(p.date))byDate.set(p.date,[]);
+  byDate.get(p.date).push(p.id);
+ }
+ const date=[...byDate.keys()].sort().reverse().find(day=>byDate.get(day).length===7);
+ return date?byDate.get(date):[];
 }
 function dueGroups(){
- if(yesterdayOnly())return yesterdayGroups();
+ if(yesterdayOnly())return latestCompleteGroups();
  if(GUEST)return passages.filter(p=>p.date===edition?.date&&!p.archive_only).map(p=>p.id);
  return orderedGroups(items.filter(isDue).map(x=>x.id));
 }
@@ -333,9 +337,12 @@ function quizHeading(title, items){
 function renderQuiz(){
  const el=$('quiz'),strict=yesterdayOnly()&&!explicitReview, target=addDays(today(),-1);
  $('quiz-heading').textContent=explicitReview?'错题复习':'今日填空';
- if(edition&&$('edition-label'))$('edition-label').textContent=explicitReview?'从错题本打开 · 历史练习':strict?'目标期号：'+target:'邮件日期：'+edition.date+' · 统一检查已填写的空，提示逐字增加';
+ const shownDate=passageById(session[0])?.date;
+ if(edition&&$('edition-label'))$('edition-label').textContent=explicitReview?'从错题本打开 · 历史练习':strict
+  ?(shownDate?'邮件日期：'+shownDate+(shownDate===target?'':' · 昨日未有完整七则，沿用最近一期'):'暂无完整期号')
+  :'邮件日期：'+edition.date+' · 统一检查已填写的空，提示逐字增加';
  if(!session.length){
-  el.innerHTML=strict?'<div class="box"><h3>昨日七则暂未上线</h3><p>仅显示前一天的完整七则，不用旧题替补。历史错题仍可在错题本查看。</p></div>':'<div class="box"><h3>今日暂无到期练习</h3><p>新一期内容会在次日出题，错题按复习计划再次出现。</p></div>';
+  el.innerHTML=strict?'<div class="box"><h3>题库暂无完整七则</h3><p>发布完整一期后会在这里显示。历史错题仍可在错题本查看。</p></div>':'<div class="box"><h3>今日暂无到期练习</h3><p>新一期内容会在次日出题，错题按复习计划再次出现。</p></div>';
   return;
  }
  if(idx>=session.length){
