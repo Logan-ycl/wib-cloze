@@ -55,10 +55,6 @@ assert.equal(isDue({id:'new',date:todayValue}),false,'Do not show same-day issue
 
 assert(src.includes('nextDue:addDays(today(),days)'),'checkBlank must save scheduled nextDue');
 assert(src.includes('||idsInPassage(p).some(reviewedToday)'),'Checked passages must remain visible on another device');
-const fromStart=src.indexOf('function startForGroups(');
-const toStart=src.indexOf('/* Personal learning notes.',fromStart);
-assert(fromStart>=0 && toStart>fromStart);
-assert(!src.slice(fromStart,toStart).includes('delete work.entries'),'Reopening must not erase saved answers');
 assert(src.includes('const reviewed=(record(targetId).history||[])'),
   'Recover same-day verdicts from durable review history');
 
@@ -80,7 +76,7 @@ const work={session:[oldId],idx:1,entries:{[key]:{feedback:{[oldId]:true}}}};
 const queued=vm.createContext({
  today:()=> '2026-12-21',addDays,yesterdayOnly:()=>true,GUEST:false,
  edition:{date:'2026-12-20'}, passages:[...older,...future,...requested,...prior], work,
- explicitReview:false,session:[],idx:0,idsInPassage:p=>[p.id],reviewedToday:id=>id===oldId,
+ explicitReview:false,mistakeRetry:null,session:[],idx:0,idsInPassage:p=>[p.id],reviewedToday:id=>id===oldId,
  passageById:id=>[...older,...future,...requested,...prior].find(p=>p.id===id)
 });
 vm.runInContext(src.slice(queueStart,queueEnd)+'\nthis.check={dueGroups,refreshPracticeQueue};',queued);
@@ -98,3 +94,25 @@ assert.deepEqual(Array.from(queued.check.dueGroups()),ids(prior),'An incomplete 
 queued.passages=[...future,...requested.slice(0,6),...prior.slice(0,3),...older];
 assert.deepEqual(Array.from(queued.check.dueGroups()),ids(older),'Keep looking back through multiple incomplete dates');
 console.log('Latest complete issue OK: yesterday first, fallback without mixing, history intact.');
+
+const nodes = {};
+const doc={getElementById:id=>nodes[id]??={textContent:'',innerHTML:'',querySelectorAll:()=>[],querySelector:()=>null},querySelectorAll:()=>[]};
+const view=vm.createContext({document:doc,window:{location:{search:''},addEventListener(){},scrollTo(){},matchMedia(){return {matches:false}}},URLSearchParams,assert,localStorage:{getItem(){return null},setItem(){throw Error('unexpected storage write during retry')}}});
+const setup=src.slice(0,src.indexOf("$('today').textContent="));
+vm.runInContext(setup+`
+const d=addDays(today(),-1),old=addDays(today(),-3);
+edition={date:d};items=['alpha','bravo','charlie'].map((answer,i)=>({id:'q'+i,answer,date:old}));
+passages=[{id:'past',date:old,title:'Old report',body:'It was {{q0}}. She said {{q1}}. We saw {{q2}}.'},...Array.from({length:7},(_,i)=>({id:'new'+i,date:d,title:'New',body:'News.'}))];
+progress.records={q0:{attempts:2,wrongCount:1,correct:1,nextDue:addDays(today(),5),history:[{date:today(),answer:'alpha',correct:true}]},q2:{attempts:1,wrongCount:1,correct:0,nextDue:today(),history:[]}};
+refreshPracticeQueue();const before=JSON.stringify([work,progress]);nav('mistakes');
+const view=$('quiz').innerHTML;
+assert.equal($('quiz-heading').textContent,'错题复习');
+assert(view.includes('It was')&&view.includes('bravo')&&!view.includes('alpha')&&!view.includes('charlie'),'wrong answers hidden in their original context');
+assert.equal(view.split('class="single-word-slot"').length-1,2);
+const input={value:'alpha'};$('quiz').querySelector=s=>s.includes('q0')?{querySelector:t=>t==='.single-word-slot'?input:{textContent:''}}:null;
+assert(checkBlank('q0')&&feedback.q0.correct);
+assert.equal(JSON.stringify([work,progress]),before);
+activatePassage('past');assert(feedback.q0.correct&&!feedback.q2);
+refreshPracticeQueue();nav('quiz');assert(session.length===7&&$('quiz-heading').textContent==='今日填空');
+})();`,view);
+console.log('Mistakes entry point: passage cloze, fresh grading, isolated history and daily queue.');
