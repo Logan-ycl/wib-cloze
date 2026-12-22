@@ -11,6 +11,7 @@ const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Singapore',year:
 const addDays=(str,n)=>{const date=new Date(str+'T12:00:00Z');date.setUTCDate(date.getUTCDate()+n);return date.toISOString().slice(0,10);};
 const yesterdayOnly=()=>today()>='2026-12-21';
 let explicitReview=false;
+let mistakeRetry=null; // A fresh, isolated replay; never overwrites the original attempt.
 let visibleHintClicks={};
 let edition=null,items=[],passages=[],progress={records:{},read:{}},session=[],idx=0,feedback=null,hints={},answers={},tab='quiz';
 let work={day:today(),session:[],idx:0,entries:{},drafts:{},notes:{}};
@@ -47,6 +48,10 @@ const saveWork=(changedItemId=null)=>{
 };
 function activatePassage(id){
  visibleHintClicks={};
+ if(mistakeRetry){
+  const entry=mistakeRetry.entries[id]||={answers:{},hints:{},feedback:{}};
+  ({answers,hints,feedback}=entry);return;
+ }
  const k=work.day+'|'+id;
  const current=work.entries[k]||{};
  const entry={answers:{...(current.answers||{})},hints:{...(current.hints||{})},feedback:{...(current.feedback||{})},fieldUpdatedAt:{...(current.fieldUpdatedAt||{})},updatedAt:current.updatedAt||''};
@@ -66,7 +71,7 @@ function activatePassage(id){
 }
 function moveTo(position){
  idx=Math.max(0,Math.min(position,session.length));
- work.idx=idx;saveWork();renderQuiz();window.scrollTo(0,0);
+ if(!mistakeRetry){work.idx=idx;saveWork();}renderQuiz();window.scrollTo(0,0);
 }
 if(!GUEST){
  try{
@@ -136,7 +141,7 @@ function dueGroups(){
  return orderedGroups(items.filter(isDue).map(x=>x.id));
 }
 function refreshPracticeQueue(keepChecked=true){
- explicitReview=false;
+ explicitReview=false;mistakeRetry=null;
  const old=[...work.session],position=Math.max(0,Number(work.idx)||0);
  const due=dueGroups(),dueSet=new Set(due);
  const checkedToday=keepChecked?passages.filter(p=>(!yesterdayOnly()||dueSet.has(p.id))&&(
@@ -173,7 +178,7 @@ function labelDue(){
 }
 function nav(next){
  tab=next;
- document.querySelectorAll('[data-tab]').forEach(btn=>btn.classList.toggle('active',btn.dataset.tab===next));
+ document.querySelectorAll('[data-tab]').forEach(btn=>btn.classList.toggle('active',btn.dataset.tab===(next==='quiz'&&mistakeRetry?'mistakes':next)));
  document.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!=='panel-'+next);
  if(next==='quiz')renderQuiz();
  if(next==='mistakes')renderMistakes();
@@ -191,7 +196,7 @@ function renderPassage(p){
    n++;
    const result=feedback?.[id];
    // Keep the full news passage as context, but only quiz expressions due today.
-   if(!GUEST&&record(id).attempts&&!isDue(item)&&!result){
+   if((mistakeRetry&&!mistakeRetry.targets.has(id))||(!mistakeRetry&&!GUEST&&record(id).attempts&&!isDue(item)&&!result)){
     const history=record(id).history||[];
     const last=history[history.length-1];
     const mastered=last?.correct&&(last.hintCount||0)<=2;
@@ -219,7 +224,7 @@ function attachNavigation(){
  const root=$('quiz');
  root.querySelectorAll('.gap-hint').forEach(btn=>btn.onclick=()=>giveHint(btn.dataset.item));
  root.querySelectorAll('.single-word-slot').forEach(field=>{
-  field.addEventListener('input',()=>{answers[field.dataset.item]=field.value;saveWork(field.dataset.item);});
+  field.addEventListener('input',()=>{answers[field.dataset.item]=field.value;if(!mistakeRetry)saveWork(field.dataset.item);});
   field.addEventListener('keydown',event=>{
    if(event.key==='Enter'){event.preventDefault();checkAll();}
   });
@@ -242,7 +247,7 @@ function giveHint(id){
   visibleHintClicks[id]=revealed;
   // Retain prior usage for historical answers; never count an unproductive click.
   hints[id]=Math.max(Math.min(Number(hints[id])||0,maxVisible),revealed);
-  saveWork(id);
+  if(!mistakeRetry)saveWork(id);
   if(limitMessage)limitMessage.textContent='';
  }else{
   // A small, repeatable shake acknowledges the cap without affecting scoring.
@@ -264,10 +269,11 @@ function renderImitation(item){
 }
 function showAnswers(p){
  const ids=idsInPassage(p),checked=ids.filter(id=>feedback?.[id]);
+ const total=mistakeRetry?ids.filter(id=>mistakeRetry.targets.has(id)).length:ids.length;
  if(!checked.length)return '';
  const independentlyCorrect=checked.filter(id=>feedback[id].correct&&feedback[id].hintCount<=2).length;
  return '<section class="feedback review-panel" aria-label="答题结果">'
-  +'<div class="review-heading"><h3>已检查 '+checked.length+' / '+ids.length+' 空 · 计入正确 '+independentlyCorrect+' 处</h3>'
+  +'<div class="review-heading"><h3>已检查 '+checked.length+' / '+total+' 空 · '+(mistakeRetry?'独立答对 ':'计入正确 ')+independentlyCorrect+' 处</h3>'
   +'</div>'
   +checked.map(id=>{
    const x=itemById(id),v=feedback[id],i=ids.indexOf(id)+1;
@@ -318,12 +324,12 @@ function checkBlank(id){
  const days=independent?REVIEW_INTERVALS[Math.min(streak-1,REVIEW_INTERVALS.length-1)]:1;
  answers[id]=answer;
  feedback[id]={answer,correct,hintCount};
- saveWork(id);
- if(!GUEST)progress.records[id]={...old,attempts:old.attempts+1,correct:old.correct+(independent?1:0),
+ if(!mistakeRetry)saveWork(id);
+ if(!GUEST&&!mistakeRetry)progress.records[id]={...old,attempts:old.attempts+1,correct:old.correct+(independent?1:0),
   wrongCount:old.wrongCount+(correct?0:1),hintAssisted:(old.hintAssisted||0)+(correct&&hintCount?1:0),
   streak,nextDue:addDays(today(),days),lastReviewed:today(),lastReviewedAt:new Date().toISOString(),
   history:[...(old.history||[]).slice(-49),{date:today(),answer,correct,hintCount,attemptId:crypto.randomUUID(),at:new Date().toISOString()}]};
- save();
+ if(!mistakeRetry)save();
  const n=idsInPassage(passageById(session[idx])).indexOf(id)+1;
  group.outerHTML='<span class="completed-answer '+(correct?'is-correct':'is-wrong')+'"><sup>'+n+'</sup> '+E(item.answer)+'</span>';
  updateResults();
@@ -338,7 +344,7 @@ function renderQuiz(){
  const el=$('quiz'),strict=yesterdayOnly()&&!explicitReview, target=addDays(today(),-1);
  $('quiz-heading').textContent=explicitReview?'错题复习':'今日填空';
  const shownDate=passageById(session[0])?.date;
- if(edition&&$('edition-label'))$('edition-label').textContent=explicitReview?'从错题本打开 · 历史练习':strict
+ if(edition&&$('edition-label'))$('edition-label').textContent=mistakeRetry?'保留完整原段 · 只重填曾答错的空':explicitReview?'从错题本打开 · 历史练习':strict
   ?(shownDate?'邮件日期：'+shownDate+(shownDate===target?'':' · 昨日未有完整七则，沿用最近一期'):'暂无完整期号')
   :'邮件日期：'+edition.date+' · 统一检查已填写的空，提示逐字增加';
  if(!session.length){
@@ -354,15 +360,15 @@ function renderQuiz(){
  }
  const p=passageById(session[idx]);
  if(!p){idx++;renderQuiz();return;}
- if(!strict&&!GUEST&&!idsInPassage(p).some(id=>isDue(itemById(id))||reviewedToday(id))&&
+ if(!explicitReview&&!strict&&!GUEST&&!idsInPassage(p).some(id=>isDue(itemById(id))||reviewedToday(id))&&
     !Object.keys(work.entries[today()+'|'+p.id]?.feedback||{}).length){
   session.splice(idx,1);work.session=[...session];work.idx=idx;saveWork();
   renderQuiz();return;
  }
  activatePassage(p.id);
  const blanks=idsInPassage(p);
- const dueBlanks=GUEST?blanks:blanks.filter(id=>!record(id).attempts||isDue(itemById(id)));
- el.innerHTML='<div class="box"><div class="snippet-header"><div class="snippet-meta"><span class="eyebrow">SNIPPET '+(idx+1)+' / '+session.length+'</span><span class="muted">'+E(p.date)+' · '+dueBlanks.length+' / '+blanks.length+' 处到期填空</span></div>'
+ const dueBlanks=mistakeRetry?blanks.filter(id=>mistakeRetry.targets.has(id)):GUEST?blanks:blanks.filter(id=>!record(id).attempts||isDue(itemById(id)));
+ el.innerHTML='<div class="box"><div class="snippet-header"><div class="snippet-meta"><span class="eyebrow">SNIPPET '+(idx+1)+' / '+session.length+'</span><span class="muted">'+E(p.date)+' · '+dueBlanks.length+' / '+blanks.length+(mistakeRetry?' 处错题重填':' 处到期填空')+'</span></div>'
   +'<div class="snippet-controls" role="group" aria-label="检查与翻篇"><button type="button" class="btn" id="check-all">检查对错</button><button type="button" class="btn secondary" id="previous" '+(idx===0?'disabled':'')+'>上一篇</button><button type="button" class="btn secondary" id="next">'+(idx===session.length-1?'完成本轮':'下一篇')+'</button></div></div>'
   +quizHeading(p.title,blanks.map(itemById))
   +'<div class="passage-wrap">'+renderPassage(p)+'</div>'
@@ -438,12 +444,6 @@ function offerScreenshotRecovery(){
   explicitReview=true;nav('quiz');
   notice('已恢复 '+restored+' 道答题并验证本机存储成功。明日（11月15日）安排复习。你可以刷新页面确认记录仍在。');
  };
-}
-function startForGroups(groupIds){
- explicitReview=true;
- // Revisiting a group must never erase checked answers or unsubmitted drafts.
- session=[...new Set(groupIds)];idx=0;
- work.session=[...session];work.idx=0;saveWork();nav('quiz');
 }
 
 /* Personal learning notes. Dates use Singapore calendar; old drafts remain archived. */
@@ -524,25 +524,17 @@ function initPersonalNotes(){
  renderPersonalNotes();
 }
 function renderMistakes(){
- if(GUEST){$('mistakes').innerHTML='<div class="box">访客模式不保留错题。</div>';return;}
- const usable=new Set(passages.flatMap(idsInPassage));
- const archived=items.filter(x=>record(x.id).wrongCount>0&&!usable.has(x.id));
- const missed=items.filter(x=>record(x.id).wrongCount>0&&usable.has(x.id)).sort((a,b)=>(record(a.id).nextDue||'').localeCompare(record(b.id).nextDue||''));
  const holder=$('mistakes');
- if(!missed.length&&!archived.length){holder.innerHTML='<div class="box">错题本为空。每一处错误都会被独立记录。</div>';return;}
- const groups=orderedGroups(missed.map(x=>x.id));
- holder.innerHTML='<div class="box"><p class="muted">共 '+missed.length+' 处曾经填错的表达，涉及 '+groups.length+' 组新闻语境。复习时会重新呈现整段。</p>'
-  +missed.map(x=>'<div class="mistake"><div><b>'+E(x.expression)+'</b><div class="muted">'+E(x.meaning_zh)+'</div><button class="reset-one" data-item="'+E(x.id)+'">撤销误判并重做</button></div><div class="muted">错 '+record(x.id).wrongCount+' 次<br>下次 '+E(record(x.id).nextDue||'待安排')+'</div></div>').join('')
-  +(groups.length?'<div class="actions"><button class="btn" id="review-all">复习全部错题段落</button></div>':'')
-  +(archived.length?'<div class="muted" style="margin-top:20px">旧版记录保留（原多词填空已停用）：'+archived.map(x=>E(x.expression)).join('、')+'</div>':'')+'</div>';
- const review=$('review-all');if(review)review.onclick=()=>startForGroups(groups);
- holder.querySelectorAll('.reset-one').forEach(btn=>btn.onclick=()=>{
-  const id=btn.getAttribute('data-item');
-  const p=passages.find(p=>idsInPassage(p).includes(id));
-  if(!p)return;
-  if(!confirm('撤销这处表达的判题记录，并重新练习该新闻段落？'))return;
-  delete progress.records[id];save();labelDue();startForGroups([p.id]);
- });
+ if(GUEST){holder.innerHTML='<div class="box">访客模式不保留错题。</div>';return;}
+ const usable=new Set(passages.flatMap(idsInPassage));
+ const missed=items.filter(x=>record(x.id).wrongCount>0);
+ const targets=new Set(missed.filter(x=>usable.has(x.id)).map(x=>x.id));
+ const groups=orderedGroups(targets);
+ if(groups.length){
+  mistakeRetry={targets,entries:{}};
+  explicitReview=true;session=groups;idx=0;nav('quiz');return;
+ }
+ holder.innerHTML='<div class="box">'+(missed.length?'现有错题是旧版记录，题库中没有对应的可重练段落。记录仍保留。':'错题本为空。每一处错误都会被独立记录。')+'</div>';
 }
 function renderStats(){
  if(GUEST){$('stats').innerHTML='<div class="box">访客模式不保留学习记录。</div>';return;}
@@ -596,7 +588,7 @@ window.addEventListener('brieflab:cloud-updated',()=>{
     work.idx=0;
     saveWork();
    }
-   refreshPracticeQueue(true);
+   if(!mistakeRetry)refreshPracticeQueue(true);
   }
   prepareNotes();renderPersonalNotes();labelDue();nav(tab);
  }catch(error){notice('云端数据已保存，但本页刷新学习记录失败：'+error.message);}
