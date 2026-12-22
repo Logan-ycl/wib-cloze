@@ -523,13 +523,22 @@ function initPersonalNotes(){
  }
  renderPersonalNotes();
 }
+// Sample distinct passages without changing the cumulative mistake records.
+function sampleMistakeGroups(groups, random=Math.random){
+ const pool=[...groups],count=Math.min(7,pool.length);
+ for(let i=0;i<count;i++){
+  const j=i+Math.floor(random()*(pool.length-i));
+  [pool[i],pool[j]]=[pool[j],pool[i]];
+ }
+ return pool.slice(0,count);
+}
 function renderMistakes(){
  const holder=$('mistakes');
  if(GUEST){holder.innerHTML='<div class="box">访客模式不保留错题。</div>';return;}
  const usable=new Set(passages.flatMap(idsInPassage));
  const missed=items.filter(x=>record(x.id).wrongCount>0);
  const targets=new Set(missed.filter(x=>usable.has(x.id)).map(x=>x.id));
- const groups=orderedGroups(targets);
+ const groups=sampleMistakeGroups(orderedGroups(targets));
  if(groups.length){
   mistakeRetry={targets,entries:{}};
   explicitReview=true;session=groups;idx=0;nav('quiz');return;
