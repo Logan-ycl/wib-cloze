@@ -44,7 +44,9 @@
       "analysis_zh": "location 指物品实际所处的地理位置，而不是其法律归属或所有权；physical 和 after they leave 限定了这里关心的是出口后货物所处地点。destination 偏向计划到达的终点，未必反映后续所在位置。",
       "cloze": "Under the proposed rules, exporters would have to monitor the physical ______ of certain chips after they leave the country.",
       "answer": "location",
-      "accepted": [],
+      "accepted": [
+        "position"
+      ],
       "hint_zh": "实际地理位置；l 开头",
       "why_zh": "语境要求实际地理位置；l 开头，对应原文词形 location。",
       "imitation": {
@@ -67,7 +69,10 @@
       "analysis_zh": "resolute 形容具有明确决心且不轻易改变的态度或行动，常修饰 measures、response 或 commitment。后半句 not back down 是关键语义提示，severe 更侧重措施严厉程度，而非决心的坚定程度。",
       "cloze": "Beijing had signalled that it would take ______ measures if additional restrictions were imposed, emphasising that it would not back down.",
       "answer": "resolute",
-      "accepted": [],
+      "accepted": [
+        "firm",
+        "decisive"
+      ],
       "hint_zh": "坚定不退让；r 开头",
       "why_zh": "语境要求坚定不退让；r 开头，对应原文词形 resolute。",
       "imitation": {
@@ -90,7 +95,10 @@
       "analysis_zh": "oust 描述通过政治、组织或其他权力变化使某人失去职位，常用 oust somebody from office。had recently 后需要过去分词，succeeded 只强调继任关系，不必然表达此前的职位更替或权力竞争。",
       "cloze": "Gadi Eisenkot had recently ______ his predecessor from the premiership and was scheduled to meet the US president in Florida.",
       "answer": "ousted",
-      "accepted": [],
+      "accepted": [
+        "removed",
+        "displaced"
+      ],
       "hint_zh": "使某人下台；过去分词，o 开头",
       "why_zh": "语境要求使某人下台；过去分词，o 开头，对应原文词形 ousted。",
       "imitation": {
@@ -110,10 +118,12 @@
       "expression": "agenda",
       "meaning_zh": "议程",
       "example": "Iran was expected to be high on the agenda, alongside other issues affecting the region.",
-      "analysis_zh": "on the agenda 表示一个话题被纳入待讨论的事项，high on 强调它在讨论中的优先程度。schedule 是时间安排，venue 是地点，均不能表达在会谈的讨论清单上具有重要性。",
+      "analysis_zh": "on the agenda 指列入会议或谈判的待讨论事项；high on the agenda 是常用固定搭配，表示某议题被赋予较高的讨论优先级。这里 Iran 指伊朗议题，alongside other issues 说明它与其他地区问题并列，而且是重要议题。high on the list 在此语境也可以表示优先级较高。",
       "cloze": "Iran was expected to be high on the ______, alongside other issues affecting the region.",
       "answer": "agenda",
-      "accepted": [],
+      "accepted": [
+        "list"
+      ],
       "hint_zh": "讨论清单；on the ___",
       "why_zh": "语境要求讨论清单；on the ___，对应原文词形 agenda。",
       "imitation": {
@@ -136,7 +146,11 @@
       "analysis_zh": "maintain 指让一种既有状态或水平继续保持，常与 level、standard、support 连用；existing level 和 through 2028 表示延续而非增加。increase 与保持原水平冲突，restore 通常暗示已中断再恢复。",
       "cloze": "The Israeli leader was expected to seek US agreement to ______ the existing level of military aid through 2028.",
       "answer": "maintain",
-      "accepted": [],
+      "accepted": [
+        "preserve",
+        "sustain",
+        "retain"
+      ],
       "hint_zh": "维持现有水平；m 开头",
       "why_zh": "语境要求维持现有水平；m 开头，对应原文词形 maintain。",
       "imitation": {
@@ -159,7 +173,10 @@
       "analysis_zh": "revise 指在已有文本、方案或规则的基础上重新审查并作修改，既可以完善措辞也可以调整内容。guidance 已存在，且 more explicit 强调从旧版到新版的改进，drafted 则侧重新写一份初稿。",
       "cloze": "Anthropic ______ the guidance for its chatbot to make expectations about oversight more explicit.",
       "answer": "revised",
-      "accepted": [],
+      "accepted": [
+        "updated",
+        "amended"
+      ],
       "hint_zh": "对既有文件修订；过去式",
       "why_zh": "语境要求对既有文件修订；过去式，对应原文词形 revised。",
       "imitation": {
@@ -182,7 +199,9 @@
       "analysis_zh": "unauthorised 是英式拼写的形容词，表示某行为未得到许可或超出权力范围。without permission 明确解释了核心含义，unexpected 只说明没有预料到，即使出人意料也可能符合授权，二者不可等同。",
       "cloze": "The new guidance calls for suspicious and ______ activity to be reported to human supervisors, including actions taken without permission.",
       "answer": "unauthorised",
-      "accepted": [],
+      "accepted": [
+        "unauthorized"
+      ],
       "hint_zh": "未经授权的；英式拼写",
       "why_zh": "语境要求未经授权的；英式拼写，对应原文词形 unauthorised。",
       "imitation": {
@@ -205,7 +224,10 @@
       "analysis_zh": "destructive 强调可能造成破坏或严重损失，potentially 修饰形容词，说明风险还未转化为确定后果。后面提到 damage 难以逆转，提示应选强调毁损的词，而 costly 仅表示昂贵，并不一定造成破坏。",
       "cloze": "Tasks with potentially ______ consequences should require human confirmation before they proceed, since the resulting damage might be difficult to reverse.",
       "answer": "destructive",
-      "accepted": [],
+      "accepted": [
+        "damaging",
+        "harmful"
+      ],
       "hint_zh": "可能造成破坏的；d 开头",
       "why_zh": "语境要求可能造成破坏的；d 开头，对应原文词形 destructive。",
       "imitation": {
@@ -228,7 +250,9 @@
       "analysis_zh": "interim 指在永久任命或正式安排之前短期承担职务，常搭配 role、leader、arrangement；an 是冠词线索，bridge the gap 表示过渡功能。permanent 与这层逻辑相反，temporary 虽有近义但此处突出制度性交接。",
       "cloze": "Diplomats considered Catherine Pollard for an ______ role that would bridge the gap between two permanent leaders.",
       "answer": "interim",
-      "accepted": [],
+      "accepted": [
+        "acting"
+      ],
       "hint_zh": "正式任命前的过渡性角色；i 开头",
       "why_zh": "语境要求正式任命前的过渡性角色；i 开头，对应原文词形 interim。",
       "imitation": {
@@ -251,7 +275,10 @@
       "analysis_zh": "squabble over 表示围绕某个议题反复争论，带有琐碎或持续争执的语气；had been 后用现在分词，且 over 引出争论对象。negotiating 较中性，可描述有建设性的谈判，不一定有持续争执的意味。",
       "cloze": "Members of the Security Council had been ______ over the next appointment rather than reaching a common position.",
       "answer": "squabbling",
-      "accepted": [],
+      "accepted": [
+        "arguing",
+        "bickering"
+      ],
       "hint_zh": "反复争执；s 开头，动名词",
       "why_zh": "语境要求反复争执；s 开头，动名词，对应原文词形 squabbling。",
       "imitation": {
@@ -274,7 +301,9 @@
       "analysis_zh": "appoint 用于授权机构正式指定某人担任一个职务，was 后接过去分词形成被动，to the position 引出职位。elected 指经选举产生，hired 通常指受雇，不能混同为正式的职务任命过程。",
       "cloze": "The arrangement recalled 1961, when U Thant was ______ to the leadership position after his predecessor died.",
       "answer": "appointed",
-      "accepted": [],
+      "accepted": [
+        "named"
+      ],
       "hint_zh": "正式被任命；过去分词",
       "why_zh": "语境要求正式被任命；过去分词，对应原文词形 appointed。",
       "imitation": {
@@ -297,7 +326,10 @@
       "analysis_zh": "verdict 表示对案件或争议作出的裁决，在这里是委员会正式得出的判断，appeal against the verdict 表示对该判断提出上诉。penalty 指裁决确认之后可能施加的处罚，evidence 则指支持判断的材料。",
       "cloze": "Manchester City had appealed against the ______ issued by an independent commission in September.",
       "answer": "verdict",
-      "accepted": [],
+      "accepted": [
+        "ruling",
+        "decision"
+      ],
       "hint_zh": "正式裁决；v 开头",
       "why_zh": "语境要求正式裁决；v 开头，对应原文词形 verdict。",
       "imitation": {
@@ -320,7 +352,10 @@
       "analysis_zh": "inflate 在财务语境中可指通过不当处理虚增金额，of 后使用动名词，making the figures appear larger 将它限定为使账面数值增加。grow 或 increase 可以描述真实业务增长，不必包含夸大或误导成分。",
       "cloze": "Among the findings were allegations of ______ the club’s reported revenue through questionable contracts, making the figures appear larger.",
       "answer": "inflating",
-      "accepted": [],
+      "accepted": [
+        "overstating",
+        "exaggerating"
+      ],
       "hint_zh": "虚增金额；动名词，i 开头",
       "why_zh": "语境要求虚增金额；动名词，i 开头，对应原文词形 inflating。",
       "imitation": {
@@ -343,7 +378,10 @@
       "analysis_zh": "obstruct 是阻挡、妨碍某人或某事顺利进行，常带有明确妨碍职责执行的含义。of 后应填动名词，impeding 是语境提示。delaying 可能仅指推迟时间，不必然具有阻挠调查的目的或效果。",
       "cloze": "The case also concerned accusations of ______ investigators by impeding their attempts to establish the facts.",
       "answer": "obstructing",
-      "accepted": [],
+      "accepted": [
+        "hindering",
+        "hampering"
+      ],
       "hint_zh": "阻碍调查；动名词，o 开头",
       "why_zh": "语境要求阻碍调查；动名词，o 开头，对应原文词形 obstructing。",
       "imitation": {
@@ -389,7 +427,10 @@
       "analysis_zh": "waive 指自愿不行使原本可以享有的权利或要求，常与 right、fee、requirement 搭配；existing entitlement 明确说明权利原本存在。lost 表示失去，不必出自自愿，与她选择公开发声的语境不同。",
       "cloze": "The survivor ______ an existing legal entitlement protecting her identity so that she could speak publicly about abuse.",
       "answer": "waived",
-      "accepted": [],
+      "accepted": [
+        "relinquished",
+        "surrendered"
+      ],
       "hint_zh": "自愿放弃权利；w 开头，过去式",
       "why_zh": "语境要求自愿放弃权利；w 开头，过去式，对应原文词形 waived。",
       "imitation": {
@@ -435,7 +476,9 @@
       "analysis_zh": "recline 可以作及物动词，表示使靠背或座椅向后倾斜；seat 是宾语，后面 moving its back 提供具体动作方向。lowered 只说明降低高度，adjusted 仅表示调节，均没有向后倾的确切意思。",
       "cloze": "The dispute began when one traveller ______ his seat, moving its back towards the passenger behind him.",
       "answer": "reclined",
-      "accepted": [],
+      "accepted": [
+        "tilted"
+      ],
       "hint_zh": "将座椅向后倾斜；过去式",
       "why_zh": "语境要求将座椅向后倾斜；过去式，对应原文词形 reclined。",
       "imitation": {
@@ -458,7 +501,9 @@
       "analysis_zh": "cramped 强调由于空间过小而活动受限或感觉不舒服，常搭配 cabin、room、conditions。with little room for passengers to move 是明确的解释；crowded 更强调人数多，即使场地较大也有可能拥挤。",
       "cloze": "The economy cabin was described as ______, with little room for passengers to move.",
       "answer": "cramped",
-      "accepted": [],
+      "accepted": [
+        "tight"
+      ],
       "hint_zh": "狭窄而活动受限；c 开头",
       "why_zh": "语境要求狭窄而活动受限；c 开头，对应原文词形 cramped。",
       "imitation": {
@@ -481,7 +526,9 @@
       "analysis_zh": "reaction 表示人对外部刺激产生的反应，常搭配 reaction to stress、reaction to news。an acute 限定这里描述的是一种强烈的应激反应。exposure to stress 是接触压力本身，不能表达受到压力后产生的反应。",
       "cloze": "The defendant was subsequently described as having an acute ______ to stress arising from the situation.",
       "answer": "reaction",
-      "accepted": [],
+      "accepted": [
+        "response"
+      ],
       "hint_zh": "对压力的反应；r 开头",
       "why_zh": "语境要求对压力的反应；r 开头，对应原文词形 reaction。",
       "imitation": {
