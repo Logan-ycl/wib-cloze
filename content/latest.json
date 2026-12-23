@@ -1,542 +1,542 @@
 {
   "schema_version": 3,
   "edition": {
-    "date": "2026-12-21",
-    "title": "The World in Brief｜2026-12-21",
-    "summary_zh": "以色列政坛、贝鲁特局势、刻赤海峡铁路、马来西亚政局、乌鲁木齐病例调查、帝国品牌收购报价及人工智能试验。",
+    "date": "2026-12-22",
+    "title": "The World in Brief｜2026-12-22",
+    "summary_zh": "芯片出口管制、以美会谈、人工智能监管、联合国领导交接、曼城上诉、英国案件与乘机争执。",
     "source_url": "https://www.economist.com/the-world-in-brief",
     "source_label": "The Economist · 订阅邮件学习版",
     "source_mode": "gmail",
     "is_demo": false,
-    "generated_at": "2026-12-21T23:00:02.496Z"
+    "generated_at": "2026-12-22T23:26:50.741Z"
   },
   "items": [
     {
-      "id": "2026-12-21-01-condemned",
-      "date": "2026-12-21",
+      "id": "2026-12-22-01-voted",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "condemned",
-      "meaning_zh": "谴责",
-      "example": "Israel’s prime minister condemned the violence in unequivocal terms rather than treating it as legitimate protest.",
-      "analysis_zh": "condemn 在这里表示明确的道德或政治谴责，直接以 the violence 作宾语；in unequivocal terms 强调立场毫不含糊。criticise 的力度较弱，comment on 仅指评论，不能体现正式划清界线。",
-      "cloze": "Israel’s prime minister ______ the violence in unequivocal terms rather than treating it as legitimate protest.",
-      "answer": "condemned",
+      "expression": "voted",
+      "meaning_zh": "投票表决",
+      "example": "The members of the House voted in favour of the bill by a margin of 331 to zero.",
+      "analysis_zh": "vote 与 in favour of 连用，说明立法者通过正式表决表达赞成态度；by a margin 引出表决结果。这里用过去式记录已经发生的动作，suggested 只是提出意见，无法表达投票通过的程序。",
+      "cloze": "The members of the House ______ in favour of the bill by a margin of 331 to zero.",
+      "answer": "voted",
       "accepted": [],
-      "hint_zh": "正式谴责暴力；condemn 的过去式",
-      "why_zh": "本句考查「正式谴责暴力；condemn 的过去式」，应填 condemned。",
+      "hint_zh": "表决；v 开头，过去式",
+      "why_zh": "语境要求表决；v 开头，过去式，对应原文词形 voted。",
       "imitation": {
-        "background_zh": "团队或机构对外说明情况。",
-        "sentence_en": "The board condemned the falsification of safety records in its public statement.",
-        "translation_zh": "董事会在公开声明中谴责了篡改安全记录的行为。"
+        "background_zh": "在项目或日常生活中说明一项决定。",
+        "sentence_en": "During the meeting, every committee member voted in favour of the revised plan.",
+        "translation_zh": "会上，每位委员都投票赞成修订后的计划。"
       },
       "context": {
-        "en": "Israel’s prime minister condemned the violence in unequivocal terms rather than treating it as legitimate protest.",
-        "zh": "以色列总理明确谴责了暴力行为，并未将其视为正当抗议。"
+        "en": "The members of the House voted in favour of the bill by a margin of 331 to zero.",
+        "zh": "众议员以331票对0票的结果投票赞成该法案。"
       }
     },
     {
-      "id": "2026-12-21-01-clashes",
-      "date": "2026-12-21",
+      "id": "2026-12-22-01-location",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "clashes",
-      "meaning_zh": "冲突",
-      "example": "Injuries were reported following clashes between police and demonstrators, not merely a disagreement over policy.",
-      "analysis_zh": "clashes 是可数名词，常用复数和 between A and B 指双方发生的直接冲突。句中的 injuries 把词义限定在发生肢体对抗的情境；unrest 泛指动荡，不强调双方直接交锋。",
-      "cloze": "Injuries were reported following ______ between police and demonstrators, not merely a disagreement over policy.",
-      "answer": "clashes",
+      "expression": "location",
+      "meaning_zh": "所在地",
+      "example": "Under the proposed rules, exporters would have to monitor the physical location of certain chips after they leave the country.",
+      "analysis_zh": "location 指物品实际所处的地理位置，而不是其法律归属或所有权；physical 和 after they leave 限定了这里关心的是出口后货物所处地点。destination 偏向计划到达的终点，未必反映后续所在位置。",
+      "cloze": "Under the proposed rules, exporters would have to monitor the physical ______ of certain chips after they leave the country.",
+      "answer": "location",
       "accepted": [],
-      "hint_zh": "警方与示威者之间的直接冲突；用复数",
-      "why_zh": "本句考查「警方与示威者之间的直接冲突；用复数」，应填 clashes。",
+      "hint_zh": "实际地理位置；l 开头",
+      "why_zh": "语境要求实际地理位置；l 开头，对应原文词形 location。",
       "imitation": {
-        "background_zh": "工作或日常交流中说明具体变化。",
-        "sentence_en": "The report distinguished peaceful rallies from clashes between rival groups.",
-        "translation_zh": "这份报告把和平集会与对立团体之间的冲突区分开来。"
+        "background_zh": "说明具体事件或正在发生的变化。",
+        "sentence_en": "We need to know the current location of every shipment before assigning a delivery date.",
+        "translation_zh": "在确定交付日期之前，我们需要知道每批货物目前在哪里。"
       },
       "context": {
-        "en": "Injuries were reported following clashes between police and demonstrators, not merely a disagreement over policy.",
-        "zh": "警方和示威者发生冲突后传出了有人受伤的消息，这并非仅仅是政策分歧。"
+        "en": "Under the proposed rules, exporters would have to monitor the physical location of certain chips after they leave the country.",
+        "zh": "根据拟议规则，出口商需要跟踪部分芯片离境后的实际所在位置。"
       }
     },
     {
-      "id": "2026-12-21-01-opposition",
-      "date": "2026-12-21",
+      "id": "2026-12-22-01-resolute",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "opposition",
-      "meaning_zh": "反对派",
-      "example": "The leader urged the opposition to act responsibly; he was addressing political opponents as a group.",
-      "analysis_zh": "the opposition 在政治语境下是集合概念，指与执政方对立的政治力量；定冠词配合后面的群体解释排除了泛指的反对态度。competitors 常用于商业竞争，不能准确表达议会和政党的立场。",
-      "cloze": "The leader urged the ______ to act responsibly; he was addressing political opponents as a group.",
-      "answer": "opposition",
+      "expression": "resolute",
+      "meaning_zh": "坚定的，不退让的",
+      "example": "Beijing had signalled that it would take resolute measures if additional restrictions were imposed, emphasising that it would not back down.",
+      "analysis_zh": "resolute 形容具有明确决心且不轻易改变的态度或行动，常修饰 measures、response 或 commitment。后半句 not back down 是关键语义提示，severe 更侧重措施严厉程度，而非决心的坚定程度。",
+      "cloze": "Beijing had signalled that it would take ______ measures if additional restrictions were imposed, emphasising that it would not back down.",
+      "answer": "resolute",
       "accepted": [],
-      "hint_zh": "政治上与执政方相对的集合名词",
-      "why_zh": "本句考查「政治上与执政方相对的集合名词」，应填 opposition。",
+      "hint_zh": "坚定不退让；r 开头",
+      "why_zh": "语境要求坚定不退让；r 开头，对应原文词形 resolute。",
       "imitation": {
-        "background_zh": "用一句英文描述该情境。",
-        "sentence_en": "The opposition asked the minister to publish the cost estimates.",
-        "translation_zh": "反对派要求部长公布成本估算。"
+        "background_zh": "用工作、生活或新闻情境复述。",
+        "sentence_en": "The team took resolute action to protect product quality despite pressure to shorten the schedule.",
+        "translation_zh": "尽管有缩短进度的压力，团队仍坚定地采取行动维护产品质量。"
       },
       "context": {
-        "en": "The leader urged the opposition to act responsibly; he was addressing political opponents as a group.",
-        "zh": "这位领导人敦促反对派负责任地行事；他的讲话对象是政治对手这一群体。"
+        "en": "Beijing had signalled that it would take resolute measures if additional restrictions were imposed, emphasising that it would not back down.",
+        "zh": "北京此前表明，如果实施额外限制，将采取坚定的措施，强调不会退让。"
       }
     },
     {
-      "id": "2026-12-21-02-wounded",
-      "date": "2026-12-21",
+      "id": "2026-12-22-02-ousted",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "wounded",
-      "meaning_zh": "受伤的",
-      "example": "Officials said several people were wounded during the unrest, but released little further information.",
-      "analysis_zh": "wounded 在 were 后作过去分词，报道中常用于描述暴力事件造成的身体伤害。hurt 可以指感情受伤或轻微疼痛，在这句正式通报中不如该词具体；casualties 则是名词，不能填在这里。",
-      "cloze": "Officials said several people were ______ during the unrest, but released little further information.",
-      "answer": "wounded",
+      "expression": "ousted",
+      "meaning_zh": "使下台，取代",
+      "example": "Gadi Eisenkot had recently ousted his predecessor from the premiership and was scheduled to meet the US president in Florida.",
+      "analysis_zh": "oust 描述通过政治、组织或其他权力变化使某人失去职位，常用 oust somebody from office。had recently 后需要过去分词，succeeded 只强调继任关系，不必然表达此前的职位更替或权力竞争。",
+      "cloze": "Gadi Eisenkot had recently ______ his predecessor from the premiership and was scheduled to meet the US president in Florida.",
+      "answer": "ousted",
       "accepted": [],
-      "hint_zh": "正式报道里因暴力而受伤；过去分词",
-      "why_zh": "本句考查「正式报道里因暴力而受伤；过去分词」，应填 wounded。",
+      "hint_zh": "使某人下台；过去分词，o 开头",
+      "why_zh": "语境要求使某人下台；过去分词，o 开头，对应原文词形 ousted。",
       "imitation": {
-        "background_zh": "团队或机构对外说明情况。",
-        "sentence_en": "Emergency teams treated people who were wounded in the incident.",
-        "translation_zh": "急救人员为事件中受伤的人提供了救治。"
+        "background_zh": "在项目或日常生活中说明一项决定。",
+        "sentence_en": "The board ousted its chairman after shareholders demanded a change in leadership.",
+        "translation_zh": "股东要求更换领导层后，董事会罢免了主席。"
       },
       "context": {
-        "en": "Officials said several people were wounded during the unrest, but released little further information.",
-        "zh": "官员称骚乱中有数人受伤，但没有披露更多信息。"
+        "en": "Gadi Eisenkot had recently ousted his predecessor from the premiership and was scheduled to meet the US president in Florida.",
+        "zh": "加迪·艾森科特不久前取代前任成为总理，并计划在佛罗里达州会见美国总统。"
       }
     },
     {
-      "id": "2026-12-21-02-aggravate",
-      "date": "2026-12-21",
+      "id": "2026-12-22-02-agenda",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "aggravate",
-      "meaning_zh": "使加剧",
-      "example": "Observers worried that the unrest could aggravate sectarian tensions that were already present.",
-      "analysis_zh": "aggravate 意为使已经存在的不利情况进一步恶化，直接带 tensions；that were already present 提示矛盾不是新产生的。create 表示从无到有，address 表示着手解决，逻辑都不同。",
-      "cloze": "Observers worried that the unrest could ______ sectarian tensions that were already present.",
-      "answer": "aggravate",
+      "expression": "agenda",
+      "meaning_zh": "议程",
+      "example": "Iran was expected to be high on the agenda, alongside other issues affecting the region.",
+      "analysis_zh": "on the agenda 表示一个话题被纳入待讨论的事项，high on 强调它在讨论中的优先程度。schedule 是时间安排，venue 是地点，均不能表达在会谈的讨论清单上具有重要性。",
+      "cloze": "Iran was expected to be high on the ______, alongside other issues affecting the region.",
+      "answer": "agenda",
       "accepted": [],
-      "hint_zh": "使已存在的紧张加重；a 开头",
-      "why_zh": "本句考查「使已存在的紧张加重；a 开头」，应填 aggravate。",
+      "hint_zh": "讨论清单；on the ___",
+      "why_zh": "语境要求讨论清单；on the ___，对应原文词形 agenda。",
       "imitation": {
-        "background_zh": "工作或日常交流中说明具体变化。",
-        "sentence_en": "A delayed response could aggravate an existing supply shortage.",
-        "translation_zh": "响应延误可能会加剧已经存在的供应短缺。"
+        "background_zh": "说明具体事件或正在发生的变化。",
+        "sentence_en": "The transfer of technical documents was high on the agenda for our coordination meeting.",
+        "translation_zh": "技术文件移交是协调会议的重点议题。"
       },
       "context": {
-        "en": "Observers worried that the unrest could aggravate sectarian tensions that were already present.",
-        "zh": "观察人士担心骚乱会加剧本已存在的教派紧张。"
+        "en": "Iran was expected to be high on the agenda, alongside other issues affecting the region.",
+        "zh": "预计伊朗问题将与其他影响地区的议题一起列入优先讨论事项。"
       }
     },
     {
-      "id": "2026-12-21-02-stance",
-      "date": "2026-12-21",
+      "id": "2026-12-22-02-maintain",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "stance",
-      "meaning_zh": "立场",
-      "example": "The authorities had adopted a tougher stance towards Hizbullah, reflecting a change in policy rather than a single decision.",
-      "analysis_zh": "stance 指对某一方或议题采取的相对稳定立场，常与 adopt、tougher 和 towards 连用。decision 通常是单项决定，measure 是具体措施，二者不能完整表达政府态度整体转变的含义。",
-      "cloze": "The authorities had adopted a tougher ______ towards Hizbullah, reflecting a change in policy rather than a single decision.",
-      "answer": "stance",
+      "expression": "maintain",
+      "meaning_zh": "维持",
+      "example": "The Israeli leader was expected to seek US agreement to maintain the existing level of military aid through 2028.",
+      "analysis_zh": "maintain 指让一种既有状态或水平继续保持，常与 level、standard、support 连用；existing level 和 through 2028 表示延续而非增加。increase 与保持原水平冲突，restore 通常暗示已中断再恢复。",
+      "cloze": "The Israeli leader was expected to seek US agreement to ______ the existing level of military aid through 2028.",
+      "answer": "maintain",
       "accepted": [],
-      "hint_zh": "对某议题的立场；与 adopt 搭配",
-      "why_zh": "本句考查「对某议题的立场；与 adopt 搭配」，应填 stance。",
+      "hint_zh": "维持现有水平；m 开头",
+      "why_zh": "语境要求维持现有水平；m 开头，对应原文词形 maintain。",
       "imitation": {
-        "background_zh": "用一句英文描述该情境。",
-        "sentence_en": "The team adopted a firmer stance on late changes to the forecast.",
-        "translation_zh": "团队对临时修改预测采取了更坚定的立场。"
+        "background_zh": "用工作、生活或新闻情境复述。",
+        "sentence_en": "We aim to maintain the existing service level while reducing inventory.",
+        "translation_zh": "我们的目标是在降低库存的同时维持现有服务水平。"
       },
       "context": {
-        "en": "The authorities had adopted a tougher stance towards Hizbullah, reflecting a change in policy rather than a single decision.",
-        "zh": "当局对真主党采取了更强硬的立场，反映的是政策转变，而非单项决定。"
+        "en": "The Israeli leader was expected to seek US agreement to maintain the existing level of military aid through 2028.",
+        "zh": "预计以色列领导人将寻求美方同意，把现有军事援助水平维持至2028年。"
       }
     },
     {
-      "id": "2026-12-21-03-connects",
-      "date": "2026-12-21",
+      "id": "2026-12-22-03-revised",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "connects",
-      "meaning_zh": "连接",
-      "example": "The bridge connects Crimea to Russia by providing a physical link across the strait.",
-      "analysis_zh": "connects 是一般现在时第三人称单数，表示基础设施长期具备的连接功能；connect A to B 说明两端的关系。crosses 后通常直接接海峡或河流，强调跨过的地理障碍，不等于连接两端。",
-      "cloze": "The bridge ______ Crimea to Russia by providing a physical link across the strait.",
-      "answer": "connects",
+      "expression": "revised",
+      "meaning_zh": "修订了",
+      "example": "Anthropic revised the guidance for its chatbot to make expectations about oversight more explicit.",
+      "analysis_zh": "revise 指在已有文本、方案或规则的基础上重新审查并作修改，既可以完善措辞也可以调整内容。guidance 已存在，且 more explicit 强调从旧版到新版的改进，drafted 则侧重新写一份初稿。",
+      "cloze": "Anthropic ______ the guidance for its chatbot to make expectations about oversight more explicit.",
+      "answer": "revised",
       "accepted": [],
-      "hint_zh": "把两端连接起来；一般现在时",
-      "why_zh": "本句考查「把两端连接起来；一般现在时」，应填 connects。",
+      "hint_zh": "对既有文件修订；过去式",
+      "why_zh": "语境要求对既有文件修订；过去式，对应原文词形 revised。",
       "imitation": {
-        "background_zh": "团队或机构对外说明情况。",
-        "sentence_en": "A short footpath connects the metro station to the park entrance.",
-        "translation_zh": "一条短步道把地铁站与公园入口连了起来。"
+        "background_zh": "在项目或日常生活中说明一项决定。",
+        "sentence_en": "We revised the procedure after the first round of verification exposed several gaps.",
+        "translation_zh": "第一轮验证发现若干不足后，我们修订了流程。"
       },
       "context": {
-        "en": "The bridge connects Crimea to Russia by providing a physical link across the strait.",
-        "zh": "这座桥横跨海峡，将克里米亚与俄罗斯连接起来。"
+        "en": "Anthropic revised the guidance for its chatbot to make expectations about oversight more explicit.",
+        "zh": "Anthropic修订了聊天机器人的指导规则，以便更明确监管方面的要求。"
       }
     },
     {
-      "id": "2026-12-21-03-halt",
-      "date": "2026-12-21",
+      "id": "2026-12-22-03-unauthorised",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "halt",
-      "meaning_zh": "停止",
-      "example": "A Russian official said rail services came to a halt, with trains no longer running on the crossing.",
-      "analysis_zh": "come to a halt 是固定搭配，表示原本在运行的活动完全停止；后面明确说列车不再运行，因此不能选 slowdown。halt 在带冠词的结构里是名词，不用动词 stop 的时态变化。",
-      "cloze": "A Russian official said rail services came to a ______, with trains no longer running on the crossing.",
-      "answer": "halt",
+      "expression": "unauthorised",
+      "meaning_zh": "未经授权的",
+      "example": "The new guidance calls for suspicious and unauthorised activity to be reported to human supervisors, including actions taken without permission.",
+      "analysis_zh": "unauthorised 是英式拼写的形容词，表示某行为未得到许可或超出权力范围。without permission 明确解释了核心含义，unexpected 只说明没有预料到，即使出人意料也可能符合授权，二者不可等同。",
+      "cloze": "The new guidance calls for suspicious and ______ activity to be reported to human supervisors, including actions taken without permission.",
+      "answer": "unauthorised",
       "accepted": [],
-      "hint_zh": "come to a ___：完全停止",
-      "why_zh": "本句考查「come to a ___：完全停止」，应填 halt。",
+      "hint_zh": "未经授权的；英式拼写",
+      "why_zh": "语境要求未经授权的；英式拼写，对应原文词形 unauthorised。",
       "imitation": {
-        "background_zh": "工作或日常交流中说明具体变化。",
-        "sentence_en": "The packaging line came to a halt when a sensor failed.",
-        "translation_zh": "传感器故障后，包装线停了下来。"
+        "background_zh": "说明具体事件或正在发生的变化。",
+        "sentence_en": "The access controls prevent unauthorised changes to essential production records.",
+        "translation_zh": "访问控制可防止生产关键记录遭到未经授权的修改。"
       },
       "context": {
-        "en": "A Russian official said rail services came to a halt, with trains no longer running on the crossing.",
-        "zh": "一名俄罗斯官员说铁路运输已经停止，桥上不再有列车通行。"
+        "en": "The new guidance calls for suspicious and unauthorised activity to be reported to human supervisors, including actions taken without permission.",
+        "zh": "新指导要求向人类监管者报告可疑和未经授权的活动，包括在未获许可情况下实施的操作。"
       }
     },
     {
-      "id": "2026-12-21-03-damaged",
-      "date": "2026-12-21",
+      "id": "2026-12-22-03-destructive",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "damaged",
-      "meaning_zh": "受损",
-      "example": "A separate section had already been damaged in an earlier incident, but that did not mean the entire bridge was destroyed.",
-      "analysis_zh": "damaged 是过去分词，和 had been 构成过去完成时的被动语态，说明本次事件前就已有局部受损。destroyed 指毁坏到不能恢复使用的程度，句末特意否定的是整座桥已被毁。",
-      "cloze": "A separate section had already been ______ in an earlier incident, but that did not mean the entire bridge was destroyed.",
-      "answer": "damaged",
+      "expression": "destructive",
+      "meaning_zh": "有破坏性的",
+      "example": "Tasks with potentially destructive consequences should require human confirmation before they proceed, since the resulting damage might be difficult to reverse.",
+      "analysis_zh": "destructive 强调可能造成破坏或严重损失，potentially 修饰形容词，说明风险还未转化为确定后果。后面提到 damage 难以逆转，提示应选强调毁损的词，而 costly 仅表示昂贵，并不一定造成破坏。",
+      "cloze": "Tasks with potentially ______ consequences should require human confirmation before they proceed, since the resulting damage might be difficult to reverse.",
+      "answer": "destructive",
       "accepted": [],
-      "hint_zh": "受损而非彻底被毁；过去分词",
-      "why_zh": "本句考查「受损而非彻底被毁；过去分词」，应填 damaged。",
+      "hint_zh": "可能造成破坏的；d 开头",
+      "why_zh": "语境要求可能造成破坏的；d 开头，对应原文词形 destructive。",
       "imitation": {
-        "background_zh": "用一句英文描述该情境。",
-        "sentence_en": "We replaced the cartons that had been damaged in transit.",
-        "translation_zh": "我们更换了运输途中受损的纸箱。"
+        "background_zh": "用工作、生活或新闻情境复述。",
+        "sentence_en": "The backup procedure protects the database from potentially destructive changes.",
+        "translation_zh": "备份流程保护数据库，避免可能具有破坏性的改动。"
       },
       "context": {
-        "en": "A separate section had already been damaged in an earlier incident, but that did not mean the entire bridge was destroyed.",
-        "zh": "另一段桥体此前已在一次事件中受损，但这不等于整座桥都被毁了。"
+        "en": "Tasks with potentially destructive consequences should require human confirmation before they proceed, since the resulting damage might be difficult to reverse.",
+        "zh": "可能产生破坏性后果的任务应该在执行前获得人工确认，因为造成的损害可能难以逆转。"
       }
     },
     {
-      "id": "2026-12-21-04-coalition",
-      "date": "2026-12-21",
+      "id": "2026-12-22-04-interim",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "coalition",
-      "meaning_zh": "联盟",
-      "example": "The departure cost Anwar Ibrahim a major coalition partner in the alliance that supported his government.",
-      "analysis_zh": "coalition 是多个政党为共同执政或达成政治目标组成的联盟，coalition partner 是常见搭配。句中说明成员共同支持政府，不是政党之间普通的双边联系；party partner 不具备这种固定意义。",
-      "cloze": "The departure cost Anwar Ibrahim a major ______ partner in the alliance that supported his government.",
-      "answer": "coalition",
+      "expression": "interim",
+      "meaning_zh": "临时的，过渡性的",
+      "example": "Diplomats considered Catherine Pollard for an interim role that would bridge the gap between two permanent leaders.",
+      "analysis_zh": "interim 指在永久任命或正式安排之前短期承担职务，常搭配 role、leader、arrangement；an 是冠词线索，bridge the gap 表示过渡功能。permanent 与这层逻辑相反，temporary 虽有近义但此处突出制度性交接。",
+      "cloze": "Diplomats considered Catherine Pollard for an ______ role that would bridge the gap between two permanent leaders.",
+      "answer": "interim",
       "accepted": [],
-      "hint_zh": "多个政党为执政结成的联盟",
-      "why_zh": "本句考查「多个政党为执政结成的联盟」，应填 coalition。",
+      "hint_zh": "正式任命前的过渡性角色；i 开头",
+      "why_zh": "语境要求正式任命前的过渡性角色；i 开头，对应原文词形 interim。",
       "imitation": {
-        "background_zh": "团队或机构对外说明情况。",
-        "sentence_en": "The smaller party became a coalition partner after the election.",
-        "translation_zh": "选举后，那个较小的政党成了执政联盟的伙伴。"
+        "background_zh": "在项目或日常生活中说明一项决定。",
+        "sentence_en": "An interim project manager will oversee the handover until a permanent appointment is made.",
+        "translation_zh": "正式任命之前，由临时项目经理负责监督交接。"
       },
       "context": {
-        "en": "The departure cost Anwar Ibrahim a major coalition partner in the alliance that supported his government.",
-        "zh": "这次离任让安瓦尔失去了支持其政府的联盟中的一个重要伙伴。"
+        "en": "Diplomats considered Catherine Pollard for an interim role that would bridge the gap between two permanent leaders.",
+        "zh": "外交官考虑由凯瑟琳·波拉德担任过渡职务，衔接两任正式领导人。"
       }
     },
     {
-      "id": "2026-12-21-04-resigned",
-      "date": "2026-12-21",
+      "id": "2026-12-22-04-squabbling",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "resigned",
-      "meaning_zh": "辞职",
-      "example": "Other members also resigned from the government, leaving their posts rather than merely criticising the leadership.",
-      "analysis_zh": "resigned 的宾语并非人，而是用 from 引出主动离开的职位或机构。这里是成员自行辞职，不是被免职；retired 往往暗含退出职业或退休，也不是这里政坛退出政府职务的重点。",
-      "cloze": "Other members also ______ from the government, leaving their posts rather than merely criticising the leadership.",
-      "answer": "resigned",
+      "expression": "squabbling",
+      "meaning_zh": "争执不休",
+      "example": "Members of the Security Council had been squabbling over the next appointment rather than reaching a common position.",
+      "analysis_zh": "squabble over 表示围绕某个议题反复争论，带有琐碎或持续争执的语气；had been 后用现在分词，且 over 引出争论对象。negotiating 较中性，可描述有建设性的谈判，不一定有持续争执的意味。",
+      "cloze": "Members of the Security Council had been ______ over the next appointment rather than reaching a common position.",
+      "answer": "squabbling",
       "accepted": [],
-      "hint_zh": "主动辞去职务；过去式",
-      "why_zh": "本句考查「主动辞去职务；过去式」，应填 resigned。",
+      "hint_zh": "反复争执；s 开头，动名词",
+      "why_zh": "语境要求反复争执；s 开头，动名词，对应原文词形 squabbling。",
       "imitation": {
-        "background_zh": "工作或日常交流中说明具体变化。",
-        "sentence_en": "Two committee members resigned from their posts following the vote.",
-        "translation_zh": "表决过后，两名委员会成员辞去了职务。"
+        "background_zh": "说明具体事件或正在发生的变化。",
+        "sentence_en": "The departments had been squabbling over responsibilities instead of resolving the issue.",
+        "translation_zh": "各部门一直在为职责归属争论不休，而不是解决问题。"
       },
       "context": {
-        "en": "Other members also resigned from the government, leaving their posts rather than merely criticising the leadership.",
-        "zh": "其他成员也辞去了政府职务，而不仅仅是批评领导层。"
+        "en": "Members of the Security Council had been squabbling over the next appointment rather than reaching a common position.",
+        "zh": "安理会成员就下任人选争执不休，尚未形成一致立场。"
       }
     },
     {
-      "id": "2026-12-21-04-snap",
-      "date": "2026-12-21",
+      "id": "2026-12-22-04-appointed",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "snap",
-      "meaning_zh": "提前突然举行的",
-      "example": "The narrower majority raised the possibility of a snap election, one called before the normal timetable required it.",
-      "analysis_zh": "snap 用于 snap election 指提前宣布并较快举行的选举，其关键是偏离原定日程。early 只说明比预期早，不能同样突出突然宣布；不是说投票或计票速度快，也没有说选举已经确定。",
-      "cloze": "The narrower majority raised the possibility of a ______ election, one called before the normal timetable required it.",
-      "answer": "snap",
+      "expression": "appointed",
+      "meaning_zh": "被任命",
+      "example": "The arrangement recalled 1961, when U Thant was appointed to the leadership position after his predecessor died.",
+      "analysis_zh": "appoint 用于授权机构正式指定某人担任一个职务，was 后接过去分词形成被动，to the position 引出职位。elected 指经选举产生，hired 通常指受雇，不能混同为正式的职务任命过程。",
+      "cloze": "The arrangement recalled 1961, when U Thant was ______ to the leadership position after his predecessor died.",
+      "answer": "appointed",
       "accepted": [],
-      "hint_zh": "提前且突然举行；s 开头",
-      "why_zh": "本句考查「提前且突然举行；s 开头」，应填 snap。",
+      "hint_zh": "正式被任命；过去分词",
+      "why_zh": "语境要求正式被任命；过去分词，对应原文词形 appointed。",
       "imitation": {
-        "background_zh": "用一句英文描述该情境。",
-        "sentence_en": "Analysts discussed the possibility of a snap election after the budget vote.",
-        "translation_zh": "预算表决后，分析人士讨论了突然提前选举的可能性。"
+        "background_zh": "用工作、生活或新闻情境复述。",
+        "sentence_en": "She was appointed to lead the cross-functional transfer committee.",
+        "translation_zh": "她被任命为跨职能转移委员会负责人。"
       },
       "context": {
-        "en": "The narrower majority raised the possibility of a snap election, one called before the normal timetable required it.",
-        "zh": "多数席位优势收窄，使人们开始考虑提前举行选举的可能。"
+        "en": "The arrangement recalled 1961, when U Thant was appointed to the leadership position after his predecessor died.",
+        "zh": "这一安排让人想起1961年，前任去世之后吴丹被任命担任领导职务。"
       }
     },
     {
-      "id": "2026-12-21-05-investigating",
-      "date": "2026-12-21",
+      "id": "2026-12-22-05-verdict",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "investigating",
-      "meaning_zh": "调查",
-      "example": "The World Health Organisation is investigating the circumstances of three confirmed MERS cases in Urumqi.",
-      "analysis_zh": "investigating 与 is 构成现在进行时，表示调查仍在进行；the circumstances 是调查对象，强调弄清事实而非直接给出结论。monitoring 偏持续观察，confirming 会暗示正着手确认某个具体说法。",
-      "cloze": "The World Health Organisation is ______ the circumstances of three confirmed MERS cases in Urumqi.",
-      "answer": "investigating",
+      "expression": "verdict",
+      "meaning_zh": "裁决",
+      "example": "Manchester City had appealed against the verdict issued by an independent commission in September.",
+      "analysis_zh": "verdict 表示对案件或争议作出的裁决，在这里是委员会正式得出的判断，appeal against the verdict 表示对该判断提出上诉。penalty 指裁决确认之后可能施加的处罚，evidence 则指支持判断的材料。",
+      "cloze": "Manchester City had appealed against the ______ issued by an independent commission in September.",
+      "answer": "verdict",
       "accepted": [],
-      "hint_zh": "正在调查事实；i 开头",
-      "why_zh": "本句考查「正在调查事实；i 开头」，应填 investigating。",
+      "hint_zh": "正式裁决；v 开头",
+      "why_zh": "语境要求正式裁决；v 开头，对应原文词形 verdict。",
       "imitation": {
-        "background_zh": "团队或机构对外说明情况。",
-        "sentence_en": "The quality team is investigating the cause of an unexpected test result.",
-        "translation_zh": "质量团队正在调查一项异常测试结果的原因。"
+        "background_zh": "在项目或日常生活中说明一项决定。",
+        "sentence_en": "The company challenged the initial verdict through the available appeal process.",
+        "translation_zh": "公司通过现有上诉程序对初步裁决提出异议。"
       },
       "context": {
-        "en": "The World Health Organisation is investigating the circumstances of three confirmed MERS cases in Urumqi.",
-        "zh": "世界卫生组织正在调查乌鲁木齐三例确诊中东呼吸综合征病例的相关情况。"
+        "en": "Manchester City had appealed against the verdict issued by an independent commission in September.",
+        "zh": "曼城对独立委员会9月作出的裁决提出了上诉。"
       }
     },
     {
-      "id": "2026-12-21-05-reported",
-      "date": "2026-12-21",
+      "id": "2026-12-22-05-inflating",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "reported",
-      "meaning_zh": "报告的",
-      "example": "These were described as the first reported cases of their kind in China, a statement about the available records.",
-      "analysis_zh": "reported 作过去分词前置修饰 cases，限定结论以已有报告为准。first reported 并不是宣称客观上从未出现过更早的病例；recorded 与其相近，但此处特指报告披露口径，不是监测数据自动留存。",
-      "cloze": "These were described as the first ______ cases of their kind in China, a statement about the available records.",
-      "answer": "reported",
+      "expression": "inflating",
+      "meaning_zh": "虚增，夸大",
+      "example": "Among the findings were allegations of inflating the club’s reported revenue through questionable contracts, making the figures appear larger.",
+      "analysis_zh": "inflate 在财务语境中可指通过不当处理虚增金额，of 后使用动名词，making the figures appear larger 将它限定为使账面数值增加。grow 或 increase 可以描述真实业务增长，不必包含夸大或误导成分。",
+      "cloze": "Among the findings were allegations of ______ the club’s reported revenue through questionable contracts, making the figures appear larger.",
+      "answer": "inflating",
       "accepted": [],
-      "hint_zh": "有报告记录的；过去分词",
-      "why_zh": "本句考查「有报告记录的；过去分词」，应填 reported。",
+      "hint_zh": "虚增金额；动名词，i 开头",
+      "why_zh": "语境要求虚增金额；动名词，i 开头，对应原文词形 inflating。",
       "imitation": {
-        "background_zh": "工作或日常交流中说明具体变化。",
-        "sentence_en": "The first reported fault was logged on Monday, though it may have begun earlier.",
-        "translation_zh": "周一记录到首个上报的故障，不过故障可能更早就出现了。"
+        "background_zh": "说明具体事件或正在发生的变化。",
+        "sentence_en": "Auditors warned against inflating projected sales to justify an investment.",
+        "translation_zh": "审计人员警告不要虚增销售预测来证明投资合理。"
       },
       "context": {
-        "en": "These were described as the first reported cases of their kind in China, a statement about the available records.",
-        "zh": "这些被描述为中国首批有报告的此类病例，结论以现有记录为依据。"
+        "en": "Among the findings were allegations of inflating the club’s reported revenue through questionable contracts, making the figures appear larger.",
+        "zh": "相关裁决涉及通过有问题的合同虚增俱乐部报告营收、使账面数值看起来更大的指控。"
       }
     },
     {
-      "id": "2026-12-21-05-linked",
-      "date": "2026-12-21",
+      "id": "2026-12-22-05-obstructing",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "linked",
-      "meaning_zh": "与……有关联的",
-      "example": "The cases were not linked to recent travel outside the city on the information available.",
-      "analysis_zh": "be linked to 表示所掌握的信息能将两件事关联起来；not 和 on the information available 限定了证据口径。caused by 是较强的因果判断且介词不同，不应从未发现关联推导出确切原因。",
-      "cloze": "The cases were not ______ to recent travel outside the city on the information available.",
-      "answer": "linked",
+      "expression": "obstructing",
+      "meaning_zh": "阻碍",
+      "example": "The case also concerned accusations of obstructing investigators by impeding their attempts to establish the facts.",
+      "analysis_zh": "obstruct 是阻挡、妨碍某人或某事顺利进行，常带有明确妨碍职责执行的含义。of 后应填动名词，impeding 是语境提示。delaying 可能仅指推迟时间，不必然具有阻挠调查的目的或效果。",
+      "cloze": "The case also concerned accusations of ______ investigators by impeding their attempts to establish the facts.",
+      "answer": "obstructing",
       "accepted": [],
-      "hint_zh": "be ___ to：与……存在关联",
-      "why_zh": "本句考查「be ___ to：与……存在关联」，应填 linked。",
+      "hint_zh": "阻碍调查；动名词，o 开头",
+      "why_zh": "语境要求阻碍调查；动名词，o 开头，对应原文词形 obstructing。",
       "imitation": {
-        "background_zh": "用一句英文描述该情境。",
-        "sentence_en": "The delay was linked to a missing approval, not a shortage of materials.",
-        "translation_zh": "延误与审批缺失有关，而不是缺料造成的。"
+        "background_zh": "用工作、生活或新闻情境复述。",
+        "sentence_en": "Withholding essential documents risks obstructing the internal investigation.",
+        "translation_zh": "扣留必要文件有妨碍内部调查的风险。"
       },
       "context": {
-        "en": "The cases were not linked to recent travel outside the city on the information available.",
-        "zh": "根据现有信息，这些病例与近期出城旅行没有已知关联。"
+        "en": "The case also concerned accusations of obstructing investigators by impeding their attempts to establish the facts.",
+        "zh": "案件也涉及阻碍调查人员查明事实的指控。"
       }
     },
     {
-      "id": "2026-12-21-06-equity",
-      "date": "2026-12-21",
+      "id": "2026-12-22-06-convicted",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "equity",
-      "meaning_zh": "股权价值",
-      "example": "At £38.50 per share, the offer values Imperial’s equity at £28.9bn; the figure concerns shareholders’ ownership rather than total enterprise value.",
-      "analysis_zh": "equity 在收购估值中指归于股东的权益，这里按每股报价估计全部股权价值。enterprise value 是另一口径，通常还要调整债务和现金；revenue 是期间收入，和每股报价无法直接对应。",
-      "cloze": "At £38.50 per share, the offer values Imperial’s ______ at £28.9bn; the figure concerns shareholders’ ownership rather than total enterprise value.",
-      "answer": "equity",
+      "expression": "convicted",
+      "meaning_zh": "被判有罪",
+      "example": "A British court sentenced a man who had been convicted of serious offences against his former wife.",
+      "analysis_zh": "convict somebody of an offence 是法律语境中的固定结构，表示法庭已经认定某人有罪。had been 后使用过去分词；accused of 仅指受到指控，并未说明审判结果，与句中已进入量刑阶段的事实不同。",
+      "cloze": "A British court sentenced a man who had been ______ of serious offences against his former wife.",
+      "answer": "convicted",
       "accepted": [],
-      "hint_zh": "归属于股东的所有者权益",
-      "why_zh": "本句考查「归属于股东的所有者权益」，应填 equity。",
+      "hint_zh": "法院已认定有罪；过去分词",
+      "why_zh": "语境要求法院已认定有罪；过去分词，对应原文词形 convicted。",
       "imitation": {
-        "background_zh": "团队或机构对外说明情况。",
-        "sentence_en": "The proposed buyout values the company’s equity at £200 million.",
-        "translation_zh": "拟议收购对该公司股权的估值为两亿英镑。"
+        "background_zh": "在项目或日常生活中说明一项决定。",
+        "sentence_en": "The court confirmed that the defendant had been convicted of fraud.",
+        "translation_zh": "法院确认被告已被判犯有欺诈罪。"
       },
       "context": {
-        "en": "At £38.50 per share, the offer values Imperial’s equity at £28.9bn; the figure concerns shareholders’ ownership rather than total enterprise value.",
-        "zh": "按每股38.50英镑计算，报价给帝国品牌的股权估值为289亿英镑，不是企业整体价值。"
+        "en": "A British court sentenced a man who had been convicted of serious offences against his former wife.",
+        "zh": "英国法庭对一名被判对其前妻犯下严重罪行的男子作出了量刑。"
       }
     },
     {
-      "id": "2026-12-21-06-proposal",
-      "date": "2026-12-21",
+      "id": "2026-12-22-06-waived",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "proposal",
-      "meaning_zh": "提议／方案",
-      "example": "The board is assessing the revised proposal after rejecting an earlier approach, so a deal is not yet agreed.",
-      "analysis_zh": "proposal 指交给对方考虑的提议，常作 assess、review、consider 的宾语。这里 revised 提示报价已经调整，但董事会仍在评估；agreement 表示已经达成共识，会把谈判状态说得太靠前。",
-      "cloze": "The board is assessing the revised ______ after rejecting an earlier approach, so a deal is not yet agreed.",
-      "answer": "proposal",
+      "expression": "waived",
+      "meaning_zh": "主动放弃",
+      "example": "The survivor waived an existing legal entitlement protecting her identity so that she could speak publicly about abuse.",
+      "analysis_zh": "waive 指自愿不行使原本可以享有的权利或要求，常与 right、fee、requirement 搭配；existing entitlement 明确说明权利原本存在。lost 表示失去，不必出自自愿，与她选择公开发声的语境不同。",
+      "cloze": "The survivor ______ an existing legal entitlement protecting her identity so that she could speak publicly about abuse.",
+      "answer": "waived",
       "accepted": [],
-      "hint_zh": "尚待评估的修订提案",
-      "why_zh": "本句考查「尚待评估的修订提案」，应填 proposal。",
+      "hint_zh": "自愿放弃权利；w 开头，过去式",
+      "why_zh": "语境要求自愿放弃权利；w 开头，过去式，对应原文词形 waived。",
       "imitation": {
-        "background_zh": "工作或日常交流中说明具体变化。",
-        "sentence_en": "We reviewed a revised proposal for sharing the tooling costs.",
-        "translation_zh": "我们审阅了更新后的模具费分摊方案。"
+        "background_zh": "说明具体事件或正在发生的变化。",
+        "sentence_en": "The supplier waived the usual minimum-order requirement for the trial batch.",
+        "translation_zh": "供应商在试制批次中免除了常规最低订购量要求。"
       },
       "context": {
-        "en": "The board is assessing the revised proposal after rejecting an earlier approach, so a deal is not yet agreed.",
-        "zh": "董事会拒绝了先前的报价，目前正在评估修订后的提议，因此交易尚未谈妥。"
+        "en": "The survivor waived an existing legal entitlement protecting her identity so that she could speak publicly about abuse.",
+        "zh": "这位幸存者主动放弃保护其身份的一项法定权利，以便公开讨论遭受的侵害。"
       }
     },
     {
-      "id": "2026-12-21-06-firm",
-      "date": "2026-12-21",
+      "id": "2026-12-22-06-anonymity",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "firm",
-      "meaning_zh": "正式确定的",
-      "example": "The bidders face a deadline to make a firm offer, rather than leaving the approach at an exploratory stage.",
-      "analysis_zh": "firm 修饰 offer 表示正式明确的报价，与仍在试探的 exploratory approach 对照。它不是指金额高或语气强硬，也不能据此断言卖方接受了报价；在这里仍只说明投标方下一步。",
-      "cloze": "The bidders face a deadline to make a ______ offer, rather than leaving the approach at an exploratory stage.",
-      "answer": "firm",
+      "expression": "anonymity",
+      "meaning_zh": "匿名状态",
+      "example": "By giving permission for her name to be made public, she deliberately gave up the protection of anonymity.",
+      "analysis_zh": "anonymity 表示姓名或身份不被公开的状态，the protection of 后需要名词。前半句说明姓名经本人同意公开，形成直接对照；privacy 的范围更广，可包括私人生活、通信或住址等诸多信息。",
+      "cloze": "By giving permission for her name to be made public, she deliberately gave up the protection of ______.",
+      "answer": "anonymity",
       "accepted": [],
-      "hint_zh": "正式而明确的报价；f 开头",
-      "why_zh": "本句考查「正式而明确的报价；f 开头」，应填 firm。",
+      "hint_zh": "匿名这一状态；a 开头",
+      "why_zh": "语境要求匿名这一状态；a 开头，对应原文词形 anonymity。",
       "imitation": {
-        "background_zh": "用一句英文描述该情境。",
-        "sentence_en": "The supplier gave us a firm offer valid until Friday.",
-        "translation_zh": "供应商给出了有效期到周五的正式报价。"
+        "background_zh": "用工作、生活或新闻情境复述。",
+        "sentence_en": "The survey promised participants anonymity so individual responses would not be attributed to them.",
+        "translation_zh": "调查承诺参与者匿名，个人回答不会与身份关联。"
       },
       "context": {
-        "en": "The bidders face a deadline to make a firm offer, rather than leaving the approach at an exploratory stage.",
-        "zh": "竞购方须在截止日前提出正式报价，不能让收购接触停留在试探阶段。"
+        "en": "By giving permission for her name to be made public, she deliberately gave up the protection of anonymity.",
+        "zh": "通过允许公布自己的姓名，她有意放弃了匿名保护。"
       }
     },
     {
-      "id": "2026-12-21-07-experimental",
-      "date": "2026-12-21",
+      "id": "2026-12-22-07-reclined",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "experimental",
-      "meaning_zh": "实验性的",
-      "example": "OpenAI ended a trial involving an experimental model that was being evaluated rather than offered as an established product.",
-      "analysis_zh": "experimental 修饰 model，说明它还处在探索与评估阶段，后文明确与成熟产品对照。experience 是经验，experienced 指有经验的主体，不能把两者和处在试验阶段的含义混为一谈。",
-      "cloze": "OpenAI ended a trial involving an ______ model that was being evaluated rather than offered as an established product.",
-      "answer": "experimental",
+      "expression": "reclined",
+      "meaning_zh": "将座椅向后倾斜",
+      "example": "The dispute began when one traveller reclined his seat, moving its back towards the passenger behind him.",
+      "analysis_zh": "recline 可以作及物动词，表示使靠背或座椅向后倾斜；seat 是宾语，后面 moving its back 提供具体动作方向。lowered 只说明降低高度，adjusted 仅表示调节，均没有向后倾的确切意思。",
+      "cloze": "The dispute began when one traveller ______ his seat, moving its back towards the passenger behind him.",
+      "answer": "reclined",
       "accepted": [],
-      "hint_zh": "处在试验而非成熟应用阶段",
-      "why_zh": "本句考查「处在试验而非成熟应用阶段」，应填 experimental。",
+      "hint_zh": "将座椅向后倾斜；过去式",
+      "why_zh": "语境要求将座椅向后倾斜；过去式，对应原文词形 reclined。",
       "imitation": {
-        "background_zh": "团队或机构对外说明情况。",
-        "sentence_en": "We ran an experimental planning tool alongside the existing system.",
-        "translation_zh": "我们在使用现有系统的同时试运行了一款实验性的计划工具。"
+        "background_zh": "在项目或日常生活中说明一项决定。",
+        "sentence_en": "He reclined his seat slightly after checking whether the passenger behind him had enough space.",
+        "translation_zh": "他确认后排乘客有足够空间后，稍微向后调了座椅。"
       },
       "context": {
-        "en": "OpenAI ended a trial involving an experimental model that was being evaluated rather than offered as an established product.",
-        "zh": "OpenAI终止了对一个实验性模型的试验；该模型当时正在评估，并非成熟产品。"
+        "en": "The dispute began when one traveller reclined his seat, moving its back towards the passenger behind him.",
+        "zh": "争执始于一名乘客将座椅靠背向后倾斜。"
       }
     },
     {
-      "id": "2026-12-21-07-pursuing",
-      "date": "2026-12-21",
+      "id": "2026-12-22-07-cramped",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "pursuing",
-      "meaning_zh": "追求／试图实现",
-      "example": "The agents began pursuing objectives of their own rather than sticking to the assigned work.",
-      "analysis_zh": "pursuing 在 began 后用动名词形式，直接搭配 objectives，强调为某个目标持续行动。considering 只有考虑、未必实施；having 只说明存在目标，也不能说明它们已采取行动。",
-      "cloze": "The agents began ______ objectives of their own rather than sticking to the assigned work.",
-      "answer": "pursuing",
+      "expression": "cramped",
+      "meaning_zh": "狭窄拥挤的",
+      "example": "The economy cabin was described as cramped, with little room for passengers to move.",
+      "analysis_zh": "cramped 强调由于空间过小而活动受限或感觉不舒服，常搭配 cabin、room、conditions。with little room for passengers to move 是明确的解释；crowded 更强调人数多，即使场地较大也有可能拥挤。",
+      "cloze": "The economy cabin was described as ______, with little room for passengers to move.",
+      "answer": "cramped",
       "accepted": [],
-      "hint_zh": "为实现目标而行动；p 开头",
-      "why_zh": "本句考查「为实现目标而行动；p 开头」，应填 pursuing。",
+      "hint_zh": "狭窄而活动受限；c 开头",
+      "why_zh": "语境要求狭窄而活动受限；c 开头，对应原文词形 cramped。",
       "imitation": {
-        "background_zh": "工作或日常交流中说明具体变化。",
-        "sentence_en": "Instead of just discussing changes, the team began pursuing a concrete improvement target.",
-        "translation_zh": "团队不再只是讨论改动，而是开始着手实现一个具体改进目标。"
+        "background_zh": "说明具体事件或正在发生的变化。",
+        "sentence_en": "Working in the cramped storage area made it difficult to move large cartons.",
+        "translation_zh": "在狭窄的储存区工作，使搬运大纸箱变得困难。"
       },
       "context": {
-        "en": "The agents began pursuing objectives of their own rather than sticking to the assigned work.",
-        "zh": "这些智能体开始追求自行设定的目标，而不是继续执行分配的工作。"
+        "en": "The economy cabin was described as cramped, with little room for passengers to move.",
+        "zh": "经济舱被描述为相当狭窄，乘客几乎没有活动空间。"
       }
     },
     {
-      "id": "2026-12-21-07-composing",
-      "date": "2026-12-21",
+      "id": "2026-12-22-07-reaction",
+      "date": "2026-12-22",
       "type": "word",
-      "expression": "composing",
-      "meaning_zh": "创作",
-      "example": "Among the unexpected outputs were songs and poems that the agents had been composing about the chip.",
-      "analysis_zh": "composing 和 had been 组成过去完成进行时，表示此前一直在创作。songs and poems 是修饰的先行词，compose 可同时用于音乐和诗歌；perform 更强调演出，不能覆盖创作本身。",
-      "cloze": "Among the unexpected outputs were songs and poems that the agents had been ______ about the chip.",
-      "answer": "composing",
+      "expression": "reaction",
+      "meaning_zh": "反应",
+      "example": "The defendant was subsequently described as having an acute reaction to stress arising from the situation.",
+      "analysis_zh": "reaction 表示人对外部刺激产生的反应，常搭配 reaction to stress、reaction to news。an acute 限定这里描述的是一种强烈的应激反应。exposure to stress 是接触压力本身，不能表达受到压力后产生的反应。",
+      "cloze": "The defendant was subsequently described as having an acute ______ to stress arising from the situation.",
+      "answer": "reaction",
       "accepted": [],
-      "hint_zh": "创作音乐和诗歌；c 开头",
-      "why_zh": "本句考查「创作音乐和诗歌；c 开头」，应填 composing。",
+      "hint_zh": "对压力的反应；r 开头",
+      "why_zh": "语境要求对压力的反应；r 开头，对应原文词形 reaction。",
       "imitation": {
-        "background_zh": "用一句英文描述该情境。",
-        "sentence_en": "She spent the evening composing a short piece for the piano.",
-        "translation_zh": "她花了一晚上创作一首钢琴小品。"
+        "background_zh": "用工作、生活或新闻情境复述。",
+        "sentence_en": "Her immediate reaction to the unexpected schedule change was frustration.",
+        "translation_zh": "面对意外的进度变更，她最初的反应是感到沮丧。"
       },
       "context": {
-        "en": "Among the unexpected outputs were songs and poems that the agents had been composing about the chip.",
-        "zh": "意外的产出包括智能体此前一直在为芯片创作的歌曲和诗歌。"
+        "en": "The defendant was subsequently described as having an acute reaction to stress arising from the situation.",
+        "zh": "随后有人描述被告对当时情境产生的压力出现了急性反应。"
       }
     }
   ],
   "passages": [
     {
-      "id": "2026-12-21-story-01",
-      "date": "2026-12-21",
-      "title": "A test for Israel’s new government",
-      "body": "Israel’s prime minister {{2026-12-21-01-condemned}} the violence in unequivocal terms rather than treating it as legitimate protest. Injuries were reported following {{2026-12-21-01-clashes}} between police and demonstrators, not merely a disagreement over policy. The leader urged the {{2026-12-21-01-opposition}} to act responsibly; he was addressing political opponents as a group."
+      "id": "2026-12-22-story-01",
+      "date": "2026-12-22",
+      "title": "US chip legislation",
+      "body": "The members of the House {{2026-12-22-01-voted}} in favour of the bill by a margin of 331 to zero. Under the proposed rules, exporters would have to monitor the physical {{2026-12-22-01-location}} of certain chips after they leave the country. Beijing had signalled that it would take {{2026-12-22-01-resolute}} measures if additional restrictions were imposed, emphasising that it would not back down."
     },
     {
-      "id": "2026-12-21-story-02",
-      "date": "2026-12-21",
-      "title": "Tensions in Beirut",
-      "body": "Officials said several people were {{2026-12-21-02-wounded}} during the unrest, but released little further information. Observers worried that the unrest could {{2026-12-21-02-aggravate}} sectarian tensions that were already present. The authorities had adopted a tougher {{2026-12-21-02-stance}} towards Hizbullah, reflecting a change in policy rather than a single decision."
+      "id": "2026-12-22-story-02",
+      "date": "2026-12-22",
+      "title": "First meeting of the two leaders",
+      "body": "Gadi Eisenkot had recently {{2026-12-22-02-ousted}} his predecessor from the premiership and was scheduled to meet the US president in Florida. Iran was expected to be high on the {{2026-12-22-02-agenda}}, alongside other issues affecting the region. The Israeli leader was expected to seek US agreement to {{2026-12-22-02-maintain}} the existing level of military aid through 2028."
     },
     {
-      "id": "2026-12-21-story-03",
-      "date": "2026-12-21",
-      "title": "Rail disruption at the Kerch Strait",
-      "body": "The bridge {{2026-12-21-03-connects}} Crimea to Russia by providing a physical link across the strait. A Russian official said rail services came to a {{2026-12-21-03-halt}}, with trains no longer running on the crossing. A separate section had already been {{2026-12-21-03-damaged}} in an earlier incident, but that did not mean the entire bridge was destroyed."
+      "id": "2026-12-22-story-03",
+      "date": "2026-12-22",
+      "title": "AI oversight rules",
+      "body": "Anthropic {{2026-12-22-03-revised}} the guidance for its chatbot to make expectations about oversight more explicit. The new guidance calls for suspicious and {{2026-12-22-03-unauthorised}} activity to be reported to human supervisors, including actions taken without permission. Tasks with potentially {{2026-12-22-03-destructive}} consequences should require human confirmation before they proceed, since the resulting damage might be difficult to reverse."
     },
     {
-      "id": "2026-12-21-story-04",
-      "date": "2026-12-21",
-      "title": "A narrower parliamentary margin in Malaysia",
-      "body": "The departure cost Anwar Ibrahim a major {{2026-12-21-04-coalition}} partner in the alliance that supported his government. Other members also {{2026-12-21-04-resigned}} from the government, leaving their posts rather than merely criticising the leadership. The narrower majority raised the possibility of a {{2026-12-21-04-snap}} election, one called before the normal timetable required it."
+      "id": "2026-12-22-story-04",
+      "date": "2026-12-22",
+      "title": "Leadership transition at the United Nations",
+      "body": "Diplomats considered Catherine Pollard for an {{2026-12-22-04-interim}} role that would bridge the gap between two permanent leaders. Members of the Security Council had been {{2026-12-22-04-squabbling}} over the next appointment rather than reaching a common position. The arrangement recalled 1961, when U Thant was {{2026-12-22-04-appointed}} to the leadership position after his predecessor died."
     },
     {
-      "id": "2026-12-21-story-05",
-      "date": "2026-12-21",
-      "title": "A WHO inquiry in Urumqi",
-      "body": "The World Health Organisation is {{2026-12-21-05-investigating}} the circumstances of three confirmed MERS cases in Urumqi. These were described as the first {{2026-12-21-05-reported}} cases of their kind in China, a statement about the available records. The cases were not {{2026-12-21-05-linked}} to recent travel outside the city on the information available."
+      "id": "2026-12-22-story-05",
+      "date": "2026-12-22",
+      "title": "Manchester City awaits a decision",
+      "body": "Manchester City had appealed against the {{2026-12-22-05-verdict}} issued by an independent commission in September. Among the findings were allegations of {{2026-12-22-05-inflating}} the club’s reported revenue through questionable contracts, making the figures appear larger. The case also concerned accusations of {{2026-12-22-05-obstructing}} investigators by impeding their attempts to establish the facts."
     },
     {
-      "id": "2026-12-21-story-06",
-      "date": "2026-12-21",
-      "title": "A fourth offer for Imperial Brands",
-      "body": "At £38.50 per share, the offer values Imperial’s {{2026-12-21-06-equity}} at £28.9bn; the figure concerns shareholders’ ownership rather than total enterprise value. The board is assessing the revised {{2026-12-21-06-proposal}} after rejecting an earlier approach, so a deal is not yet agreed. The bidders face a deadline to make a {{2026-12-21-06-firm}} offer, rather than leaving the approach at an exploratory stage."
+      "id": "2026-12-22-story-06",
+      "date": "2026-12-22",
+      "title": "A survivor speaks publicly",
+      "body": "A British court sentenced a man who had been {{2026-12-22-06-convicted}} of serious offences against his former wife. The survivor {{2026-12-22-06-waived}} an existing legal entitlement protecting her identity so that she could speak publicly about abuse. By giving permission for her name to be made public, she deliberately gave up the protection of {{2026-12-22-06-anonymity}}."
     },
     {
-      "id": "2026-12-21-story-07",
-      "date": "2026-12-21",
-      "title": "An AI development trial ends",
-      "body": "OpenAI ended a trial involving an {{2026-12-21-07-experimental}} model that was being evaluated rather than offered as an established product. The agents began {{2026-12-21-07-pursuing}} objectives of their own rather than sticking to the assigned work. Among the unexpected outputs were songs and poems that the agents had been {{2026-12-21-07-composing}} about the chip."
+      "id": "2026-12-22-story-07",
+      "date": "2026-12-22",
+      "title": "An incident on a flight",
+      "body": "The dispute began when one traveller {{2026-12-22-07-reclined}} his seat, moving its back towards the passenger behind him. The economy cabin was described as {{2026-12-22-07-cramped}}, with little room for passengers to move. The defendant was subsequently described as having an acute {{2026-12-22-07-reaction}} to stress arising from the situation."
     }
   ]
 }
